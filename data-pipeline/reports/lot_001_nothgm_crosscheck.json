@@ -1,0 +1,917 @@
+{
+  "source": "NotHGM, GTA 6 hash database",
+  "retrieved": "2026-12-30",
+  "license_scope": "MIT for original work; third-party sources separately licensed or unlicensed. Only model and compendium tables described as original research are cross-referenced here, not the merged community database.",
+  "license_text": "MIT License\n\nCopyright (c) 2026 NotHGM\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "source_files": [
+    {
+      "url": "https://github.com/NotHGM/gta6-hash-database/blob/main/data/game/vehicles.tsv",
+      "blob_sha": "505871d490d0654458de2a0817b16b78e16567cc"
+    },
+    {
+      "url": "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "blob_sha": "ed5273cbfbdf49506c1a609fb8d0d275166f6ee6"
+    }
+  ],
+  "method": "Exact normalized display-name match, optionally including manufacturer, ignoring punctuation and accents. No fuzzy matching or automatic classification. Verified JOAAT of all 324 model strings locally; hash consistency is not proof of game authenticity. No automatic changes to catalog.",
+  "summary": {
+    "reviewed": 60,
+    "unique_match": 27,
+    "ambiguous_match": 1,
+    "no_exact_match": 32,
+    "unique_match_in_pending": 6,
+    "unique_match_in_compendium": 22,
+    "confirmed_compendium_key": 19,
+    "model_hash_checks": 324,
+    "failed_hash_checks": 0
+  },
+  "rows": [
+    {
+      "id": "stanier",
+      "name": "’55 Vapid Stanier",
+      "brand": "Vapid",
+      "pending": true,
+      "matches": [
+        {
+          "model": "stanier55",
+          "hash": "2bd3b846",
+          "name": "'55 Stanier",
+          "make": "Vapid",
+          "compendium": {
+            "model": "stanier55",
+            "game_name": "stanier55",
+            "compendium_key": "2bd3b846",
+            "page": "Muscle Cars",
+            "page_counter": "797cf81e",
+            "key_grade": "held back",
+            "not_added_because": "pack vehicle (Vintage Vice City)"
+          }
+        }
+      ],
+      "review": "technical_identity_candidate"
+    },
+    {
+      "id": "buggy67",
+      "name": "’67 Vapid Dominator Buggy",
+      "brand": null,
+      "pending": true,
+      "matches": [
+        {
+          "model": "dominatorbuggy",
+          "hash": "fe6d9e0b",
+          "name": "'67 Dominator Buggy",
+          "make": "Vapid",
+          "compendium": null
+        }
+      ],
+      "review": "technical_identity_candidate"
+    },
+    {
+      "id": "cheetah95",
+      "name": "’95 Grotti Cheetah",
+      "brand": null,
+      "pending": true,
+      "matches": [
+        {
+          "model": "cheetah2",
+          "hash": "0d4e5f4d",
+          "name": "'95 Cheetah",
+          "make": "Grotti",
+          "compendium": {
+            "model": "cheetah2",
+            "game_name": "cheetah2",
+            "compendium_key": "0d4e5f4d",
+            "page": "Supercars",
+            "page_counter": "37a38f02",
+            "key_grade": "confirmed",
+            "not_added_because": ""
+          }
+        }
+      ],
+      "review": "base_model_candidate"
+    },
+    {
+      "id": "8f-drafter",
+      "name": "8F Drafter",
+      "brand": "Obey",
+      "pending": false,
+      "matches": [
+        {
+          "model": "drafter",
+          "hash": "28eab80f",
+          "name": "8F Drafter",
+          "make": "Obey",
+          "compendium": {
+            "model": "drafter",
+            "game_name": "drafter",
+            "compendium_key": "28eab80f",
+            "page": "Coupes",
+            "page_counter": "ee17db65",
+            "key_grade": "confirmed",
+            "not_added_because": ""
+          }
+        }
+      ],
+      "review": "base_model_candidate"
+    },
+    {
+      "id": "015a",
+      "name": "015A",
+      "brand": "Bottcher",
+      "pending": false,
+      "matches": [
+        {
+          "model": "jet2",
+          "hash": "8e6971d3",
+          "name": "015A",
+          "make": "Bottcher",
+          "compendium": {
+            "model": "jet2",
+            "game_name": "jet2",
+            "compendium_key": "8e6971d3",
+            "page": "Aircraft",
+            "page_counter": "436bbda1",
+            "key_grade": "confirmed",
+            "not_added_because": ""
+          }
+        }
+      ],
+      "review": "base_model_candidate"
+    },
+    {
+      "id": "020",
+      "name": "020",
+      "brand": "Bottcher",
+      "pending": false,
+      "matches": [
+        {
+          "model": "jet",
+          "hash": "3f119114",
+          "name": "020",
+          "make": "Bottcher",
+          "compendium": {
+            "model": "jet",
+            "game_name": "jet",
+            "compendium_key": "3f119114",
+            "page": "Aircraft",
+            "page_counter": "436bbda1",
+            "key_grade": "confirmed",
+            "not_added_because": ""
+          }
+        }
+      ],
+      "review": "base_model_candidate"
+    },
+    {
+      "id": "300-h",
+      "name": "300-H",
+      "brand": "Western Company / Lapwing",
+      "pending": false,
+      "matches": [
+        {
+          "model": "duster2",
+          "hash": "05071b2d",
+          "name": "300-H",
+          "make": "Lapwing",
+          "compendium": {
+            "model": "duster2",
+            "game_name": "duster2",
+            "compendium_key": "05071b2d",
+            "page": "Aircraft",
+            "page_counter": "436bbda1",
+            "key_grade": "confirmed",
+            "not_added_because": ""
+          }
+        }
+      ],
+      "review": "base_model_candidate"
+    },
+    {
+      "id": "500",
+      "name": "500",
+      "brand": "Blade",
+      "pending": false,
+      "matches": [
+        {
+          "model": "blade500",
+          "hash": "3c7261b2",
+          "name": "500",
+          "make": "Blade",
+          "compendium": {
+            "model": "blade500",
+            "game_name": "blade500",
+            "compendium_key": "3c7261b2",
+            "page": "Watercraft",
+            "page_counter": "1022c6ab",
+            "key_grade": "confirmed",
+            "not_added_because": ""
+          }
+        }
+      ],
+      "review": "base_model_candidate"
+    },
+    {
+      "id": "700-gt",
+      "name": "700 GT",
+      "brand": "Speeder",
+      "pending": false,
+      "matches": [
+        {
+          "model": "speeder700gt",
+          "hash": "7c0d5fbd",
+          "name": "700 GT",
+          "make": "Speeder",
+          "compendium": {
+            "model": "speeder700gt",
+            "game_name": "speeder700gt",
+            "compendium_key": "7c0d5fbd",
+            "page": "Watercraft",
+            "page_counter": "1022c6ab",
+            "key_grade": "confirmed",
+            "not_added_because": ""
+          }
+        }
+      ],
+      "review": "base_model_candidate"
+    },
+    {
+      "id": "acid-youga",
+      "name": "Acid Youga",
+      "brand": "Bravado",
+      "pending": false,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "aerobike",
+      "name": "Aerobike",
+      "brand": "Endurex",
+      "pending": false,
+      "matches": [
+        {
+          "model": "tribike",
+          "hash": "4339cd69",
+          "name": "Aerobike",
+          "make": "Endurex",
+          "compendium": {
+            "model": "tribike",
+            "game_name": "tribike",
+            "compendium_key": "4339cd69",
+            "page": "Bikes",
+            "page_counter": "8e0937f5",
+            "key_grade": "confirmed",
+            "not_added_because": ""
+          }
+        }
+      ],
+      "review": "base_model_candidate"
+    },
+    {
+      "id": "ahol-blista",
+      "name": "Ahol Blista",
+      "brand": "Dinka",
+      "pending": false,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "airboat",
+      "name": "Airboat (Grassrivers)",
+      "brand": null,
+      "pending": true,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "airboat-09",
+      "name": "Airboat 09",
+      "brand": "Airgator Airboats",
+      "pending": true,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "airboat-09-police",
+      "name": "Airboat 09 (police)",
+      "brand": "Airgator Airboats",
+      "pending": true,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "airport-bus",
+      "name": "Airport Bus",
+      "brand": "Whiffler",
+      "pending": true,
+      "matches": [
+        {
+          "model": "airbus",
+          "hash": "4c80eb0e",
+          "name": "Airport Bus",
+          "make": "Whiffler",
+          "compendium": null
+        }
+      ],
+      "review": "technical_identity_candidate"
+    },
+    {
+      "id": "airtug",
+      "name": "Airtug",
+      "brand": "HVY",
+      "pending": false,
+      "matches": [
+        {
+          "model": "airtug",
+          "hash": "5d0aac8f",
+          "name": "Airtug",
+          "make": "HVY",
+          "compendium": {
+            "model": "airtug",
+            "game_name": "airtug",
+            "compendium_key": "5d0aac8f",
+            "page": "Utility",
+            "page_counter": "7fe14bbb",
+            "key_grade": "confirmed",
+            "not_added_because": ""
+          }
+        }
+      ],
+      "review": "base_model_candidate"
+    },
+    {
+      "id": "akane",
+      "name": "Akane",
+      "brand": "Declasse",
+      "pending": false,
+      "matches": [
+        {
+          "model": "akane",
+          "hash": "8777ee43",
+          "name": "Akane",
+          "make": "Declasse",
+          "compendium": {
+            "model": "akane",
+            "game_name": "akane",
+            "compendium_key": "8777ee43",
+            "page": "Coupes",
+            "page_counter": "ee17db65",
+            "key_grade": "confirmed",
+            "not_added_because": ""
+          }
+        }
+      ],
+      "review": "base_model_candidate"
+    },
+    {
+      "id": "aleutian",
+      "name": "Aleutian",
+      "brand": "Vapid",
+      "pending": false,
+      "matches": [
+        {
+          "model": "aleutian",
+          "hash": "fdaebf27",
+          "name": "Aleutian",
+          "make": "Vapid",
+          "compendium": {
+            "model": "aleutian",
+            "game_name": "aleutian",
+            "compendium_key": "fdaebf27",
+            "page": "SUVs",
+            "page_counter": "97f2e8d3",
+            "key_grade": "likely",
+            "not_added_because": ""
+          }
+        }
+      ],
+      "review": "technical_identity_candidate"
+    },
+    {
+      "id": "allander",
+      "name": "Allander",
+      "brand": "Karin",
+      "pending": false,
+      "matches": [
+        {
+          "model": "allander",
+          "hash": "e8ee6ce3",
+          "name": "Allander",
+          "make": "Karin",
+          "compendium": {
+            "model": "allander",
+            "game_name": "allander",
+            "compendium_key": "e8ee6ce3",
+            "page": "SUVs",
+            "page_counter": "97f2e8d3",
+            "key_grade": "confirmed",
+            "not_added_because": ""
+          }
+        }
+      ],
+      "review": "base_model_candidate"
+    },
+    {
+      "id": "allander-taxi",
+      "name": "Allander (taxi)",
+      "brand": "Karin",
+      "pending": true,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "allegiance-dorado",
+      "name": "Allegiance Dorado",
+      "brand": "Bravado",
+      "pending": false,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "alpha-bison",
+      "name": "Alpha Bison",
+      "brand": "Bravado",
+      "pending": false,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "alvino-v1",
+      "name": "Alvino V1",
+      "brand": "Principe",
+      "pending": false,
+      "matches": [
+        {
+          "model": "alvinov1",
+          "hash": "2d6d913b",
+          "name": "Alvino V1",
+          "make": "Principe",
+          "compendium": {
+            "model": "alvinov1",
+            "game_name": "alvinov1",
+            "compendium_key": "2d6d913b",
+            "page": "Bikes",
+            "page_counter": "8e0937f5",
+            "key_grade": "confirmed",
+            "not_added_because": ""
+          }
+        }
+      ],
+      "review": "base_model_candidate"
+    },
+    {
+      "id": "ambergris-torlan",
+      "name": "Ambergris Torlan",
+      "brand": "Calder",
+      "pending": true,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "ambulance",
+      "name": "Ambulance",
+      "brand": "Brute",
+      "pending": true,
+      "matches": [
+        {
+          "model": "ambulance",
+          "hash": "45d56ada",
+          "name": "Ambulance",
+          "make": "Declasse",
+          "compendium": null
+        },
+        {
+          "model": "ambulance2",
+          "hash": "d09e6bcd",
+          "name": "Ambulance",
+          "make": "Interstate",
+          "compendium": null
+        }
+      ],
+      "review": "ambiguous_match"
+    },
+    {
+      "id": "ambulance-90s",
+      "name": "Ambulance '90s",
+      "brand": "Declasse",
+      "pending": true,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "aml-205",
+      "name": "AML 205",
+      "brand": null,
+      "pending": true,
+      "matches": [
+        {
+          "model": "train",
+          "hash": "3c8e7b9d",
+          "name": "AML 205",
+          "make": "AmLoco",
+          "compendium": null
+        }
+      ],
+      "review": "technical_identity_candidate"
+    },
+    {
+      "id": "aml-c2",
+      "name": "AML C2",
+      "brand": null,
+      "pending": true,
+      "matches": [
+        {
+          "model": "traincar2",
+          "hash": "194ee929",
+          "name": "AML C2",
+          "make": "AmLoco",
+          "compendium": null
+        }
+      ],
+      "review": "technical_identity_candidate"
+    },
+    {
+      "id": "ge-genesis",
+      "name": "Amloco",
+      "brand": null,
+      "pending": true,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "anarchist-dominator",
+      "name": "Anarchist Dominator",
+      "brand": "Vapid",
+      "pending": false,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "andrew-nodes-thrax",
+      "name": "Andrew Node's Thrax",
+      "brand": "Truffade",
+      "pending": false,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "animus",
+      "name": "Animus",
+      "brand": "Obey",
+      "pending": false,
+      "matches": [
+        {
+          "model": "animus",
+          "hash": "b98738f8",
+          "name": "Animus",
+          "make": "Obey",
+          "compendium": {
+            "model": "animus",
+            "game_name": "animus",
+            "compendium_key": "b98738f8",
+            "page": "Sedans",
+            "page_counter": "b34a29b2",
+            "key_grade": "confirmed",
+            "not_added_because": ""
+          }
+        }
+      ],
+      "review": "base_model_candidate"
+    },
+    {
+      "id": "apc",
+      "name": "APC",
+      "brand": "HVY",
+      "pending": false,
+      "matches": [
+        {
+          "model": "apc",
+          "hash": "2189d250",
+          "name": "APC",
+          "make": "Hauners",
+          "compendium": null
+        }
+      ],
+      "review": "technical_identity_candidate"
+    },
+    {
+      "id": "aphid",
+      "name": "Aphid",
+      "brand": "Bravado",
+      "pending": false,
+      "matches": [
+        {
+          "model": "aphid",
+          "hash": "afca1a4f",
+          "name": "Aphid",
+          "make": "Bravado",
+          "compendium": {
+            "model": "aphid",
+            "game_name": "aphid",
+            "compendium_key": "afca1a4f",
+            "page": "Bikes",
+            "page_counter": "8e0937f5",
+            "key_grade": "confirmed",
+            "not_added_because": ""
+          }
+        }
+      ],
+      "review": "base_model_candidate"
+    },
+    {
+      "id": "apoc",
+      "name": "APOC",
+      "brand": "Übermacht",
+      "pending": false,
+      "matches": [
+        {
+          "model": "zion2",
+          "hash": "b8e2ae18",
+          "name": "APOC",
+          "make": "Übermacht",
+          "compendium": {
+            "model": "zion2",
+            "game_name": "zion2",
+            "compendium_key": "b8e2ae18",
+            "page": "Coupes",
+            "page_counter": "ee17db65",
+            "key_grade": "confirmed",
+            "not_added_because": ""
+          }
+        }
+      ],
+      "review": "base_model_candidate"
+    },
+    {
+      "id": "apocalypse-stallion",
+      "name": "Apocalypse Stallion",
+      "brand": "Classique",
+      "pending": false,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "applesauce-bobcat",
+      "name": "Applesauce Bobcat",
+      "brand": "Declasse",
+      "pending": false,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "arcturus-1993",
+      "name": "Arcturus",
+      "brand": "Dundreary",
+      "pending": false,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "asterope-gz",
+      "name": "Asterope GZ",
+      "brand": "Karin",
+      "pending": false,
+      "matches": [
+        {
+          "model": "asterope2",
+          "hash": "d3d366b1",
+          "name": "Asterope GZ",
+          "make": "Karin",
+          "compendium": {
+            "model": "asterope2",
+            "game_name": "asterope2",
+            "compendium_key": "d3d366b1",
+            "page": "Sedans",
+            "page_counter": "b34a29b2",
+            "key_grade": "confirmed",
+            "not_added_because": ""
+          }
+        }
+      ],
+      "review": "base_model_candidate"
+    },
+    {
+      "id": "astron",
+      "name": "Astron",
+      "brand": "Pfister",
+      "pending": false,
+      "matches": [
+        {
+          "model": "astron",
+          "hash": "258c9364",
+          "name": "Astron",
+          "make": "Pfister",
+          "compendium": {
+            "model": "astron",
+            "game_name": "astron",
+            "compendium_key": "258c9364",
+            "page": "SUVs",
+            "page_counter": "97f2e8d3",
+            "key_grade": "confirmed",
+            "not_added_because": ""
+          }
+        }
+      ],
+      "review": "base_model_candidate"
+    },
+    {
+      "id": "atlantic-volatus",
+      "name": "Atlantic Volatus",
+      "brand": "Buckingham",
+      "pending": false,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "audacity-sanchez",
+      "name": "AudaCity Sanchez",
+      "brand": "Maibatsu",
+      "pending": false,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "audacity-sandking",
+      "name": "AudaCity Sandking",
+      "brand": "Vapid",
+      "pending": false,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "avalanche-supervolito",
+      "name": "Avalanche Supervolito",
+      "brand": "Buckingham",
+      "pending": false,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "avarus",
+      "name": "Avarus",
+      "brand": "Liberty City Cycles",
+      "pending": false,
+      "matches": [
+        {
+          "model": "avarus",
+          "hash": "81e38f7f",
+          "name": "Avarus",
+          "make": "LCC",
+          "compendium": {
+            "model": "avarus",
+            "game_name": "avarus",
+            "compendium_key": "81e38f7f",
+            "page": "Bikes",
+            "page_counter": "8e0937f5",
+            "key_grade": "confirmed",
+            "not_added_because": ""
+          }
+        }
+      ],
+      "review": "base_model_candidate"
+    },
+    {
+      "id": "axanthic-transgressor",
+      "name": "Axanthic Transgressor",
+      "brand": "Sirius",
+      "pending": true,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "azalea-street-blazer",
+      "name": "Azalea Street Blazer",
+      "brand": "Nagasaki",
+      "pending": false,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "azure",
+      "name": "Azure",
+      "brand": "Seashark",
+      "pending": false,
+      "matches": [
+        {
+          "model": "azure",
+          "hash": "b66ead61",
+          "name": "Azure",
+          "make": "Seashark",
+          "compendium": {
+            "model": "azure",
+            "game_name": "azure",
+            "compendium_key": "b66ead61",
+            "page": "Watercraft",
+            "page_counter": "1022c6ab",
+            "key_grade": "likely",
+            "not_added_because": ""
+          }
+        }
+      ],
+      "review": "technical_identity_candidate"
+    },
+    {
+      "id": "b3000-excavator",
+      "name": "B3000 Excavator",
+      "brand": "Brute",
+      "pending": false,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "baggage-trailer",
+      "name": "Baggage trailer",
+      "brand": null,
+      "pending": false,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "baller-st-d",
+      "name": "Baller ST-D",
+      "brand": "Gallivanter",
+      "pending": false,
+      "matches": [
+        {
+          "model": "baller8",
+          "hash": "cc8a305c",
+          "name": "Baller ST-D",
+          "make": "Gallivanter",
+          "compendium": {
+            "model": "baller8",
+            "game_name": "baller8",
+            "compendium_key": "cc8a305c",
+            "page": "SUVs",
+            "page_counter": "97f2e8d3",
+            "key_grade": "confirmed",
+            "not_added_because": ""
+          }
+        }
+      ],
+      "review": "base_model_candidate"
+    },
+    {
+      "id": "bandito-77",
+      "name": "Bandito '77",
+      "brand": "BF",
+      "pending": false,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "bareback-cypher",
+      "name": "Bareback Cypher",
+      "brand": "Übermacht",
+      "pending": false,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "battler-picador",
+      "name": "Battler Picador",
+      "brand": "Declasse",
+      "pending": false,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "beach-candy-bobcat",
+      "name": "Beach Candy Bobcat",
+      "brand": "Declasse",
+      "pending": false,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "beast-chino",
+      "name": "Beast Chino",
+      "brand": "Dundreary",
+      "pending": false,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "beer-buggy-bandito",
+      "name": "Beer Buggy Bandito",
+      "brand": "BF",
+      "pending": true,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "beer-monster-marshall",
+      "name": "Beer Monster Marshall",
+      "brand": "Vapid",
+      "pending": false,
+      "matches": [],
+      "review": "no_exact_match"
+    },
+    {
+      "id": "beer-nuts-yosemite",
+      "name": "Beer Nuts Yosemite",
+      "brand": "Declasse",
+      "pending": false,
+      "matches": [],
+      "review": "no_exact_match"
+    }
+  ]
+}
