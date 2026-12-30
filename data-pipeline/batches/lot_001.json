@@ -1,0 +1,1103 @@
+[
+  {
+    "id": "015a",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "015A",
+    "brand": "Bottcher",
+    "class": "Airplanes & airships",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/015a"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "020",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "020",
+    "brand": "Bottcher",
+    "class": "Airplanes & airships",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/020"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "300-h",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "300-H",
+    "brand": "Western Company / Lapwing",
+    "class": "Airplanes & airships",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/300-h"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "500",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "500",
+    "brand": "Blade",
+    "class": "Boats",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/500"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "700-gt",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "700 GT",
+    "brand": "Speeder",
+    "class": "Boats",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/700-gt"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "8f-drafter",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "8F Drafter",
+    "brand": "Obey",
+    "class": "Sports & supercars",
+    "register_price": 18650,
+    "sell_value": 5555,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/8f-drafter"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "acid-youga",
+    "base_model_id": "youga-xl-1979",
+    "is_standout": true,
+    "name": "Acid Youga",
+    "brand": "Bravado",
+    "class": "Vans",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/acid-youga"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "aerobike",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Aerobike",
+    "brand": "Endurex",
+    "class": "Bicycles & mobility devices",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/aerobike"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "ahol-blista",
+    "base_model_id": "blista-1985",
+    "is_standout": true,
+    "name": "Ahol Blista",
+    "brand": "Dinka",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/ahol-blista"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "airtug",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Airtug",
+    "brand": "HVY",
+    "class": "Industrial, construction & public service",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/airtug"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "akane",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Akane",
+    "brand": "Declasse",
+    "class": "Compacts & hatchbacks",
+    "register_price": 5250,
+    "sell_value": 1595,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/akane"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "aleutian",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Aleutian",
+    "brand": "Vapid",
+    "class": "SUVs",
+    "register_price": 8150,
+    "sell_value": 2420,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/aleutian"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "allander",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Allander",
+    "brand": "Karin",
+    "class": "SUVs",
+    "register_price": 2650,
+    "sell_value": 450,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/allander"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "allegiance-dorado",
+    "base_model_id": "dorado",
+    "is_standout": true,
+    "name": "Allegiance Dorado",
+    "brand": "Bravado",
+    "class": "SUVs",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/allegiance-dorado"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "alpha-bison",
+    "base_model_id": "bison-1800",
+    "is_standout": true,
+    "name": "Alpha Bison",
+    "brand": "Bravado",
+    "class": "Pickup trucks & off-road",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/alpha-bison"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "alvino-v1",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Alvino V1",
+    "brand": "Principe",
+    "class": "Motorcycles",
+    "register_price": 9150,
+    "sell_value": 2695,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/alvino-v1"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "anarchist-dominator",
+    "base_model_id": "dominator-1965",
+    "is_standout": true,
+    "name": "Anarchist Dominator",
+    "brand": "Vapid",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/anarchist-dominator"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "andrew-nodes-thrax",
+    "base_model_id": "thrax",
+    "is_standout": true,
+    "name": "Andrew Node's Thrax",
+    "brand": "Truffade",
+    "class": "Sports & supercars",
+    "register_price": 70000,
+    "sell_value": 23375,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/andrew-nodes-thrax"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "animus",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Animus",
+    "brand": "Obey",
+    "class": "Sedans & station wagons",
+    "register_price": 8650,
+    "sell_value": 2585,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/animus"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "apc",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "APC",
+    "brand": "HVY",
+    "class": "Emergency, rescue & government",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/apc"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "aphid",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Aphid",
+    "brand": "Bravado",
+    "class": "Motorcycles",
+    "register_price": 900,
+    "sell_value": 250,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/aphid"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "apoc",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "APOC",
+    "brand": "Übermacht",
+    "class": "Sports & supercars",
+    "register_price": 6000,
+    "sell_value": 1760,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/apoc"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "apocalypse-stallion",
+    "base_model_id": "stallion",
+    "is_standout": true,
+    "name": "Apocalypse Stallion",
+    "brand": "Classique",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/apocalypse-stallion"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "applesauce-bobcat",
+    "base_model_id": "bobcat-500-1955",
+    "is_standout": true,
+    "name": "Applesauce Bobcat",
+    "brand": "Declasse",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/applesauce-bobcat"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "arcturus-1993",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Arcturus",
+    "brand": "Dundreary",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 3250,
+    "sell_value": 990,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/arcturus-1993"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "asterope-gz",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Asterope GZ",
+    "brand": "Karin",
+    "class": "Sedans & station wagons",
+    "register_price": 1650,
+    "sell_value": 495,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/asterope-gz"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "astron",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Astron",
+    "brand": "Pfister",
+    "class": "SUVs",
+    "register_price": 15500,
+    "sell_value": 4620,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/astron"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "atlantic-volatus",
+    "base_model_id": "volatus",
+    "is_standout": true,
+    "name": "Atlantic Volatus",
+    "brand": "Buckingham",
+    "class": "Helicopters",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/atlantic-volatus"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "audacity-sanchez",
+    "base_model_id": "sanchez",
+    "is_standout": true,
+    "name": "AudaCity Sanchez",
+    "brand": "Maibatsu",
+    "class": "Motorcycles",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/audacity-sanchez"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "audacity-sandking",
+    "base_model_id": "sandking-xl",
+    "is_standout": true,
+    "name": "AudaCity Sandking",
+    "brand": "Vapid",
+    "class": "Pickup trucks & off-road",
+    "register_price": 4400,
+    "sell_value": 11385,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/audacity-sandking"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "avalanche-supervolito",
+    "base_model_id": "supervolito",
+    "is_standout": true,
+    "name": "Avalanche Supervolito",
+    "brand": "Buckingham",
+    "class": "Helicopters",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/avalanche-supervolito"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "avarus",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Avarus",
+    "brand": "Liberty City Cycles",
+    "class": "Motorcycles",
+    "register_price": 7000,
+    "sell_value": 2090,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/avarus"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "azalea-street-blazer",
+    "base_model_id": "blazer-2",
+    "is_standout": true,
+    "name": "Azalea Street Blazer",
+    "brand": "Nagasaki",
+    "class": "Motorcycles",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/azalea-street-blazer"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "azure",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Azure",
+    "brand": "Seashark",
+    "class": "Boats",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/azure"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "b3000-excavator",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "B3000 Excavator",
+    "brand": "Brute",
+    "class": "Industrial, construction & public service",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/b3000-excavator"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "baggage-trailer",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Baggage trailer",
+    "brand": null,
+    "class": "Trailers",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/baggage-trailer"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "baller-st-d",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Baller ST-D",
+    "brand": "Gallivanter",
+    "class": "SUVs",
+    "register_price": 27600,
+    "sell_value": 7050,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/baller-st-d"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "bandito-77",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Bandito '77",
+    "brand": "BF",
+    "class": "Pickup trucks & off-road",
+    "register_price": 4750,
+    "sell_value": 3460,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/bandito-77",
+      "https://leonidabay.com/en/vehicles/blood-moon-bandito"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "bareback-cypher",
+    "base_model_id": "cypher",
+    "is_standout": true,
+    "name": "Bareback Cypher",
+    "brand": "Übermacht",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/bareback-cypher"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "battler-picador",
+    "base_model_id": "picador-1972",
+    "is_standout": true,
+    "name": "Battler Picador",
+    "brand": "Declasse",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/battler-picador"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "beach-candy-bobcat",
+    "base_model_id": "bobcat-xl",
+    "is_standout": true,
+    "name": "Beach Candy Bobcat",
+    "brand": "Declasse",
+    "class": "Pickup trucks & off-road",
+    "register_price": 2150,
+    "sell_value": 2145,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/beach-candy-bobcat"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "beast-chino",
+    "base_model_id": "chino",
+    "is_standout": true,
+    "name": "Beast Chino",
+    "brand": "Dundreary",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/beast-chino"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "beer-monster-marshall",
+    "base_model_id": "marshall",
+    "is_standout": true,
+    "name": "Beer Monster Marshall",
+    "brand": "Vapid",
+    "class": "Pickup trucks & off-road",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/beer-monster-marshall"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "beer-nuts-yosemite",
+    "base_model_id": "yosemite-1500",
+    "is_standout": true,
+    "name": "Beer Nuts Yosemite",
+    "brand": "Declasse",
+    "class": "Pickup trucks & off-road",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/beer-nuts-yosemite"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  }
+]
