@@ -1,0 +1,294 @@
+{
+  "source": {
+    "author": "fbritoferreira and contributors",
+    "title": "Open GTA 6 Map",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "repository": "https://github.com/fbritoferreira/gta6",
+    "source_blob": "42e014f0a19b087cfc9b473ad209a4f3fdff338b",
+    "accessed": "2026-12-30",
+    "changes": "Filtered 14 Mod shop entries; normalized IDs, specialty and coordinates. No screenshots, map imagery or descriptions redistributed. Missing area and edition retained as null; null edition means unspecified, not standard."
+  },
+  "items": [
+    {
+      "id": "rideout-customs",
+      "name": "Rideout Customs",
+      "source_id": "vehicle-mod-shop-001",
+      "area": "Vice City",
+      "region": "vice",
+      "specialty": "Donks",
+      "position": {
+        "x": 484.9,
+        "y": 481.9,
+        "coordinate_system": "Open GTA 6 Map (game map units)"
+      },
+      "edition": "ultimate",
+      "products": null,
+      "confidence": "community",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json"
+      ]
+    },
+    {
+      "id": "whisler-motorsport",
+      "name": "Whisler Motorsport",
+      "source_id": "vehicle-mod-shop-004",
+      "area": "Port Gellhorn",
+      "region": "gellhorn",
+      "specialty": "Racing",
+      "position": {
+        "x": 311.3,
+        "y": 430.6,
+        "coordinate_system": "Open GTA 6 Map (game map units)"
+      },
+      "edition": null,
+      "products": null,
+      "confidence": "community",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json"
+      ]
+    },
+    {
+      "id": "euroform-automotive",
+      "name": "Euroform Automotive",
+      "source_id": "vehicle-mod-shop-005",
+      "area": "Vice City",
+      "region": "vice",
+      "specialty": "Luxury",
+      "position": {
+        "x": 476,
+        "y": 516.2,
+        "coordinate_system": "Open GTA 6 Map (game map units)"
+      },
+      "edition": null,
+      "products": null,
+      "confidence": "community",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json"
+      ]
+    },
+    {
+      "id": "coastal-auto-care",
+      "name": "Coastal Auto Care",
+      "source_id": "vehicle-mod-shop-006",
+      "area": "Key Lento",
+      "region": "keys",
+      "specialty": "Retro",
+      "position": {
+        "x": 415.6,
+        "y": 718.6,
+        "coordinate_system": "Open GTA 6 Map (game map units)"
+      },
+      "edition": null,
+      "products": null,
+      "confidence": "community",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json"
+      ]
+    },
+    {
+      "id": "capri-classic",
+      "name": "Capri Classic",
+      "source_id": "vehicle-mod-shop-007",
+      "area": "Capri",
+      "region": "capri",
+      "specialty": "Muscle",
+      "position": {
+        "x": 305,
+        "y": 515.9,
+        "coordinate_system": "Open GTA 6 Map (game map units)"
+      },
+      "edition": null,
+      "products": null,
+      "confidence": "community",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json"
+      ]
+    },
+    {
+      "id": "two-wheel-fury-motorsports",
+      "name": "Two Wheel Fury Motorsports",
+      "source_id": "vehicle-mod-shop-008",
+      "area": "Vice City",
+      "region": "vice",
+      "specialty": "Sports Bikes",
+      "position": {
+        "x": 447.7,
+        "y": 577.8,
+        "coordinate_system": "Open GTA 6 Map (game map units)"
+      },
+      "edition": null,
+      "products": null,
+      "confidence": "community",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json"
+      ]
+    },
+    {
+      "id": "vice-auto-customs",
+      "name": "Vice Auto Customs",
+      "source_id": "vehicle-mod-shop-009",
+      "area": "Vice City",
+      "region": "vice",
+      "specialty": "Tuner",
+      "position": {
+        "x": 461.8,
+        "y": 499.8,
+        "coordinate_system": "Open GTA 6 Map (game map units)"
+      },
+      "edition": null,
+      "products": null,
+      "confidence": "community",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json"
+      ]
+    },
+    {
+      "id": "lowballers-customs",
+      "name": "Lowballers Customs",
+      "source_id": "vehicle-mod-shop-010",
+      "area": "Vice City",
+      "region": "vice",
+      "specialty": "Lowriders",
+      "position": {
+        "x": 441.8,
+        "y": 502.8,
+        "coordinate_system": "Open GTA 6 Map (game map units)"
+      },
+      "edition": null,
+      "products": null,
+      "confidence": "community",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json"
+      ]
+    },
+    {
+      "id": "vice-vinyl",
+      "name": "Vice Vinyl",
+      "source_id": "vehicle-mod-shop-011",
+      "area": "Vice City",
+      "region": "vice",
+      "specialty": "Vinyl",
+      "position": {
+        "x": 500,
+        "y": 459,
+        "coordinate_system": "Open GTA 6 Map (game map units)"
+      },
+      "edition": null,
+      "products": null,
+      "confidence": "community",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json"
+      ]
+    },
+    {
+      "id": "stockyard-speedshop",
+      "name": "Stockyard Speedshop",
+      "source_id": "vehicle-mod-shop-012",
+      "area": "Vice City",
+      "region": "vice",
+      "specialty": "Hot Rods",
+      "position": {
+        "x": 504.3,
+        "y": 451.1,
+        "coordinate_system": "Open GTA 6 Map (game map units)"
+      },
+      "edition": null,
+      "products": null,
+      "confidence": "community",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json"
+      ]
+    },
+    {
+      "id": "dirt-merchants",
+      "name": "Dirt Merchants",
+      "source_id": "vehicle-mod-shop-013",
+      "area": "Port Gellhorn",
+      "region": "gellhorn",
+      "specialty": "Dirt Bikes",
+      "position": {
+        "x": 311.8,
+        "y": 424.8,
+        "coordinate_system": "Open GTA 6 Map (game map units)"
+      },
+      "edition": null,
+      "products": null,
+      "confidence": "community",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json"
+      ]
+    },
+    {
+      "id": "wasteland-off-road",
+      "name": "Wasteland Off-Road",
+      "source_id": "vehicle-mod-shop-014",
+      "area": "Port Gellhorn",
+      "region": "gellhorn",
+      "specialty": "Off-Road",
+      "position": {
+        "x": 315,
+        "y": 379.9,
+        "coordinate_system": "Open GTA 6 Map (game map units)"
+      },
+      "edition": null,
+      "products": null,
+      "confidence": "community",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json"
+      ]
+    },
+    {
+      "id": "one-eyed-willies-auto-shop",
+      "name": "One-Eyed Willie’s Auto Shop",
+      "source_id": "vehicle-mod-shop-015",
+      "area": null,
+      "region": "vice",
+      "specialty": "Off-Road",
+      "position": {
+        "x": 454.3,
+        "y": 335.2,
+        "coordinate_system": "Open GTA 6 Map (game map units)"
+      },
+      "edition": "ultimate",
+      "products": null,
+      "confidence": "community",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json"
+      ]
+    },
+    {
+      "id": "ledford-motorcycle-workshop",
+      "name": "Ledford Motorcycle Workshop",
+      "source_id": "vehicle-mod-shop-016",
+      "area": null,
+      "region": "hamlet",
+      "specialty": "Chopper",
+      "position": {
+        "x": 339.6,
+        "y": 294.8,
+        "coordinate_system": "Open GTA 6 Map (game map units)"
+      },
+      "edition": null,
+      "products": null,
+      "confidence": "community",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json"
+      ]
+    }
+  ]
+}
