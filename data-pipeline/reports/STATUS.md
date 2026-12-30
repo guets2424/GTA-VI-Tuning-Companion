@@ -20,3 +20,12 @@ Aucune entrée de production n'a été importée. Lot 001 préparé à partir de
 - 44 fiches prêtes au contrôle humain (25 modèles, 19 variantes) ; 16 en attente du booléen is_standout. « One-off version » est utilisé comme indice de Standout, à recouper avec la nomenclature en jeu ; les 19 parents sont à confirmer lors des lots suivants. Aucun champ manquant estimé. Les 44 fusions sont des observations de la même source, pas 44 véhicules doublons. Les sources ne constituent pas une vérification indépendante.
 - Catalogue de production inchangé ; aucun déploiement.
 
+
+## NotHGM — croisement technique du lot 001 (30 décembre 2026)
+
+- Source : https://github.com/NotHGM/gta6-hash-database ; licence MIT pour les travaux propres à NotHGM, licences distinctes ou absentes pour certains apports tiers. Ne pas importer l'index communautaire en bloc. Le rapport contient l'attribution et la notice MIT.
+- Tables consultées : data/game/vehicles.tsv (324 modèles), data/save/vehicle_compendium.tsv (231 entrées). 324/324 hashes JOAAT recalculés identiques.
+- 60 fiches Leonida Bay comparées : 27 noms correspondants uniques, 1 ambigu (Ambulance), 32 sans correspondance exacte ; 22 des correspondances sont dans le compendium (19 de grade confirmé).
+- Six des 16 fiches en attente obtiennent une correspondance unique : Stanier, Dominator Buggy, Cheetah, Airport Bus, AML 205 et AML C2. Cheetah est un candidat solide au modèle de base ; la Stanier est listée mais le compendium la marque « held back » (pack). Rien ne prouve automatiquement le statut Standout des quatre autres.
+- Divergences de constructeur à contrôler : 300-H, APC, Avarus. Aucun remplacement automatique ; aucune nouvelle stat de performance, aucun prix ou atelier provenant des tables examinées.
+- Rapport : [lot_001_nothgm_crosscheck.json](lot_001_nothgm_crosscheck.json). Les 44 fiches précédemment préparées et les 16 en attente restent inchangées en attendant la revue. Aucun déploiement.
