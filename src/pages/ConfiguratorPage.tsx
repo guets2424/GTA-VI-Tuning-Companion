@@ -1,3 +1,12 @@
-import {Wrench} from 'lucide-react';
-import EmptyState from '../components/ui/EmptyState';
-export default function ConfiguratorPage(){return <EmptyState icon={Wrench} title="Atelier" description="Les modes libre et guidé seront développés aux étapes 3 et 4."/>;}
+import {useState} from 'react';
+import {datasets} from '../data';
+import StatBar from '../components/ui/StatBar';
+import PriceTag from '../components/ui/PriceTag';
+import {STAT_KEYS} from '../constants';
+import {STAT_LABELS} from '../utils/catalogue';
+import type {Vehicle} from '../types';
+export default function ConfiguratorPage({selected,onBrowse}:{selected:Vehicle|undefined;onBrowse:()=>void}){
+ const [mode,setMode]=useState<'free'|'guided'>('free');const [objective,setObjective]=useState('Course');
+ const offers=datasets.offers.items.filter(x=>x.vehicle_id===selected?.id);
+ return <section className="space-y-4"><h2 className="text-2xl font-bold">Atelier</h2>{!selected?<div className="rounded-2xl border border-app-border bg-app-surface p-4"><p>Sélectionnez un véhicule dans le catalogue.</p><button className="mt-3 min-h-11 rounded-xl bg-accent px-4 font-bold text-app-bg" onClick={onBrowse}>Choisir un véhicule</button></div>:<><div className="rounded-2xl border border-app-border bg-app-surface p-4"><h3 className="text-lg font-bold">{selected.name}</h3><p className="mt-1 text-sm text-app-muted">Enregistrement : <PriceTag value={selected.register_price}/></p><div className="mt-4 space-y-3">{STAT_KEYS.map(k=><StatBar key={k} label={STAT_LABELS[k]} base={selected.base_stats[k]}/>)}</div><p className="mt-4 text-sm">Préparation et total : <span className="text-app-muted">non calculables</span></p></div><div className="grid grid-cols-2 gap-2">{(['free','guided'] as const).map(m=><button key={m} aria-pressed={mode===m} onClick={()=>setMode(m)} className={'min-h-11 rounded-xl border '+(mode===m?'border-accent bg-accent text-app-bg':'border-app-border bg-app-surface')}>{m==='free'?'Libre':'Guidé'}</button>)}</div>{mode==='guided'&&<label className="block">Objectif<select value={objective} onChange={e=>setObjective(e.target.value)} className="mt-2 min-h-11 w-full rounded-xl border border-app-border bg-app-surface px-3">{['Course','Drift','Tout-terrain','Drag / Vitesse','Blindé / Braquage'].map(o=><option key={o}>{o}</option>)}</select></label>}<div className="rounded-2xl border border-app-border bg-app-surface p-4"><h3 className="font-semibold">{mode==='guided'?'Optimisation indisponible':'Pièces compatibles'}</h3><p className="mt-2 text-sm text-app-muted">{offers.length} offres documentées pour ce modèle. Les prix et gains ne sont pas estimés à partir de références techniques seules.</p><p className="mt-2 text-sm text-app-muted">{datasets.technical.items.length} références techniques recensées, non assimilées à des offres commerciales.</p></div></>}</section>
+}

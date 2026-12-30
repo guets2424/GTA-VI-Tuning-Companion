@@ -1,0 +1,2239 @@
+{
+  "lot": 3,
+  "raw": [
+    {
+      "id": "bugstars-burrito",
+      "name": "Bugstars Burrito",
+      "brand": "Declasse",
+      "class": "Vans",
+      "registration": "2400",
+      "source": "https://leonidabay.com/en/vehicles/bugstars-burrito"
+    },
+    {
+      "id": "bulldozer",
+      "name": "Bulldozer",
+      "brand": "HVY",
+      "class": "Industrial, construction & public service",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/bulldozer"
+    },
+    {
+      "id": "bullion-gauntlet",
+      "name": "Bullion Gauntlet",
+      "brand": "Bravado",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/bullion-gauntlet"
+    },
+    {
+      "id": "burning-cypher",
+      "name": "Burning Cypher",
+      "brand": "Übermacht",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/burning-cypher"
+    },
+    {
+      "id": "burnished-alvino",
+      "name": "Burnished Alvino",
+      "brand": "Principe",
+      "class": "Motorcycles",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/burnished-alvino"
+    },
+    {
+      "id": "burrito-1998",
+      "name": "Burrito",
+      "brand": "Declasse",
+      "class": "Vans",
+      "registration": "8000",
+      "source": "https://leonidabay.com/en/vehicles/burrito-1998"
+    },
+    {
+      "id": "bus",
+      "name": "Bus",
+      "brand": "Brute",
+      "class": "Industrial, construction & public service",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/bus"
+    },
+    {
+      "id": "busted-cheater-rebel",
+      "name": "Busted Cheater Rebel",
+      "brand": "Karin",
+      "class": "Pickup trucks & off-road",
+      "registration": "6750",
+      "source": "https://leonidabay.com/en/vehicles/busted-cheater-rebel"
+    },
+    {
+      "id": "buttermilk-comet-retro",
+      "name": "Buttermilk Comet Retro",
+      "brand": "Pfister",
+      "class": "Sports & supercars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/buttermilk-comet-retro"
+    },
+    {
+      "id": "buzzard",
+      "name": "Buzzard",
+      "brand": "Nagasaki / Bottcher",
+      "class": "Helicopters",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/buzzard"
+    },
+    {
+      "id": "buzzard-police",
+      "name": "Buzzard (police)",
+      "brand": "Bottcher",
+      "class": "Emergency, rescue & government",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/buzzard-police"
+    },
+    {
+      "id": "caddy",
+      "name": "Caddy",
+      "brand": "Nagasaki",
+      "class": "Pickup trucks & off-road",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/caddy"
+    },
+    {
+      "id": "caddy-1982",
+      "name": "Caddy (1982)",
+      "brand": "Nagasaki",
+      "class": "Pickup trucks & off-road",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/caddy-1982"
+    },
+    {
+      "id": "caliente-picador",
+      "name": "Caliente Picador",
+      "brand": "Declasse",
+      "class": "Muscle & personal luxury cars",
+      "registration": "2950",
+      "source": "https://leonidabay.com/en/vehicles/caliente-picador"
+    },
+    {
+      "id": "camo-caddy",
+      "name": "Camo Caddy",
+      "brand": "Maibatsu",
+      "class": "Industrial, construction & public service",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/camo-caddy"
+    },
+    {
+      "id": "candyman-scorcher",
+      "name": "Candyman Scorcher",
+      "brand": "Del Perro",
+      "class": "Bicycles & mobility devices",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/candyman-scorcher"
+    },
+    {
+      "id": "car-trailer",
+      "name": "Car trailer",
+      "brand": null,
+      "class": "Trailers",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/car-trailer"
+    },
+    {
+      "id": "caracara-4x4",
+      "name": "Caracara 4x4",
+      "brand": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "registration": "18500",
+      "source": "https://leonidabay.com/en/vehicles/caracara-4x4"
+    },
+    {
+      "id": "carbon-rs",
+      "name": "Carbon RS",
+      "brand": "Nagasaki",
+      "class": "Motorcycles",
+      "registration": "8750",
+      "source": "https://leonidabay.com/en/vehicles/carbon-rs"
+    },
+    {
+      "id": "cargobob",
+      "name": "Cargobob",
+      "brand": "Buckingham",
+      "class": "Helicopters",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/cargobob"
+    },
+    {
+      "id": "cavalcade-xl",
+      "name": "Cavalcade XL",
+      "brand": "Albany",
+      "class": "SUVs",
+      "registration": "28250",
+      "source": "https://leonidabay.com/en/vehicles/cavalcade-xl"
+    },
+    {
+      "id": "cb69",
+      "name": "CB69",
+      "brand": "Calder",
+      "class": "Boats",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/cb69"
+    },
+    {
+      "id": "celebration-caddy",
+      "name": "Celebration Caddy",
+      "brand": "Maibatsu",
+      "class": "Industrial, construction & public service",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/celebration-caddy"
+    },
+    {
+      "id": "cellerica-caddy",
+      "name": "Cellerica Caddy",
+      "brand": "Maibatsu",
+      "class": "Industrial, construction & public service",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/cellerica-caddy"
+    },
+    {
+      "id": "cellerica-shamal",
+      "name": "Cellerica Shamal",
+      "brand": "Buckingham",
+      "class": "Airplanes & airships",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/cellerica-shamal"
+    },
+    {
+      "id": "cereza-manana",
+      "name": "Cereza Manana",
+      "brand": "Albany",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/cereza-manana"
+    },
+    {
+      "id": "chameleon-elegy",
+      "name": "Chameleon Elegy",
+      "brand": "Annis",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/chameleon-elegy"
+    },
+    {
+      "id": "charred-toros",
+      "name": "Charred Toros",
+      "brand": "Pegassi",
+      "class": "SUVs",
+      "registration": "8950",
+      "source": "https://leonidabay.com/en/vehicles/charred-toros"
+    },
+    {
+      "id": "chavos-xs",
+      "name": "Chavos XS",
+      "brand": "Dinka",
+      "class": "Sedans & station wagons",
+      "registration": "4000",
+      "source": "https://leonidabay.com/en/vehicles/chavos-xs"
+    },
+    {
+      "id": "cheetah-1995",
+      "name": "Cheetah",
+      "brand": "Grotti",
+      "class": "Sports & supercars",
+      "registration": "32750",
+      "source": "https://leonidabay.com/en/vehicles/cheetah-1995"
+    },
+    {
+      "id": "1010-cheetah",
+      "name": "Cheetah 1010",
+      "brand": "Grotti",
+      "class": "Sports & supercars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/1010-cheetah"
+    },
+    {
+      "id": "cherry-bomb-chino",
+      "name": "Cherry Bomb Chino",
+      "brand": "Dundreary",
+      "class": "Muscle & personal luxury cars",
+      "registration": "5300",
+      "source": "https://leonidabay.com/en/vehicles/cherry-bomb-chino"
+    },
+    {
+      "id": "cherry-popper-boxville",
+      "name": "Cherry Popper Boxville",
+      "brand": "Brute",
+      "class": "Vans",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/cherry-popper-boxville"
+    },
+    {
+      "id": "cheshire-rebel",
+      "name": "Cheshire Rebel",
+      "brand": "Karin",
+      "class": "Pickup trucks & off-road",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/cheshire-rebel"
+    },
+    {
+      "id": "chino",
+      "name": "Chino",
+      "brand": "Vapid",
+      "class": "Muscle & personal luxury cars",
+      "registration": "17750",
+      "source": "https://leonidabay.com/en/vehicles/chino"
+    },
+    {
+      "id": "chrome-street-blazer",
+      "name": "Chrome Street Blazer",
+      "brand": "Nagasaki",
+      "class": "Motorcycles",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/chrome-street-blazer"
+    },
+    {
+      "id": "circles-of-hell-youga",
+      "name": "Circles of Hell Youga",
+      "brand": "Bravado",
+      "class": "Vans",
+      "registration": "3200",
+      "source": "https://leonidabay.com/en/vehicles/circles-of-hell-youga"
+    },
+    {
+      "id": "citrus-ganado",
+      "name": "Citrus Ganado",
+      "brand": "Vapid",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/citrus-ganado"
+    },
+    {
+      "id": "clarion",
+      "name": "Clarion",
+      "brand": "Clarion",
+      "class": "Boats & watercraft",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/clarion"
+    },
+    {
+      "id": "class-act-comet",
+      "name": "Class Act Comet",
+      "brand": "Pfister",
+      "class": "Sports & supercars",
+      "registration": "34250",
+      "source": "https://leonidabay.com/en/vehicles/class-act-comet"
+    },
+    {
+      "id": "cliffhanger",
+      "name": "Cliffhanger",
+      "brand": "Western Motorcycle Company",
+      "class": "Motorcycles",
+      "registration": "9400",
+      "source": "https://leonidabay.com/en/vehicles/cliffhanger"
+    },
+    {
+      "id": "cruise-ship",
+      "name": "Clipper II",
+      "brand": "Reef",
+      "class": "Boats",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/cruise-ship"
+    },
+    {
+      "id": "racer-blanco",
+      "name": "White-and-blue track car (BMW M4 type)",
+      "brand": null,
+      "class": "Sports & supercars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/racer-blanco"
+    },
+    {
+      "id": "vapid-police",
+      "name": "Vapid police cruiser (unnamed)",
+      "brand": null,
+      "class": "Service & transit",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/vapid-police"
+    },
+    {
+      "id": "cold-case-l35p",
+      "name": "Cold Case L35P",
+      "brand": "Lure Predator",
+      "class": "Boats",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/cold-case-l35p"
+    },
+    {
+      "id": "comet-retro-custom-2",
+      "name": "Comet '88",
+      "brand": "Pfister",
+      "class": "Sports & supercars",
+      "registration": "34250",
+      "source": "https://leonidabay.com/en/vehicles/comet-retro-custom-2"
+    },
+    {
+      "id": "comet-retro-custom",
+      "name": "Comet Retro Custom",
+      "brand": "Pfister",
+      "class": "Sports & supercars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/comet-retro-custom"
+    },
+    {
+      "id": "comet-s2",
+      "name": "Comet S2",
+      "brand": "Pfister",
+      "class": "Sports & supercars",
+      "registration": "31250",
+      "source": "https://leonidabay.com/en/vehicles/comet-s2"
+    },
+    {
+      "id": "dinghy",
+      "name": "Como",
+      "brand": "Nagasaki",
+      "class": "Boats",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/dinghy"
+    },
+    {
+      "id": "contender",
+      "name": "Contender",
+      "brand": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "registration": "29150",
+      "source": "https://leonidabay.com/en/vehicles/contender"
+    },
+    {
+      "id": "copperheads-gauntlet",
+      "name": "Copperheads Gauntlet",
+      "brand": "Bravado",
+      "class": "Muscle & personal luxury cars",
+      "registration": "28400",
+      "source": "https://leonidabay.com/en/vehicles/copperheads-gauntlet"
+    },
+    {
+      "id": "coquette-1964",
+      "name": "Coquette (1964)",
+      "brand": "Invetero",
+      "class": "Sports & supercars",
+      "registration": "29150",
+      "source": "https://leonidabay.com/en/vehicles/coquette-1964"
+    },
+    {
+      "id": "coquette-d10",
+      "name": "Coquette D10",
+      "brand": "Invetero",
+      "class": "Sports & supercars",
+      "registration": "28150",
+      "source": "https://leonidabay.com/en/vehicles/coquette-d10"
+    },
+    {
+      "id": "coquette-d10-pursuit",
+      "name": "Coquette D10 Pursuit",
+      "brand": "Invetero",
+      "class": "Emergency, rescue & government",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/coquette-d10-pursuit"
+    },
+    {
+      "id": "cotton-candy-devanity",
+      "name": "Cotton Candy Devanity",
+      "brand": "Albany",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/cotton-candy-devanity"
+    },
+    {
+      "id": "cousin-carlos-akane",
+      "name": "Cousin Carlo's Akane",
+      "brand": "Declasse",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/cousin-carlos-akane"
+    },
+    {
+      "id": "cr5013",
+      "name": "CR5013",
+      "brand": "MTL",
+      "class": "Industrial, construction & public service",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/cr5013"
+    },
+    {
+      "id": "crake",
+      "name": "Crake",
+      "brand": "Decker",
+      "class": "Helicopters",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/crake"
+    },
+    {
+      "id": "crake-police",
+      "name": "Crake (police)",
+      "brand": "Decker",
+      "class": "Emergency, rescue & government",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/crake-police"
+    },
+    {
+      "id": "crawler-1982",
+      "name": "Crawler",
+      "brand": "Canis",
+      "class": "Pickup trucks & off-road",
+      "registration": "7900",
+      "source": "https://leonidabay.com/en/vehicles/crawler-1982"
+    }
+  ],
+  "pending": [
+    {
+      "id": "caddy-1982",
+      "name": "Caddy (1982)",
+      "brand": "Nagasaki",
+      "class": "Pickup trucks & off-road",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/caddy-1982",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "caddy-1982",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "cruise-ship",
+      "name": "Clipper II",
+      "brand": "Reef",
+      "class": "Boats",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/cruise-ship",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "cruise-ship",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "racer-blanco",
+      "name": "White-and-blue track car (BMW M4 type)",
+      "brand": null,
+      "class": "Sports & supercars",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/racer-blanco",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "racer-blanco",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "vapid-police",
+      "name": "Vapid police cruiser (unnamed)",
+      "brand": null,
+      "class": "Service & transit",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/vapid-police",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "vapid-police",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "comet-retro-custom-2",
+      "name": "Comet '88",
+      "brand": "Pfister",
+      "class": "Sports & supercars",
+      "register_price": 34250,
+      "source_url": "https://leonidabay.com/en/vehicles/comet-retro-custom-2",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "comet-retro-custom-2",
+        "base": [],
+        "special": [
+          {
+            "id": "pfister-comet-88",
+            "set": ""
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "crawler-1982",
+      "name": "Crawler",
+      "brand": "Canis",
+      "class": "Pickup trucks & off-road",
+      "register_price": 7900,
+      "source_url": "https://leonidabay.com/en/vehicles/crawler-1982",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "crawler-1982",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "bus",
+      "field": "brand",
+      "candidates": [
+        {
+          "value": "Brute",
+          "source": "https://leonidabay.com/datos/vehiculos.json"
+        },
+        {
+          "value": "Whiffler",
+          "source": "https://gta6gang.com/data/vehicles.json"
+        }
+      ]
+    },
+    {
+      "id": "buzzard",
+      "field": "brand",
+      "candidates": [
+        {
+          "value": "Nagasaki / Bottcher",
+          "source": "https://leonidabay.com/datos/vehiculos.json"
+        },
+        {
+          "value": "Bottcher",
+          "source": "https://gta6gang.com/data/vehicles.json"
+        }
+      ]
+    },
+    {
+      "id": "caddy",
+      "field": "brand",
+      "candidates": [
+        {
+          "value": "Nagasaki",
+          "source": "https://leonidabay.com/datos/vehiculos.json"
+        },
+        {
+          "value": "Maibatsu",
+          "source": "https://gta6gang.com/data/vehicles.json"
+        }
+      ]
+    },
+    {
+      "id": "cargobob",
+      "field": "brand",
+      "candidates": [
+        {
+          "value": "Buckingham",
+          "source": "https://leonidabay.com/datos/vehiculos.json"
+        },
+        {
+          "value": "Hauners",
+          "source": "https://gta6gang.com/data/vehicles.json"
+        }
+      ]
+    },
+    {
+      "id": "dinghy",
+      "field": "brand",
+      "candidates": [
+        {
+          "value": "Nagasaki",
+          "source": "https://leonidabay.com/datos/vehiculos.json"
+        },
+        {
+          "value": "Dingus",
+          "source": "https://gta6gang.com/data/vehicles.json"
+        }
+      ]
+    },
+    {
+      "id": "contender",
+      "field": "brand",
+      "candidates": [
+        {
+          "value": "Vapid",
+          "source": "https://leonidabay.com/datos/vehiculos.json"
+        },
+        {
+          "value": "Karin",
+          "source": "https://gta6gang.com/data/vehicles.json"
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "bugstars-burrito",
+      "classification": {
+        "id": "bugstars-burrito",
+        "base": [],
+        "special": [
+          {
+            "id": "declasse-bugstars-burrito",
+            "set": "Throwback"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Burrito '98",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 2400,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 2400,
+            "source": "https://leonidabay.com/en/vehicles/bugstars-burrito"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 2260,
+            "source": "https://leonidabay.com/en/vehicles/bugstars-burrito"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "bulldozer",
+      "classification": {
+        "id": "bulldozer",
+        "base": [
+          "hvy-bulldozer"
+        ],
+        "special": [],
+        "timesaver": [
+          "hvy-bulldozer"
+        ],
+        "tech": [
+          {
+            "model": "bulldozer",
+            "compendium": null
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": {}
+    },
+    {
+      "id": "bullion-gauntlet",
+      "classification": {
+        "id": "bullion-gauntlet",
+        "base": [],
+        "special": [
+          {
+            "id": "bravado-bullion-gauntlet",
+            "set": "Ripped & Shredded"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Gauntlet Custom '69",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "burning-cypher",
+      "classification": {
+        "id": "burning-cypher",
+        "base": [],
+        "special": [
+          {
+            "id": "ubermacht-burning-cypher",
+            "set": "Stock Car"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Cypher",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "burnished-alvino",
+      "classification": {
+        "id": "burnished-alvino",
+        "base": [],
+        "special": [
+          {
+            "id": "principe-burnished-alvino",
+            "set": "Race Bikes"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Alvino V1",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "burrito-1998",
+      "classification": {
+        "id": "burrito-1998",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 8000,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 8000,
+            "source": "https://leonidabay.com/en/vehicles/burrito-1998"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 2365,
+            "source": "https://leonidabay.com/en/vehicles/burrito-1998"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "bus",
+      "classification": {
+        "id": "bus",
+        "base": [
+          "whiffler-bus"
+        ],
+        "special": [],
+        "timesaver": [
+          "whiffler-bus"
+        ],
+        "tech": [
+          {
+            "model": "bus2_frag",
+            "compendium": null
+          },
+          {
+            "model": "bus2",
+            "compendium": null
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "busted-cheater-rebel",
+      "classification": {
+        "id": "busted-cheater-rebel",
+        "base": [],
+        "special": [
+          {
+            "id": "karin-busted-cheater-rebel",
+            "set": "Leonida Man"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Rebel '84",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 6750,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 6750,
+            "source": "https://leonidabay.com/en/vehicles/busted-cheater-rebel"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 2035,
+            "source": "https://leonidabay.com/en/vehicles/busted-cheater-rebel"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "buttermilk-comet-retro",
+      "classification": {
+        "id": "buttermilk-comet-retro",
+        "base": [],
+        "special": [
+          {
+            "id": "pfister-buttermilk-comet-retro",
+            "set": "Blinged Up"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Comet '88",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "buzzard",
+      "classification": {
+        "id": "buzzard",
+        "base": [
+          "bottcher-buzzard"
+        ],
+        "special": [],
+        "timesaver": [
+          "bottcher-buzzard"
+        ],
+        "tech": [
+          {
+            "model": "buzzard",
+            "compendium": null
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "buzzard-police",
+      "classification": {
+        "id": "buzzard-police",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "caddy",
+      "classification": {
+        "id": "caddy",
+        "base": [
+          "maibatsu-caddy"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "caddy",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "caliente-picador",
+      "classification": {
+        "id": "caliente-picador",
+        "base": [],
+        "special": [
+          {
+            "id": "declasse-caliente-picador",
+            "set": "Hot Rods"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Picador '72",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 2950,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 2950,
+            "source": "https://leonidabay.com/en/vehicles/caliente-picador"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 7520,
+            "source": "https://leonidabay.com/en/vehicles/caliente-picador"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "camo-caddy",
+      "classification": {
+        "id": "camo-caddy",
+        "base": [],
+        "special": [
+          {
+            "id": "maibatsu-camo-caddy",
+            "set": "Swamp Style"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Caddy",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "candyman-scorcher",
+      "classification": {
+        "id": "candyman-scorcher",
+        "base": [],
+        "special": [
+          {
+            "id": "del-perro-candyman-scorcher",
+            "set": "Pedal Power"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Scorcher",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "car-trailer",
+      "classification": {
+        "id": "car-trailer",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "caracara-4x4",
+      "classification": {
+        "id": "caracara-4x4",
+        "base": [
+          "vapid-caracara-4x4"
+        ],
+        "special": [],
+        "timesaver": [
+          "vapid-caracara-4x4"
+        ],
+        "tech": [
+          {
+            "model": "caracara4x4",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 18500,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 18500,
+            "source": "https://leonidabay.com/en/vehicles/caracara-4x4"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 2950,
+            "source": "https://leonidabay.com/en/vehicles/caracara-4x4"
+          }
+        ]
+      },
+      "external_stats_sources": {}
+    },
+    {
+      "id": "carbon-rs",
+      "classification": {
+        "id": "carbon-rs",
+        "base": [
+          "nagasaki-carbon-rs"
+        ],
+        "special": [],
+        "timesaver": [
+          "nagasaki-carbon-rs"
+        ],
+        "tech": [
+          {
+            "model": "carbonrs",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 6.7,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 7.7,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 7.6,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 2.3,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "register_price": [
+          {
+            "value": 8750,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 8750,
+            "source": "https://leonidabay.com/en/vehicles/carbon-rs"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 2640,
+            "source": "https://leonidabay.com/en/vehicles/carbon-rs"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "nettoge-fastest"
+        ],
+        "acceleration": [
+          "nettoge-fastest"
+        ],
+        "handling": [
+          "nettoge-fastest"
+        ],
+        "offroad": [
+          "nettoge-fastest"
+        ]
+      }
+    },
+    {
+      "id": "cargobob",
+      "classification": {
+        "id": "cargobob",
+        "base": [
+          "hauners-cargobob"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "cargobob",
+            "compendium": null
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "cavalcade-xl",
+      "classification": {
+        "id": "cavalcade-xl",
+        "base": [
+          "albany-cavalcade-xl"
+        ],
+        "special": [],
+        "timesaver": [
+          "albany-cavalcade-xl"
+        ],
+        "tech": [
+          {
+            "model": "cavalcade3",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 28250,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 28250,
+            "source": "https://leonidabay.com/en/vehicles/cavalcade-xl"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 8850,
+            "source": "https://leonidabay.com/en/vehicles/cavalcade-xl"
+          }
+        ]
+      },
+      "external_stats_sources": {}
+    },
+    {
+      "id": "cb69",
+      "classification": {
+        "id": "cb69",
+        "base": [
+          "calder-cb69"
+        ],
+        "special": [],
+        "timesaver": [
+          "calder-cb69"
+        ],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": {}
+    },
+    {
+      "id": "celebration-caddy",
+      "classification": {
+        "id": "celebration-caddy",
+        "base": [],
+        "special": [
+          {
+            "id": "maibatsu-celebration-caddy",
+            "set": "Leonida Man"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Caddy '82",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "cellerica-caddy",
+      "classification": {
+        "id": "cellerica-caddy",
+        "base": [],
+        "special": [
+          {
+            "id": "cellerica-caddy",
+            "set": "Leonida Man"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Caddy",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "cellerica-shamal",
+      "classification": {
+        "id": "cellerica-shamal",
+        "base": [],
+        "special": [
+          {
+            "id": "buckingham-cellerica-shamal",
+            "set": "Ultra-Luxe"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Shamal",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "cereza-manana",
+      "classification": {
+        "id": "cereza-manana",
+        "base": [],
+        "special": [
+          {
+            "id": "albany-cereza-manana",
+            "set": "Lowriders"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Manana '77",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "chameleon-elegy",
+      "classification": {
+        "id": "chameleon-elegy",
+        "base": [],
+        "special": [
+          {
+            "id": "annis-chameleon-elegy",
+            "set": "Street Racer"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Elegy '90",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "charred-toros",
+      "classification": {
+        "id": "charred-toros",
+        "base": [],
+        "special": [
+          {
+            "id": "pegassi-charred-toros",
+            "set": "Donks"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Toros",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 8950,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 8950,
+            "source": "https://leonidabay.com/en/vehicles/charred-toros"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 22835,
+            "source": "https://leonidabay.com/en/vehicles/charred-toros"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "chavos-xs",
+      "classification": {
+        "id": "chavos-xs",
+        "base": [
+          "dinka-chavos-xs"
+        ],
+        "special": [],
+        "timesaver": [
+          "dinka-chavos-xs"
+        ],
+        "tech": [
+          {
+            "model": "chavosxs",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 4000,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 4000,
+            "source": "https://leonidabay.com/en/vehicles/chavos-xs"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 550,
+            "source": "https://leonidabay.com/en/vehicles/chavos-xs"
+          }
+        ]
+      },
+      "external_stats_sources": {}
+    },
+    {
+      "id": "cheetah-1995",
+      "classification": {
+        "id": "cheetah-1995",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 32750,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 32750,
+            "source": "https://leonidabay.com/en/vehicles/cheetah-1995"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 16775,
+            "source": "https://leonidabay.com/en/vehicles/cheetah-1995"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "1010-cheetah",
+      "classification": {
+        "id": "1010-cheetah",
+        "base": [],
+        "special": [
+          {
+            "id": "grotti-cheetah-1010",
+            "set": "Ultra-Luxe"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Cheetah '95",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "cherry-bomb-chino",
+      "classification": {
+        "id": "cherry-bomb-chino",
+        "base": [],
+        "special": [
+          {
+            "id": "dundreary-cherry-bomb-chino",
+            "set": "Ripped & Shredded"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Chino '65",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 5300,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 5300,
+            "source": "https://leonidabay.com/en/vehicles/cherry-bomb-chino"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 13695,
+            "source": "https://leonidabay.com/en/vehicles/cherry-bomb-chino"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "cherry-popper-boxville",
+      "classification": {
+        "id": "cherry-popper-boxville",
+        "base": [],
+        "special": [
+          {
+            "id": "brute-cherry-popper-boxville",
+            "set": "Topper"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Boxville",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "cheshire-rebel",
+      "classification": {
+        "id": "cheshire-rebel",
+        "base": [],
+        "special": [
+          {
+            "id": "karin-cheshire-rebel",
+            "set": "Demolition Derby"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Rebel '84",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "chino",
+      "classification": {
+        "id": "chino",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 17750,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 17750,
+            "source": "https://leonidabay.com/en/vehicles/chino"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 5335,
+            "source": "https://leonidabay.com/en/vehicles/chino"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "chrome-street-blazer",
+      "classification": {
+        "id": "chrome-street-blazer",
+        "base": [],
+        "special": [
+          {
+            "id": "nagasaki-chrome-street-blazer",
+            "set": "All-Terrain"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Street Blazer",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "circles-of-hell-youga",
+      "classification": {
+        "id": "circles-of-hell-youga",
+        "base": [],
+        "special": [
+          {
+            "id": "bravado-circles-of-hell-youga",
+            "set": "Fine Art"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Youga XL '79",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 3200,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 3200,
+            "source": "https://leonidabay.com/en/vehicles/circles-of-hell-youga"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 3190,
+            "source": "https://leonidabay.com/en/vehicles/circles-of-hell-youga"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "citrus-ganado",
+      "classification": {
+        "id": "citrus-ganado",
+        "base": [],
+        "special": [
+          {
+            "id": "vapid-citrus-ganado",
+            "set": "Ripped & Shredded"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Ganado '70",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "clarion",
+      "classification": {
+        "id": "clarion",
+        "base": [
+          "clarion"
+        ],
+        "special": [],
+        "timesaver": [
+          "clarion"
+        ],
+        "tech": [
+          {
+            "model": "clarion",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": {}
+    },
+    {
+      "id": "class-act-comet",
+      "classification": {
+        "id": "class-act-comet",
+        "base": [],
+        "special": [
+          {
+            "id": "pfister-class-act-comet",
+            "set": "Retro"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Comet '88",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 34250,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 34250,
+            "source": "https://leonidabay.com/en/vehicles/class-act-comet"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 11050,
+            "source": "https://leonidabay.com/en/vehicles/class-act-comet"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "cliffhanger",
+      "classification": {
+        "id": "cliffhanger",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 9400,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 9400,
+            "source": "https://leonidabay.com/en/vehicles/cliffhanger"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 2805,
+            "source": "https://leonidabay.com/en/vehicles/cliffhanger"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "cold-case-l35p",
+      "classification": {
+        "id": "cold-case-l35p",
+        "base": [],
+        "special": [
+          {
+            "id": "lure-predator-cold-case-l35p",
+            "set": "Law & Order"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "comet-retro-custom",
+      "classification": {
+        "id": "comet-retro-custom",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "comet-s2",
+      "classification": {
+        "id": "comet-s2",
+        "base": [
+          "pfister-comet-s2"
+        ],
+        "special": [],
+        "timesaver": [
+          "pfister-comet-s2"
+        ],
+        "tech": [
+          {
+            "model": "comet7",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 7.7,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 8,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 7.6,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 3.6,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "register_price": [
+          {
+            "value": 31250,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 31250,
+            "source": "https://leonidabay.com/en/vehicles/comet-s2"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 16500,
+            "source": "https://leonidabay.com/en/vehicles/comet-s2"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "nettoge-fastest"
+        ],
+        "acceleration": [
+          "nettoge-fastest"
+        ],
+        "handling": [
+          "nettoge-fastest"
+        ],
+        "offroad": [
+          "nettoge-fastest"
+        ]
+      }
+    },
+    {
+      "id": "dinghy",
+      "classification": {
+        "id": "dinghy",
+        "base": [
+          "dingus-como"
+        ],
+        "special": [],
+        "timesaver": [
+          "dingus-como"
+        ],
+        "tech": [
+          {
+            "model": "dinghy",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "contender",
+      "classification": {
+        "id": "contender",
+        "base": [
+          "karin-contender"
+        ],
+        "special": [],
+        "timesaver": [
+          "karin-contender"
+        ],
+        "tech": [
+          {
+            "model": "contender",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 29150,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 29150,
+            "source": "https://leonidabay.com/en/vehicles/contender"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 12320,
+            "source": "https://leonidabay.com/en/vehicles/contender"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "copperheads-gauntlet",
+      "classification": {
+        "id": "copperheads-gauntlet",
+        "base": [],
+        "special": [
+          {
+            "id": "bravado-copperheads-gauntlet",
+            "set": "Clout Chaser"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Gauntlet Hellfire",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 28400,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 28400,
+            "source": "https://leonidabay.com/en/vehicles/copperheads-gauntlet"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 10120,
+            "source": "https://leonidabay.com/en/vehicles/copperheads-gauntlet"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "coquette-1964",
+      "classification": {
+        "id": "coquette-1964",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 29150,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 29150,
+            "source": "https://leonidabay.com/en/vehicles/coquette-1964"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 12320,
+            "source": "https://leonidabay.com/en/vehicles/coquette-1964"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "coquette-d10",
+      "classification": {
+        "id": "coquette-d10",
+        "base": [
+          "invetero-coquette-d10"
+        ],
+        "special": [],
+        "timesaver": [
+          "invetero-coquette-d10"
+        ],
+        "tech": [
+          {
+            "model": "coquette4",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 7,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 7.5,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 6.5,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 3.6,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "register_price": [
+          {
+            "value": 28150,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 28150,
+            "source": "https://leonidabay.com/en/vehicles/coquette-d10"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 9350,
+            "source": "https://leonidabay.com/en/vehicles/coquette-d10"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "nettoge-fastest"
+        ],
+        "acceleration": [
+          "nettoge-fastest"
+        ],
+        "handling": [
+          "nettoge-fastest"
+        ],
+        "offroad": [
+          "nettoge-fastest"
+        ]
+      }
+    },
+    {
+      "id": "coquette-d10-pursuit",
+      "classification": {
+        "id": "coquette-d10-pursuit",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "cotton-candy-devanity",
+      "classification": {
+        "id": "cotton-candy-devanity",
+        "base": [],
+        "special": [
+          {
+            "id": "albany-cotton-candy-devanity",
+            "set": "Girlypop"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "cousin-carlos-akane",
+      "classification": {
+        "id": "cousin-carlos-akane",
+        "base": [],
+        "special": [
+          {
+            "id": "declasse-cousin-carlos-akane",
+            "set": "Topper"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Akane",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "cr5013",
+      "classification": {
+        "id": "cr5013",
+        "base": [
+          "mtl-cr5013"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "crane",
+            "compendium": null
+          }
+        ],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "crake",
+      "classification": {
+        "id": "crake",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "crake",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "crake-police",
+      "classification": {
+        "id": "crake-police",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "field_evidence": {},
+      "external_stats_sources": null
+    }
+  ],
+  "summary": {
+    "examined": 60,
+    "ready": 54,
+    "pending": 6,
+    "base": 26,
+    "standout": 28,
+    "duplicate_ids_merged": 0,
+    "conflicts": 6,
+    "missing": {
+      "brand": 7,
+      "class": 0,
+      "register_price": 34,
+      "sell_value": 34,
+      "specialist_shop_id": 52,
+      "image_url": 54,
+      "base_model_id": 20,
+      "speed": 51,
+      "acceleration": 51,
+      "handling": 51,
+      "offroad": 51,
+      "strength": 54
+    }
+  }
+}

@@ -1,0 +1,2147 @@
+{
+  "lot": 10,
+  "raw": [
+    {
+      "id": "soaring-phoenix",
+      "name": "Soaring Phoenix",
+      "brand": "Imponte",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/soaring-phoenix"
+    },
+    {
+      "id": "sojourn",
+      "name": "Sojourn",
+      "brand": "Bravado",
+      "class": "Vans",
+      "registration": "6500",
+      "source": "https://leonidabay.com/en/vehicles/sojourn"
+    },
+    {
+      "id": "sojourn-taxi",
+      "name": "Sojourn (taxi)",
+      "brand": "Bravado",
+      "class": "Vans",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/sojourn-taxi"
+    },
+    {
+      "id": "sovereign-107",
+      "name": "Sovereign 107",
+      "brand": "Western Motorcycle Company",
+      "class": "Motorcycles",
+      "registration": "6150",
+      "source": "https://leonidabay.com/en/vehicles/sovereign-107"
+    },
+    {
+      "id": "spec-ops-boomazoom",
+      "name": "Spec Ops Boomazoom",
+      "brand": "Maibatsu",
+      "class": "Motorcycles",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/spec-ops-boomazoom"
+    },
+    {
+      "id": "speedo",
+      "name": "Speedo",
+      "brand": "Vapid",
+      "class": "Vans",
+      "registration": "6750",
+      "source": "https://leonidabay.com/en/vehicles/speedo"
+    },
+    {
+      "id": "seashark",
+      "name": "Speedophile Seashark",
+      "brand": "Speedophile",
+      "class": "Boats & watercraft",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/seashark"
+    },
+    {
+      "id": "speedy-boomazoom",
+      "name": "Speedy Boomazoom",
+      "brand": "Maibatsu",
+      "class": "Motorcycles",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/speedy-boomazoom"
+    },
+    {
+      "id": "spiderweb-coquette",
+      "name": "Spiderweb Coquette",
+      "brand": "Invetero",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/spiderweb-coquette"
+    },
+    {
+      "id": "splattered-vitello",
+      "name": "Splattered Vitello",
+      "brand": "Pegassi",
+      "class": "Sports & supercars",
+      "registration": "43750",
+      "source": "https://leonidabay.com/en/vehicles/splattered-vitello"
+    },
+    {
+      "id": "springtime-sungrazer",
+      "name": "Springtime Sungrazer",
+      "brand": "Sirius",
+      "class": "Sedans & station wagons",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/springtime-sungrazer"
+    },
+    {
+      "id": "spritz",
+      "name": "Spritz",
+      "brand": "Benefactor",
+      "class": "Vans",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/spritz"
+    },
+    {
+      "id": "stallion",
+      "name": "Stallion",
+      "brand": "Classique",
+      "class": "Muscle & personal luxury cars",
+      "registration": "10650",
+      "source": "https://leonidabay.com/en/vehicles/stallion"
+    },
+    {
+      "id": "stanier-1955",
+      "name": "Stanier (1955)",
+      "brand": "Vapid",
+      "class": "Sedans & station wagons",
+      "registration": "14500",
+      "source": "https://leonidabay.com/en/vehicles/stanier-1955"
+    },
+    {
+      "id": "stanier-g2",
+      "name": "Stanier G2",
+      "brand": "Vapid",
+      "class": "Sedans & station wagons",
+      "registration": "3650",
+      "source": "https://leonidabay.com/en/vehicles/stanier-g2"
+    },
+    {
+      "id": "stanier-g2-taxi",
+      "name": "Stanier G2 (taxi)",
+      "brand": "Vapid",
+      "class": "Sedans & station wagons",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/stanier-g2-taxi"
+    },
+    {
+      "id": "police-cruiser",
+      "name": "Stanier G2 Police Cruiser",
+      "brand": "Vapid",
+      "class": "Emergency, rescue & government",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/police-cruiser"
+    },
+    {
+      "id": "status-rsx",
+      "name": "Status RSX",
+      "brand": "Grotti",
+      "class": "Sports & supercars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/status-rsx"
+    },
+    {
+      "id": "stockade",
+      "name": "Stockade",
+      "brand": "Brute",
+      "class": "Trucks",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/stockade"
+    },
+    {
+      "id": "stockade-99-police",
+      "name": "Stockade Police '99",
+      "brand": "Interstate",
+      "class": "Emergency, rescue & government",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/stockade-99-police"
+    },
+    {
+      "id": "stolen-valor-300-h",
+      "name": "Stolen Valor 300-H",
+      "brand": "Lapwing",
+      "class": "Airplanes & airships",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/stolen-valor-300-h"
+    },
+    {
+      "id": "streamer216-2",
+      "name": "Streamer 216-C",
+      "brand": "Lapwing",
+      "class": "Airplanes & airships",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/streamer216-2"
+    },
+    {
+      "id": "street-art-squalo",
+      "name": "Street Art Squalo",
+      "brand": "Shitzu",
+      "class": "Boats",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/street-art-squalo"
+    },
+    {
+      "id": "blazer-2",
+      "name": "Street Blazer",
+      "brand": "Nagasaki",
+      "class": "Motorcycles",
+      "registration": "4650",
+      "source": "https://leonidabay.com/en/vehicles/blazer-2"
+    },
+    {
+      "id": "sugoi",
+      "name": "Sugoi",
+      "brand": "Dinka",
+      "class": "Compacts & hatchbacks",
+      "registration": "11650",
+      "source": "https://leonidabay.com/en/vehicles/sugoi"
+    },
+    {
+      "id": "sultan",
+      "name": "Sultan",
+      "brand": "Karin",
+      "class": "Sedans & station wagons",
+      "registration": "5400",
+      "source": "https://leonidabay.com/en/vehicles/sultan"
+    },
+    {
+      "id": "sungrazer-1961",
+      "name": "Sungrazer",
+      "brand": "Sirius",
+      "class": "Compacts & hatchbacks",
+      "registration": "15500",
+      "source": "https://leonidabay.com/en/vehicles/sungrazer-1961"
+    },
+    {
+      "id": "sunrise-emperor",
+      "name": "Sunrise Emperor",
+      "brand": "Albany",
+      "class": "Sedans & station wagons",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/sunrise-emperor"
+    },
+    {
+      "id": "sunset-sanchez",
+      "name": "Sunset Sanchez",
+      "brand": "Maibatsu",
+      "class": "Motorcycles",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/sunset-sanchez"
+    },
+    {
+      "id": "supervolito",
+      "name": "SuperVolito",
+      "brand": "Buckingham",
+      "class": "Helicopters",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/supervolito"
+    },
+    {
+      "id": "survivor-riata",
+      "name": "Survivor Riata",
+      "brand": "Vapid",
+      "class": "SUVs",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/survivor-riata"
+    },
+    {
+      "id": "swamp-blaster",
+      "name": "Swamp Blaster",
+      "brand": "Bravado",
+      "class": "Pickup trucks & off-road",
+      "registration": "5000",
+      "source": "https://leonidabay.com/en/vehicles/swamp-blaster"
+    },
+    {
+      "id": "swampy-sals-caddy",
+      "name": "Swampy Sal's Caddy",
+      "brand": "Maibatsu",
+      "class": "Industrial, construction & public service",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/swampy-sals-caddy"
+    },
+    {
+      "id": "sweet-land-caddy",
+      "name": "Sweet Land Caddy",
+      "brand": "Maibatsu",
+      "class": "Industrial, construction & public service",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/sweet-land-caddy"
+    },
+    {
+      "id": "swift",
+      "name": "Swift",
+      "brand": "Maibatsu",
+      "class": "Helicopters",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/swift"
+    },
+    {
+      "id": "taco-van",
+      "name": "Taco Van",
+      "brand": "Brute",
+      "class": "Vans",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/taco-van"
+    },
+    {
+      "id": "tactical-caddy",
+      "name": "Tactical Caddy",
+      "brand": "Maibatsu",
+      "class": "Industrial, construction & public service",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/tactical-caddy"
+    },
+    {
+      "id": "tailgater-s",
+      "name": "Tailgater S",
+      "brand": "Obey",
+      "class": "Compacts & hatchbacks",
+      "registration": "7650",
+      "source": "https://leonidabay.com/en/vehicles/tailgater-s"
+    },
+    {
+      "id": "tao",
+      "name": "Tao",
+      "brand": "Nagasaki Marine",
+      "class": "Boats",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/tao"
+    },
+    {
+      "id": "tap-tap-walton",
+      "name": "Tap-Tap Walton",
+      "brand": "Declasse",
+      "class": "Pickup trucks & off-road",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/tap-tap-walton"
+    },
+    {
+      "id": "tempesta-police",
+      "name": "Tempesta (police)",
+      "brand": "Pegassi",
+      "class": "Emergency, rescue & government",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/tempesta-police"
+    },
+    {
+      "id": "teniente-manana",
+      "name": "Teniente Manana",
+      "brand": "Albany",
+      "class": "Muscle & personal luxury cars",
+      "registration": "1450",
+      "source": "https://leonidabay.com/en/vehicles/teniente-manana"
+    },
+    {
+      "id": "th42-telehandler",
+      "name": "TH42 Telehandler",
+      "brand": "HVY",
+      "class": "Industrial, construction & public service",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/th42-telehandler"
+    },
+    {
+      "id": "thicc-esskey",
+      "name": "Thicc Esskey",
+      "brand": "Principe",
+      "class": "Motorcycles",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/thicc-esskey"
+    },
+    {
+      "id": "third-eye-youga",
+      "name": "Third Eye Youga",
+      "brand": "Bravado",
+      "class": "Vans",
+      "registration": "5400",
+      "source": "https://leonidabay.com/en/vehicles/third-eye-youga"
+    },
+    {
+      "id": "thirsty-grouse",
+      "name": "Thirsty Grouse",
+      "brand": "Willard",
+      "class": "Sedans & station wagons",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/thirsty-grouse"
+    },
+    {
+      "id": "thrax",
+      "name": "Thrax",
+      "brand": "Truffade",
+      "class": "Sports & supercars",
+      "registration": "100000",
+      "source": "https://leonidabay.com/en/vehicles/thrax"
+    },
+    {
+      "id": "torlan",
+      "name": "Torlan",
+      "brand": "Calder",
+      "class": "Boats",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/torlan"
+    },
+    {
+      "id": "tormentor-street-blazer",
+      "name": "Tormentor Street Blazer",
+      "brand": "Nagasaki",
+      "class": "Motorcycles",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/tormentor-street-blazer"
+    },
+    {
+      "id": "toros",
+      "name": "Toros",
+      "brand": "Pegassi",
+      "class": "SUVs",
+      "registration": "29900",
+      "source": "https://leonidabay.com/en/vehicles/toros"
+    },
+    {
+      "id": "tow-truck",
+      "name": "Tow Truck",
+      "brand": "Vapid",
+      "class": "Industrial, construction & public service",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/tow-truck"
+    },
+    {
+      "id": "tr5000",
+      "name": "TR5000",
+      "brand": null,
+      "class": "Trains",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/tr5000"
+    },
+    {
+      "id": "trailer-box",
+      "name": "Trailer (box)",
+      "brand": null,
+      "class": "Trailers",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/trailer-box"
+    },
+    {
+      "id": "trailer-flatbed",
+      "name": "Trailer (flatbed)",
+      "brand": null,
+      "class": "Trailers",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/trailer-flatbed"
+    },
+    {
+      "id": "trailer-tanker",
+      "name": "Trailer (tanker)",
+      "brand": "Brute",
+      "class": "Trailers",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/trailer-tanker"
+    },
+    {
+      "id": "transgressor-1967",
+      "name": "Transgressor",
+      "brand": "Sirius",
+      "class": "Muscle & personal luxury cars",
+      "registration": "21500",
+      "source": "https://leonidabay.com/en/vehicles/transgressor-1967"
+    },
+    {
+      "id": "transient",
+      "name": "Transient",
+      "brand": "Willard",
+      "class": "Sedans & station wagons",
+      "registration": "7150",
+      "source": "https://leonidabay.com/en/vehicles/transient"
+    },
+    {
+      "id": "trash-rebel",
+      "name": "Trash Rebel",
+      "brand": "Karin",
+      "class": "Pickup trucks & off-road",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/trash-rebel"
+    },
+    {
+      "id": "trippin-picador",
+      "name": "Trippin' Picador",
+      "brand": "Declasse",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/trippin-picador"
+    },
+    {
+      "id": "tropic-dawn-youga",
+      "name": "Tropic Dawn Youga",
+      "brand": "Bravado",
+      "class": "Vans",
+      "registration": "3200",
+      "source": "https://leonidabay.com/en/vehicles/tropic-dawn-youga"
+    }
+  ],
+  "pending": [
+    {
+      "id": "stanier-1955",
+      "name": "Stanier (1955)",
+      "brand": "Vapid",
+      "class": "Sedans & station wagons",
+      "register_price": 14500,
+      "source_url": "https://leonidabay.com/en/vehicles/stanier-1955",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "stanier-1955",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "stockade-99-police",
+      "name": "Stockade Police '99",
+      "brand": "Interstate",
+      "class": "Emergency, rescue & government",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/stockade-99-police",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "stockade-99-police",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "tempesta-police",
+      "name": "Tempesta (police)",
+      "brand": "Pegassi",
+      "class": "Emergency, rescue & government",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/tempesta-police",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "tempesta-police",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "tow-truck",
+      "name": "Tow Truck",
+      "brand": "Vapid",
+      "class": "Industrial, construction & public service",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/tow-truck",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "tow-truck",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "tr5000",
+      "name": "TR5000",
+      "brand": null,
+      "class": "Trains",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/tr5000",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "tr5000",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "tankercar",
+            "compendium": null
+          }
+        ],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "trailer-box",
+      "name": "Trailer (box)",
+      "brand": null,
+      "class": "Trailers",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/trailer-box",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "trailer-box",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "sovereign-107",
+      "field": "brand",
+      "candidates": [
+        {
+          "value": "Western Motorcycle Company",
+          "source": "https://leonidabay.com/datos/vehiculos.json"
+        },
+        {
+          "value": "Western",
+          "source": "https://gta6gang.com/data/vehicles.json"
+        }
+      ]
+    },
+    {
+      "id": "sultan",
+      "field": "brand",
+      "candidates": [
+        {
+          "value": "Karin",
+          "source": "https://leonidabay.com/datos/vehiculos.json"
+        },
+        {
+          "value": "Emperor",
+          "source": "https://gta6gang.com/data/vehicles.json"
+        }
+      ]
+    },
+    {
+      "id": "swift",
+      "field": "brand",
+      "candidates": [
+        {
+          "value": "Maibatsu",
+          "source": "https://leonidabay.com/datos/vehiculos.json"
+        },
+        {
+          "value": "Buckingham",
+          "source": "https://gta6gang.com/data/vehicles.json"
+        }
+      ]
+    },
+    {
+      "id": "tao",
+      "field": "brand",
+      "candidates": [
+        {
+          "value": "Nagasaki Marine",
+          "source": "https://leonidabay.com/datos/vehiculos.json"
+        },
+        {
+          "value": "Nagasaki",
+          "source": "https://gta6gang.com/data/vehicles.json"
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "soaring-phoenix",
+      "classification": {
+        "id": "soaring-phoenix",
+        "base": [],
+        "special": [
+          {
+            "id": "imponte-soaring-phoenix",
+            "set": "Ripped & Shredded"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Phoenix '77",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "sojourn",
+      "classification": {
+        "id": "sojourn",
+        "base": [
+          "bravado-sojourn"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "minivan",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 6500,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 6500,
+            "source": "https://leonidabay.com/en/vehicles/sojourn"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 1980,
+            "source": "https://leonidabay.com/en/vehicles/sojourn"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "sojourn-taxi",
+      "classification": {
+        "id": "sojourn-taxi",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "sovereign-107",
+      "classification": {
+        "id": "sovereign-107",
+        "base": [
+          "western-sovereign-107"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "sovereign107",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 6150,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 6150,
+            "source": "https://leonidabay.com/en/vehicles/sovereign-107"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 1815,
+            "source": "https://leonidabay.com/en/vehicles/sovereign-107"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "spec-ops-boomazoom",
+      "classification": {
+        "id": "spec-ops-boomazoom",
+        "base": [],
+        "special": [
+          {
+            "id": "maibatsu-spec-ops-boomazoom",
+            "set": "Swamp Style"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Boomazoom",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "speedo",
+      "classification": {
+        "id": "speedo",
+        "base": [
+          "vapid-speedo"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "speedo",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 6750,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 6750,
+            "source": "https://leonidabay.com/en/vehicles/speedo"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 2035,
+            "source": "https://leonidabay.com/en/vehicles/speedo"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "seashark",
+      "classification": {
+        "id": "seashark",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "seashark",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "speedy-boomazoom",
+      "classification": {
+        "id": "speedy-boomazoom",
+        "base": [],
+        "special": [
+          {
+            "id": "maibatsu-speedy-boomazoom",
+            "set": "Leonida Man"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Boomazoom",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "spiderweb-coquette",
+      "classification": {
+        "id": "spiderweb-coquette",
+        "base": [],
+        "special": [
+          {
+            "id": "invetero-spiderweb-coquette",
+            "set": "Retro"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Coquette '64",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "splattered-vitello",
+      "classification": {
+        "id": "splattered-vitello",
+        "base": [],
+        "special": [
+          {
+            "id": "pegassi-splattered-vitello",
+            "set": "Fine Art"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Vitello",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 43750,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 43750,
+            "source": "https://leonidabay.com/en/vehicles/splattered-vitello"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 8050,
+            "source": "https://leonidabay.com/en/vehicles/splattered-vitello"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "springtime-sungrazer",
+      "classification": {
+        "id": "springtime-sungrazer",
+        "base": [],
+        "special": [
+          {
+            "id": "sirius-springtime-sungrazer",
+            "set": "Retro"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "spritz",
+      "classification": {
+        "id": "spritz",
+        "base": [
+          "benefactor-spritz"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "spritz",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "stallion",
+      "classification": {
+        "id": "stallion",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 10650,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 10650,
+            "source": "https://leonidabay.com/en/vehicles/stallion"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 3190,
+            "source": "https://leonidabay.com/en/vehicles/stallion"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "stanier-g2",
+      "classification": {
+        "id": "stanier-g2",
+        "base": [
+          "vapid-stanier-g2"
+        ],
+        "special": [],
+        "timesaver": [
+          "vapid-stanier-g2"
+        ],
+        "tech": [
+          {
+            "model": "stanierg2",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 4.5,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 4.7,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 4.2,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 4.3,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "register_price": [
+          {
+            "value": 3650,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 3650,
+            "source": "https://leonidabay.com/en/vehicles/stanier-g2"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 1100,
+            "source": "https://leonidabay.com/en/vehicles/stanier-g2"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "nettoge-fastest"
+        ],
+        "acceleration": [
+          "nettoge-fastest"
+        ],
+        "handling": [
+          "nettoge-fastest"
+        ],
+        "offroad": [
+          "nettoge-fastest"
+        ]
+      }
+    },
+    {
+      "id": "stanier-g2-taxi",
+      "classification": {
+        "id": "stanier-g2-taxi",
+        "base": [],
+        "special": [],
+        "timesaver": [
+          "vapid-stanier-g2-taxi"
+        ],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": {}
+    },
+    {
+      "id": "police-cruiser",
+      "classification": {
+        "id": "police-cruiser",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "status-rsx",
+      "classification": {
+        "id": "status-rsx",
+        "base": [],
+        "special": [
+          {
+            "id": "grotti-status-rsx",
+            "set": "Stock Car"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Itali RSX",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "stockade",
+      "classification": {
+        "id": "stockade",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "stolen-valor-300-h",
+      "classification": {
+        "id": "stolen-valor-300-h",
+        "base": [],
+        "special": [
+          {
+            "id": "lapwing-stolen-valor-300-h",
+            "set": "Retro"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "300-H",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "streamer216-2",
+      "classification": {
+        "id": "streamer216-2",
+        "base": [
+          "lapwing-streamer-216-c"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "street-art-squalo",
+      "classification": {
+        "id": "street-art-squalo",
+        "base": [],
+        "special": [
+          {
+            "id": "shitzu-street-art-squalo",
+            "set": "Fine Art"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Squalo",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "blazer-2",
+      "classification": {
+        "id": "blazer-2",
+        "base": [
+          "nagasaki-street-blazer"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "blazer4",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 4650,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 4650,
+            "source": "https://leonidabay.com/en/vehicles/blazer-2"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 1300,
+            "source": "https://leonidabay.com/en/vehicles/blazer-2"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "sugoi",
+      "classification": {
+        "id": "sugoi",
+        "base": [
+          "dinka-sugoi"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "sugoi",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 11650,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 11650,
+            "source": "https://leonidabay.com/en/vehicles/sugoi"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 2810,
+            "source": "https://leonidabay.com/en/vehicles/sugoi"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "sultan",
+      "classification": {
+        "id": "sultan",
+        "base": [
+          "emperor-sultan"
+        ],
+        "special": [],
+        "timesaver": [
+          "emperor-sultan"
+        ],
+        "tech": [
+          {
+            "model": "sultan",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 5400,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 5400,
+            "source": "https://leonidabay.com/en/vehicles/sultan"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 1460,
+            "source": "https://leonidabay.com/en/vehicles/sultan"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "sungrazer-1961",
+      "classification": {
+        "id": "sungrazer-1961",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 15500,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 15500,
+            "source": "https://leonidabay.com/en/vehicles/sungrazer-1961"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 4620,
+            "source": "https://leonidabay.com/en/vehicles/sungrazer-1961"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "sunrise-emperor",
+      "classification": {
+        "id": "sunrise-emperor",
+        "base": [],
+        "special": [
+          {
+            "id": "albany-sunrise-emperor",
+            "set": "Lowriders"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Emperor '85",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "sunset-sanchez",
+      "classification": {
+        "id": "sunset-sanchez",
+        "base": [],
+        "special": [
+          {
+            "id": "maibatsu-sunset-sanchez",
+            "set": "Mudder"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Sanchez",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "supervolito",
+      "classification": {
+        "id": "supervolito",
+        "base": [
+          "buckingham-supervolito"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "survivor-riata",
+      "classification": {
+        "id": "survivor-riata",
+        "base": [],
+        "special": [
+          {
+            "id": "vapid-survivor-riata",
+            "set": "All-Terrain"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Riata '70",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "swamp-blaster",
+      "classification": {
+        "id": "swamp-blaster",
+        "base": [
+          "bravado-swamp-blaster"
+        ],
+        "special": [
+          {
+            "id": "bravado-swamp-blaster",
+            "set": ""
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 5000,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 5000,
+            "source": "https://leonidabay.com/en/vehicles/swamp-blaster"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 650,
+            "source": "https://leonidabay.com/en/vehicles/swamp-blaster"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "swampy-sals-caddy",
+      "classification": {
+        "id": "swampy-sals-caddy",
+        "base": [],
+        "special": [
+          {
+            "id": "maibatsu-swampy-sals-caddy",
+            "set": "Swamp Style"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Caddy",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "sweet-land-caddy",
+      "classification": {
+        "id": "sweet-land-caddy",
+        "base": [],
+        "special": [
+          {
+            "id": "maibatsu-sweet-land-caddy",
+            "set": "Patriot"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Caddy",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "swift",
+      "classification": {
+        "id": "swift",
+        "base": [
+          "buckingham-swift"
+        ],
+        "special": [
+          {
+            "id": "buckingham-swift",
+            "set": ""
+          }
+        ],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "swift",
+            "compendium": "held back"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "taco-van",
+      "classification": {
+        "id": "taco-van",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "taco",
+            "compendium": "likely"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "tactical-caddy",
+      "classification": {
+        "id": "tactical-caddy",
+        "base": [],
+        "special": [
+          {
+            "id": "maibatsu-tactical-caddy",
+            "set": "All-Terrain"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Caddy",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "tailgater-s",
+      "classification": {
+        "id": "tailgater-s",
+        "base": [
+          "obey-tailgater-s"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "tailgater2",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 7650,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 7650,
+            "source": "https://leonidabay.com/en/vehicles/tailgater-s"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 2310,
+            "source": "https://leonidabay.com/en/vehicles/tailgater-s"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "tao",
+      "classification": {
+        "id": "tao",
+        "base": [
+          "nagasaki-tao"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "tao",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "tap-tap-walton",
+      "classification": {
+        "id": "tap-tap-walton",
+        "base": [],
+        "special": [
+          {
+            "id": "declasse-tap-tap-walton",
+            "set": "Fine Art"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Walton '81",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "teniente-manana",
+      "classification": {
+        "id": "teniente-manana",
+        "base": [],
+        "special": [
+          {
+            "id": "albany-teniente-manana",
+            "set": "Lowriders"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Manana '77",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 1450,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 1450,
+            "source": "https://leonidabay.com/en/vehicles/teniente-manana"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 3795,
+            "source": "https://leonidabay.com/en/vehicles/teniente-manana"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "th42-telehandler",
+      "classification": {
+        "id": "th42-telehandler",
+        "base": [
+          "th42-telehandler"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "telehandler",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "thicc-esskey",
+      "classification": {
+        "id": "thicc-esskey",
+        "base": [],
+        "special": [
+          {
+            "id": "principe-thicc-esskey",
+            "set": "All-Terrain"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Esskey",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "third-eye-youga",
+      "classification": {
+        "id": "third-eye-youga",
+        "base": [],
+        "special": [
+          {
+            "id": "bravado-third-eye-youga",
+            "set": "Fine Art"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Youga '74",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 5400,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 5400,
+            "source": "https://leonidabay.com/en/vehicles/third-eye-youga"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 1595,
+            "source": "https://leonidabay.com/en/vehicles/third-eye-youga"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "thirsty-grouse",
+      "classification": {
+        "id": "thirsty-grouse",
+        "base": [],
+        "special": [
+          {
+            "id": "willard-thirsty-grouse",
+            "set": "Demolition Derby"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "thrax",
+      "classification": {
+        "id": "thrax",
+        "base": [
+          "truffade-thrax"
+        ],
+        "special": [],
+        "timesaver": [
+          "truffade-thrax"
+        ],
+        "tech": [
+          {
+            "model": "thrax",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 100000,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 100000,
+            "source": "https://leonidabay.com/en/vehicles/thrax"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 23375,
+            "source": "https://leonidabay.com/en/vehicles/thrax"
+          }
+        ]
+      },
+      "external_stats_sources": {}
+    },
+    {
+      "id": "torlan",
+      "classification": {
+        "id": "torlan",
+        "base": [
+          "calder-torlan"
+        ],
+        "special": [],
+        "timesaver": [
+          "calder-torlan"
+        ],
+        "tech": [
+          {
+            "model": "torlan",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": {}
+    },
+    {
+      "id": "tormentor-street-blazer",
+      "classification": {
+        "id": "tormentor-street-blazer",
+        "base": [],
+        "special": [
+          {
+            "id": "nagasaki-tormentor-street-blazer",
+            "set": "Mudder"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Street Blazer",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "toros",
+      "classification": {
+        "id": "toros",
+        "base": [
+          "pegassi-toros"
+        ],
+        "special": [],
+        "timesaver": [
+          "pegassi-toros"
+        ],
+        "tech": [
+          {
+            "model": "toros",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 6,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 7,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 4.6,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 5.1,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "register_price": [
+          {
+            "value": 29900,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 29900,
+            "source": "https://leonidabay.com/en/vehicles/toros"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 13250,
+            "source": "https://leonidabay.com/en/vehicles/toros"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "nettoge-fastest"
+        ],
+        "acceleration": [
+          "nettoge-fastest"
+        ],
+        "handling": [
+          "nettoge-fastest"
+        ],
+        "offroad": [
+          "nettoge-fastest"
+        ]
+      }
+    },
+    {
+      "id": "trailer-flatbed",
+      "classification": {
+        "id": "trailer-flatbed",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "trailer-tanker",
+      "classification": {
+        "id": "trailer-tanker",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "transgressor-1967",
+      "classification": {
+        "id": "transgressor-1967",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 21500,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 21500,
+            "source": "https://leonidabay.com/en/vehicles/transgressor-1967"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 6060,
+            "source": "https://leonidabay.com/en/vehicles/transgressor-1967"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "transient",
+      "classification": {
+        "id": "transient",
+        "base": [
+          "willard-transient"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 7150,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 7150,
+            "source": "https://leonidabay.com/en/vehicles/transient"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 2145,
+            "source": "https://leonidabay.com/en/vehicles/transient"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "trash-rebel",
+      "classification": {
+        "id": "trash-rebel",
+        "base": [],
+        "special": [
+          {
+            "id": "karin-trash-rebel",
+            "set": "Demolition Derby"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Rebel '84",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "trippin-picador",
+      "classification": {
+        "id": "trippin-picador",
+        "base": [],
+        "special": [
+          {
+            "id": "declasse-trippin-picador",
+            "set": "Fine Art"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Picador '72",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "tropic-dawn-youga",
+      "classification": {
+        "id": "tropic-dawn-youga",
+        "base": [],
+        "special": [
+          {
+            "id": "bravado-tropic-dawn-youga",
+            "set": "Fine Art"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Youga XL '79",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 3200,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 3200,
+            "source": "https://leonidabay.com/en/vehicles/tropic-dawn-youga"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 3190,
+            "source": "https://leonidabay.com/en/vehicles/tropic-dawn-youga"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    }
+  ],
+  "summary": {
+    "examined": 60,
+    "ready": 54,
+    "pending": 6,
+    "base": 29,
+    "standout": 25,
+    "duplicate_ids_merged": 0,
+    "conflicts": 4,
+    "missing": {
+      "brand": 5,
+      "class": 0,
+      "register_price": 35,
+      "sell_value": 35,
+      "specialist_shop_id": 52,
+      "image_url": 54,
+      "base_model_id": 18,
+      "speed": 52,
+      "acceleration": 52,
+      "handling": 52,
+      "offroad": 52,
+      "strength": 54
+    }
+  }
+}

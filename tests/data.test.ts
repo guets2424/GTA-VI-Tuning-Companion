@@ -1,21 +1,31 @@
 import {describe,it,expect} from 'vitest';
 import {datasets} from '../src/data';
-describe('Production catalogue and remaining demo datasets',()=>{
- it('keeps unique catalogue IDs and other fixtures',()=>{
+import {searchVehicles} from '../src/utils/catalogue';
+describe('Catalogue 0.3.0',()=>{
+ it('validates identities and references',()=>{
+  expect(datasets.vehicles.length).toBe(570);
   expect(new Set(datasets.vehicles.map(v=>v.id)).size).toBe(datasets.vehicles.length);
-  expect([datasets.shops.items.length,datasets.parts.items.length,datasets.presets.items.length]).toEqual([14,17,5]);
-  for(const dataset of [datasets.shops,datasets.parts,datasets.presets])expect(new Set(dataset.items.map(i=>i.id)).size).toBe(dataset.items.length);
+  expect(datasets.shops.items.length).toBe(14);
+  for(const v of datasets.vehicles){
+   expect(v.needs_review).toBe(true);
+   expect(v.sources.length).toBeGreaterThan(0);
+   expect(v.image_url).toBeNull();
+   if(v.base_model_id) expect(datasets.vehicles.find(p=>p.id===v.base_model_id)?.is_standout).toBe(false);
+   if(v.specialist_shop_id) expect(datasets.shops.items.some(s=>s.id===v.specialist_shop_id)).toBe(true);
+   for(const s of Object.values(v.base_stats))expect(s===null||(s>=0&&s<=10)).toBe(true);
+  }
  });
- it('marks remaining game records as demo',()=>{
-  for(const item of [...datasets.shops.items,...datasets.parts.items])expect(item.provenance.status).toBe('demo');
+ it('removes demo sales and does not infer offers',()=>{
+  expect(datasets.parts.items).toHaveLength(0);expect(datasets.offers.items).toHaveLength(0);expect(datasets.effects.items).toHaveLength(0);
+  expect(datasets.technical.items).toHaveLength(18);
+  expect(datasets.technical.items.every(x=>x.price===null&&x.effects===null&&x.availability===null)).toBe(true);
+  expect(datasets.shops.items.every(x=>x.provenance.status!=='demo')).toBe(true);
  });
- it('links parts only to known shops supporting their category',()=>{
-  for(const p of datasets.parts.items)for(const id of p.availability.shopIds)expect(datasets.shops.items.find(s=>s.id===id)?.supportedCategories).toContain(p.category);
+ it('searches and filters by class and variant',()=>{
+  const base=searchVehicles(datasets.vehicles,'','all','base');expect(base.length).toBe(288);
+  expect(searchVehicles(datasets.vehicles,'','all','standout').length).toBe(282);
+  expect(searchVehicles(datasets.vehicles,'cheetah','all','all').length).toBeGreaterThan(0);
+  expect(searchVehicles(datasets.vehicles,'zzzzzzzz','all','all')).toEqual([]);
  });
- it('has valid compatibility references',()=>{
-  for(const p of datasets.parts.items)for(const id of [...(p.compatibility.requiredPartIds??[]),...(p.compatibility.incompatiblePartIds??[])])expect(datasets.parts.items.some(x=>x.id===id)).toBe(true);
- });
- it('uses 100% weight per objective',()=>{
-  for(const p of datasets.presets.items)expect(Object.values(p.statWeights).reduce((a,b)=>a+b,0)).toBe(100);
- });
+ it('uses 100% weight per objective',()=>{for(const p of datasets.presets.items)expect(Object.values(p.statWeights).reduce((a,b)=>a+b,0)).toBe(100);});
 });

@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "0.1.0-demo",
+  "updatedAt": "2026-12-30",
+  "items": [
+    {
+      "id": "shop_01",
+      "name": "Atelier 01 - Généraliste",
+      "region": "Vice City",
+      "specialties": [
+        "general",
+        "cosmetic"
+      ],
+      "supportedCategories": [
+        "engine",
+        "brakes",
+        "tires",
+        "exhaust",
+        "cosmetic"
+      ],
+      "position": null,
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "shop_02",
+      "name": "Atelier 02 - Performance",
+      "region": "Vice City",
+      "specialties": [
+        "performance",
+        "race"
+      ],
+      "supportedCategories": [
+        "engine",
+        "turbo",
+        "transmission",
+        "brakes",
+        "suspension",
+        "tires",
+        "aerodynamics",
+        "weight_reduction"
+      ],
+      "position": null,
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "shop_03",
+      "name": "Atelier 03 - Drift",
+      "region": "Vice City",
+      "specialties": [
+        "drift"
+      ],
+      "supportedCategories": [
+        "engine",
+        "suspension",
+        "tires",
+        "differential",
+        "transmission"
+      ],
+      "position": null,
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "shop_04",
+      "name": "Atelier 04 - Tout-Terrain",
+      "region": "Mount Kalaga",
+      "specialties": [
+        "offroad"
+      ],
+      "supportedCategories": [
+        "suspension",
+        "tires",
+        "differential",
+        "armor",
+        "transmission"
+      ],
+      "position": null,
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "shop_05",
+      "name": "Atelier 05 - Drag",
+      "region": "Port Gellhorn",
+      "specialties": [
+        "drag",
+        "performance"
+      ],
+      "supportedCategories": [
+        "engine",
+        "turbo",
+        "transmission",
+        "tires",
+        "weight_reduction"
+      ],
+      "position": null,
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "shop_06",
+      "name": "Atelier 06 - Blindage",
+      "region": "Port Gellhorn",
+      "specialties": [
+        "armor"
+      ],
+      "supportedCategories": [
+        "armor",
+        "tires",
+        "brakes"
+      ],
+      "position": null,
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "shop_07",
+      "name": "Atelier 07 - Custom",
+      "region": "Vice City",
+      "specialties": [
+        "cosmetic",
+        "general"
+      ],
+      "supportedCategories": [
+        "cosmetic",
+        "exhaust",
+        "suspension",
+        "tires"
+      ],
+      "position": null,
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "shop_08",
+      "name": "Atelier 08 - Classiques",
+      "region": "Ambrosia",
+      "specialties": [
+        "classic",
+        "general"
+      ],
+      "supportedCategories": [
+        "engine",
+        "brakes",
+        "exhaust",
+        "cosmetic"
+      ],
+      "position": null,
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "shop_09",
+      "name": "Atelier 09 - Motos",
+      "region": "Vice City",
+      "specialties": [
+        "motorcycle"
+      ],
+      "supportedCategories": [
+        "engine",
+        "brakes",
+        "tires",
+        "exhaust",
+        "cosmetic"
+      ],
+      "position": null,
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "shop_10",
+      "name": "Atelier 10 - Tout-Terrain",
+      "region": "Grassrivers",
+      "specialties": [
+        "offroad",
+        "general"
+      ],
+      "supportedCategories": [
+        "suspension",
+        "tires",
+        "differential",
+        "armor"
+      ],
+      "position": null,
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "shop_11",
+      "name": "Atelier 11 - Généraliste",
+      "region": "Leonida Keys",
+      "specialties": [
+        "general"
+      ],
+      "supportedCategories": [
+        "engine",
+        "brakes",
+        "tires",
+        "cosmetic"
+      ],
+      "position": null,
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "shop_12",
+      "name": "Atelier 12 - Course",
+      "region": "Ambrosia",
+      "specialties": [
+        "race",
+        "performance"
+      ],
+      "supportedCategories": [
+        "engine",
+        "turbo",
+        "brakes",
+        "transmission",
+        "aerodynamics",
+        "tires"
+      ],
+      "position": null,
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "shop_13",
+      "name": "Atelier 13 - Drift",
+      "region": "Port Gellhorn",
+      "specialties": [
+        "drift",
+        "cosmetic"
+      ],
+      "supportedCategories": [
+        "suspension",
+        "tires",
+        "differential",
+        "cosmetic"
+      ],
+      "position": null,
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "shop_14",
+      "name": "Atelier 14 - Blindage",
+      "region": "Ambrosia",
+      "specialties": [
+        "armor",
+        "general"
+      ],
+      "supportedCategories": [
+        "armor",
+        "brakes",
+        "tires"
+      ],
+      "position": null,
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    }
+  ]
+}
+

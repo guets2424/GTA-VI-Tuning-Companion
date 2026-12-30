@@ -1,0 +1,2162 @@
+{
+  "lot": 2,
+  "raw": [
+    {
+      "id": "dubsta",
+      "name": "Benefactor Dubsta",
+      "brand": "Benefactor",
+      "class": "Off-road & pickups",
+      "registration": "20750",
+      "source": "https://leonidabay.com/en/vehicles/dubsta"
+    },
+    {
+      "id": "benson-1997",
+      "name": "Benson",
+      "brand": "Vapid",
+      "class": "Trucks",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/benson-1997"
+    },
+    {
+      "id": "berserker-sanchez",
+      "name": "Berserker Sanchez",
+      "brand": "Maibatsu",
+      "class": "Motorcycles",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/berserker-sanchez"
+    },
+    {
+      "id": "biff",
+      "name": "Biff",
+      "brand": "HVY",
+      "class": "Trucks",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/biff"
+    },
+    {
+      "id": "big-cat-furia",
+      "name": "Big Cat Furia",
+      "brand": "Piccia",
+      "class": "Sports & supercars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/big-cat-furia"
+    },
+    {
+      "id": "big-game-airboat",
+      "name": "Big Game Airboat",
+      "brand": "Airgator",
+      "class": "Boats",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/big-game-airboat"
+    },
+    {
+      "id": "big-shot-baller-std",
+      "name": "Big Shot Baller-STD",
+      "brand": "Gallivanter",
+      "class": "SUVs",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/big-shot-baller-std"
+    },
+    {
+      "id": "bison-900-1995",
+      "name": "Bison 900",
+      "brand": "Bravado",
+      "class": "Pickup trucks & off-road",
+      "registration": "7400",
+      "source": "https://leonidabay.com/en/vehicles/bison-900-1995"
+    },
+    {
+      "id": "bison-900-monster-truck",
+      "name": "Bison 900 '95 Monster",
+      "brand": "Bravado",
+      "class": "Pickup trucks & off-road",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/bison-900-monster-truck"
+    },
+    {
+      "id": "bison-900-1995-monster-truck",
+      "name": "Bison 900 (monster truck)",
+      "brand": "Bravado",
+      "class": "Pickup trucks & off-road",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/bison-900-1995-monster-truck"
+    },
+    {
+      "id": "bison-900-police",
+      "name": "Bison 900 (police)",
+      "brand": "Bravado",
+      "class": "Emergency, rescue & government",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/bison-900-police"
+    },
+    {
+      "id": "bison-1800",
+      "name": "Bison 1800",
+      "brand": "Bravado",
+      "class": "Pickup trucks & off-road",
+      "registration": "8250",
+      "source": "https://leonidabay.com/en/vehicles/bison-1800"
+    },
+    {
+      "id": "bison-1800-police",
+      "name": "Bison 1800 (police)",
+      "brand": "Bravado",
+      "class": "Emergency, rescue & government",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/bison-1800-police"
+    },
+    {
+      "id": "bison-3800",
+      "name": "Bison 3800",
+      "brand": "Bravado",
+      "class": "Pickup trucks & off-road",
+      "registration": "13500",
+      "source": "https://leonidabay.com/en/vehicles/bison-3800"
+    },
+    {
+      "id": "black-dragon-mallard",
+      "name": "Black Dragon Mallard",
+      "brand": "Lapwing",
+      "class": "Airplanes & airships",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/black-dragon-mallard"
+    },
+    {
+      "id": "black-dragon-maverick",
+      "name": "Black Dragon Maverick",
+      "brand": "Buckingham",
+      "class": "Helicopters",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/black-dragon-maverick"
+    },
+    {
+      "id": "black-moth-kamacho",
+      "name": "Black Moth Kamacho",
+      "brand": "Canis",
+      "class": "SUVs",
+      "registration": "6700",
+      "source": "https://leonidabay.com/en/vehicles/black-moth-kamacho"
+    },
+    {
+      "id": "black-widow-emerus",
+      "name": "Black Widow Emerus",
+      "brand": "Progen",
+      "class": "Sports & supercars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/black-widow-emerus"
+    },
+    {
+      "id": "blast",
+      "name": "Blast",
+      "brand": "Mer-Can",
+      "class": "Pickup trucks & off-road",
+      "registration": "4650",
+      "source": "https://leonidabay.com/en/vehicles/blast"
+    },
+    {
+      "id": "blast-police",
+      "name": "Blast (police)",
+      "brand": "Mer-Can",
+      "class": "Emergency, rescue & government",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/blast-police"
+    },
+    {
+      "id": "blazer",
+      "name": "Blazer",
+      "brand": "Nagasaki",
+      "class": "Pickup trucks & off-road",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/blazer"
+    },
+    {
+      "id": "blazin-phoenix",
+      "name": "Blazin' Phoenix",
+      "brand": "Imponte",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/blazin-phoenix"
+    },
+    {
+      "id": "blazing-mallard",
+      "name": "Blazing Mallard",
+      "brand": "Lapwing",
+      "class": "Airplanes & airships",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/blazing-mallard"
+    },
+    {
+      "id": "blimp",
+      "name": "Blimp",
+      "brand": null,
+      "class": "Airplanes & airships",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/blimp"
+    },
+    {
+      "id": "blista-1985",
+      "name": "Blista",
+      "brand": "Dinka",
+      "class": "Compacts & hatchbacks",
+      "registration": "2750",
+      "source": "https://leonidabay.com/en/vehicles/blista-1985"
+    },
+    {
+      "id": "blood-fever-sovereign",
+      "name": "Blood Fever Sovereign",
+      "brand": "Western",
+      "class": "Motorcycles",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/blood-fever-sovereign"
+    },
+    {
+      "id": "blood-moon-bandito",
+      "name": "Blood Moon Bandito",
+      "brand": "BF",
+      "class": "Pickup trucks & off-road",
+      "registration": "4750",
+      "source": "https://leonidabay.com/en/vehicles/blood-moon-bandito"
+    },
+    {
+      "id": "bloodbath-phoenix",
+      "name": "Bloodbath Phoenix",
+      "brand": "Imponte",
+      "class": "Muscle & personal luxury cars",
+      "registration": "3550",
+      "source": "https://leonidabay.com/en/vehicles/bloodbath-phoenix"
+    },
+    {
+      "id": "bloodless-jugular",
+      "name": "Bloodless Jugular",
+      "brand": "Ocelot",
+      "class": "Sedans & station wagons",
+      "registration": "28550",
+      "source": "https://leonidabay.com/en/vehicles/bloodless-jugular"
+    },
+    {
+      "id": "blue-drake-penumbra",
+      "name": "Blue Drake Penumbra",
+      "brand": "Maibatsu",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/blue-drake-penumbra"
+    },
+    {
+      "id": "blue-silk-walton",
+      "name": "Blue Silk Walton",
+      "brand": "Declasse",
+      "class": "Pickup trucks & off-road",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/blue-silk-walton"
+    },
+    {
+      "id": "bmx",
+      "name": "BMX",
+      "brand": "PED Cycles / Tuff",
+      "class": "Bicycles & mobility devices",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/bmx"
+    },
+    {
+      "id": "boat-trailer",
+      "name": "Boat trailer",
+      "brand": null,
+      "class": "Trailers",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/boat-trailer"
+    },
+    {
+      "id": "boat-trailer-2",
+      "name": "Boat Trailer",
+      "brand": null,
+      "class": "Trailers",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/boat-trailer-2"
+    },
+    {
+      "id": "bobcat-500-1955",
+      "name": "Bobcat 500",
+      "brand": "Declasse",
+      "class": "Pickup trucks & off-road",
+      "registration": "14750",
+      "source": "https://leonidabay.com/en/vehicles/bobcat-500-1955"
+    },
+    {
+      "id": "bobcat-xl",
+      "name": "Bobcat XL",
+      "brand": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "registration": "7250",
+      "source": "https://leonidabay.com/en/vehicles/bobcat-xl"
+    },
+    {
+      "id": "bogan",
+      "name": "Bogan",
+      "brand": "Bravado",
+      "class": "Sedans & station wagons",
+      "registration": "2150",
+      "source": "https://leonidabay.com/en/vehicles/bogan"
+    },
+    {
+      "id": "bogskimmer-sea-sparrow",
+      "name": "Bogskimmer Sea Sparrow",
+      "brand": "Nagasaki",
+      "class": "Helicopters",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/bogskimmer-sea-sparrow"
+    },
+    {
+      "id": "boomazoom",
+      "name": "Boomazoom",
+      "brand": "Maibatsu",
+      "class": "Bicycles & mobility devices",
+      "registration": "300",
+      "source": "https://leonidabay.com/en/vehicles/boomazoom"
+    },
+    {
+      "id": "booty-bang-cavalcade",
+      "name": "Booty Bang Cavalcade",
+      "brand": "Albany",
+      "class": "SUVs",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/booty-bang-cavalcade"
+    },
+    {
+      "id": "booty-bang-nimbus",
+      "name": "Booty Bang Nimbus",
+      "brand": "Lapwing",
+      "class": "Airplanes & airships",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/booty-bang-nimbus"
+    },
+    {
+      "id": "booty-fcr-1000",
+      "name": "Booty FCR 1000",
+      "brand": "Übermacht",
+      "class": "Motorcycles",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/booty-fcr-1000"
+    },
+    {
+      "id": "born-free-deviant",
+      "name": "Born Free Deviant",
+      "brand": "Schyster",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/born-free-deviant"
+    },
+    {
+      "id": "bourbon-windsor",
+      "name": "Bourbon Windsor",
+      "brand": "Buckingham",
+      "class": "Muscle & personal luxury cars",
+      "registration": "9500",
+      "source": "https://leonidabay.com/en/vehicles/bourbon-windsor"
+    },
+    {
+      "id": "boxville",
+      "name": "Boxville",
+      "brand": "Brute",
+      "class": "Trucks",
+      "registration": "7400",
+      "source": "https://leonidabay.com/en/vehicles/boxville"
+    },
+    {
+      "id": "banshee",
+      "name": "Bravado Banshee",
+      "brand": "Bravado",
+      "class": "Sports & supercars",
+      "registration": "24500",
+      "source": "https://leonidabay.com/en/vehicles/banshee"
+    },
+    {
+      "id": "bison",
+      "name": "Bravado Bison",
+      "brand": "Bravado",
+      "class": "Off-road & pickups",
+      "registration": "9000",
+      "source": "https://leonidabay.com/en/vehicles/bison"
+    },
+    {
+      "id": "bison-police",
+      "name": "Bravado Bison (police)",
+      "brand": null,
+      "class": "Off-road & pickups",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/bison-police"
+    },
+    {
+      "id": "buffalo",
+      "name": "Bravado Buffalo",
+      "brand": null,
+      "class": "American muscle cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/buffalo"
+    },
+    {
+      "id": "gauntlet",
+      "name": "Bravado Gauntlet Hellfire",
+      "brand": null,
+      "class": "American muscle cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/gauntlet"
+    },
+    {
+      "id": "brets-rebel",
+      "name": "Bret's Rebel",
+      "brand": "Karin",
+      "class": "Pickup trucks & off-road",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/brets-rebel"
+    },
+    {
+      "id": "brigade",
+      "name": "Brigade",
+      "brand": "Hauners",
+      "class": "Emergency, rescue & government",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/brigade"
+    },
+    {
+      "id": "brimstone-golfer",
+      "name": "Brimstone Golfer",
+      "brand": "Vapid",
+      "class": "Industrial, construction & public service",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/brimstone-golfer"
+    },
+    {
+      "id": "broken-oak-bobcat",
+      "name": "Broken Oak Bobcat",
+      "brand": "Declasse",
+      "class": "Muscle & personal luxury cars",
+      "registration": "14750",
+      "source": "https://leonidabay.com/en/vehicles/broken-oak-bobcat"
+    },
+    {
+      "id": "bubblegum-growler",
+      "name": "Bubblegum Growler",
+      "brand": "Pfister",
+      "class": "Sports & supercars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/bubblegum-growler"
+    },
+    {
+      "id": "buccaneer",
+      "name": "Buccaneer",
+      "brand": "Albany",
+      "class": "Muscle & personal luxury cars",
+      "registration": "9400",
+      "source": "https://leonidabay.com/en/vehicles/buccaneer"
+    },
+    {
+      "id": "buffalo-2007",
+      "name": "Buffalo (2007)",
+      "brand": "Bravado",
+      "class": "Sedans & station wagons",
+      "registration": "8000",
+      "source": "https://leonidabay.com/en/vehicles/buffalo-2007"
+    },
+    {
+      "id": "buffalo-2019",
+      "name": "Buffalo (2019)",
+      "brand": "Bravado",
+      "class": "Sedans & station wagons",
+      "registration": "11250",
+      "source": "https://leonidabay.com/en/vehicles/buffalo-2019"
+    },
+    {
+      "id": "police-cruiser-buffalo",
+      "name": "Buffalo Police Cruiser",
+      "brand": "Bravado",
+      "class": "Emergency, rescue & government",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/police-cruiser-buffalo"
+    },
+    {
+      "id": "police-cruiser-buffalo-stx",
+      "name": "Buffalo Pursuit '19",
+      "brand": "Bravado",
+      "class": "Emergency, rescue & government",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/police-cruiser-buffalo-stx"
+    }
+  ],
+  "pending": [
+    {
+      "id": "bison-900-1995",
+      "name": "Bison 900",
+      "brand": "Bravado",
+      "class": "Pickup trucks & off-road",
+      "register_price": 7400,
+      "source_url": "https://leonidabay.com/en/vehicles/bison-900-1995",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "bison-900-1995",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "bison-900-monster-truck",
+      "name": "Bison 900 '95 Monster",
+      "brand": "Bravado",
+      "class": "Pickup trucks & off-road",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/bison-900-monster-truck",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "bison-900-monster-truck",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "bison-900-1995-monster-truck",
+      "name": "Bison 900 (monster truck)",
+      "brand": "Bravado",
+      "class": "Pickup trucks & off-road",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/bison-900-1995-monster-truck",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "bison-900-1995-monster-truck",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "bison-1800-police",
+      "name": "Bison 1800 (police)",
+      "brand": "Bravado",
+      "class": "Emergency, rescue & government",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/bison-1800-police",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "bison-1800-police",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "blimp",
+      "name": "Blimp",
+      "brand": null,
+      "class": "Airplanes & airships",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/blimp",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "blimp",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "bison-police",
+      "name": "Bravado Bison (police)",
+      "brand": null,
+      "class": "Off-road & pickups",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/bison-police",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "bison-police",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "buffalo",
+      "name": "Bravado Buffalo",
+      "brand": null,
+      "class": "American muscle cars",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/buffalo",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "buffalo",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "brimstone-golfer",
+      "name": "Brimstone Golfer",
+      "brand": "Vapid",
+      "class": "Industrial, construction & public service",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/brimstone-golfer",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "brimstone-golfer",
+        "base": [],
+        "special": [
+          {
+            "id": "vapid-brimstone-golfer",
+            "set": "Hot Rods"
+          }
+        ],
+        "timesaver": [
+          "brimstone-golfer"
+        ],
+        "tech": [],
+        "prior": null
+      },
+      "detail": "One-off version"
+    },
+    {
+      "id": "police-cruiser-buffalo",
+      "name": "Buffalo Police Cruiser",
+      "brand": "Bravado",
+      "class": "Emergency, rescue & government",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/police-cruiser-buffalo",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "police-cruiser-buffalo",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "police-cruiser-buffalo-stx",
+      "name": "Buffalo Pursuit '19",
+      "brand": "Bravado",
+      "class": "Emergency, rescue & government",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/police-cruiser-buffalo-stx",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "police-cruiser-buffalo-stx",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "biff",
+      "field": "brand",
+      "candidates": [
+        {
+          "value": "HVY",
+          "source": "https://leonidabay.com/datos/vehiculos.json"
+        },
+        {
+          "value": "Cartright",
+          "source": "https://gta6gang.com/data/vehicles.json"
+        }
+      ]
+    },
+    {
+      "id": "bmx",
+      "field": "brand",
+      "candidates": [
+        {
+          "value": "PED Cycles / Tuff",
+          "source": "https://leonidabay.com/datos/vehiculos.json"
+        },
+        {
+          "value": "Tuff",
+          "source": "https://gta6gang.com/data/vehicles.json"
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "dubsta",
+      "classification": {
+        "id": "dubsta",
+        "base": [
+          "benefactor-dubsta"
+        ],
+        "special": [],
+        "timesaver": [
+          "benefactor-dubsta"
+        ],
+        "tech": [
+          {
+            "model": "dubsta",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 4.7,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 5.5,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 3.9,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 5,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "register_price": [
+          {
+            "value": 20750,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "nettoge-fastest"
+        ],
+        "acceleration": [
+          "nettoge-fastest"
+        ],
+        "handling": [
+          "nettoge-fastest"
+        ],
+        "offroad": [
+          "nettoge-fastest"
+        ]
+      }
+    },
+    {
+      "id": "benson-1997",
+      "classification": {
+        "id": "benson-1997",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "berserker-sanchez",
+      "classification": {
+        "id": "berserker-sanchez",
+        "base": [],
+        "special": [
+          {
+            "id": "maibatsu-berserker-sanchez",
+            "set": "Leonida Man"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Sanchez",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "biff",
+      "classification": {
+        "id": "biff",
+        "base": [
+          "cartright-biff"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "biff",
+            "compendium": null
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "big-cat-furia",
+      "classification": {
+        "id": "big-cat-furia",
+        "base": [],
+        "special": [
+          {
+            "id": "piccia-big-cat-furia",
+            "set": "Leonida Man"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Furia",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "big-game-airboat",
+      "classification": {
+        "id": "big-game-airboat",
+        "base": [],
+        "special": [
+          {
+            "id": "airgator-big-game-airboat",
+            "set": "Swamp Style"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Airboat 09",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "big-shot-baller-std",
+      "classification": {
+        "id": "big-shot-baller-std",
+        "base": [],
+        "special": [
+          {
+            "id": "gallivanter-big-shot-baller-std",
+            "set": "Blinged Up"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "bison-900-police",
+      "classification": {
+        "id": "bison-900-police",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "bison-1800",
+      "classification": {
+        "id": "bison-1800",
+        "base": [
+          "bravado-bison-1800"
+        ],
+        "special": [],
+        "timesaver": [
+          "bravado-bison-1800"
+        ],
+        "tech": [
+          {
+            "model": "bison1800",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 8250,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 8250,
+            "source": "https://leonidabay.com/en/vehicles/bison-1800"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 2475,
+            "source": "https://leonidabay.com/en/vehicles/bison-1800"
+          }
+        ]
+      },
+      "external_stats_sources": {}
+    },
+    {
+      "id": "bison-3800",
+      "classification": {
+        "id": "bison-3800",
+        "base": [
+          "bravado-bison-3800"
+        ],
+        "special": [],
+        "timesaver": [
+          "bravado-bison-3800"
+        ],
+        "tech": [
+          {
+            "model": "bison3800",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 13500,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 13500,
+            "source": "https://leonidabay.com/en/vehicles/bison-3800"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 4015,
+            "source": "https://leonidabay.com/en/vehicles/bison-3800"
+          }
+        ]
+      },
+      "external_stats_sources": {}
+    },
+    {
+      "id": "black-dragon-mallard",
+      "classification": {
+        "id": "black-dragon-mallard",
+        "base": [],
+        "special": [
+          {
+            "id": "lapwing-black-dragon-mallard",
+            "set": "Leonida Man"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Mallard",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "black-dragon-maverick",
+      "classification": {
+        "id": "black-dragon-maverick",
+        "base": [],
+        "special": [
+          {
+            "id": "buckingham-black-dragon-maverick",
+            "set": "Leonida Man"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Maverick",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "black-moth-kamacho",
+      "classification": {
+        "id": "black-moth-kamacho",
+        "base": [],
+        "special": [
+          {
+            "id": "canis-black-moth-kamacho",
+            "set": "All-Terrain"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Kamacho",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 6700,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 6700,
+            "source": "https://leonidabay.com/en/vehicles/black-moth-kamacho"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 16315,
+            "source": "https://leonidabay.com/en/vehicles/black-moth-kamacho"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "black-widow-emerus",
+      "classification": {
+        "id": "black-widow-emerus",
+        "base": [],
+        "special": [
+          {
+            "id": "progen-black-widow-emerus",
+            "set": "Street Racer"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Emerus",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "blast",
+      "classification": {
+        "id": "blast",
+        "base": [
+          "mer-can-blast"
+        ],
+        "special": [
+          {
+            "id": "mer-can-blast",
+            "set": ""
+          }
+        ],
+        "timesaver": [
+          "mer-can-blast"
+        ],
+        "tech": [
+          {
+            "model": "blast",
+            "compendium": null
+          }
+        ],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 4650,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 4650,
+            "source": "https://leonidabay.com/en/vehicles/blast"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 1430,
+            "source": "https://leonidabay.com/en/vehicles/blast"
+          }
+        ]
+      },
+      "external_stats_sources": {}
+    },
+    {
+      "id": "blast-police",
+      "classification": {
+        "id": "blast-police",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "blazer",
+      "classification": {
+        "id": "blazer",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "blazin-phoenix",
+      "classification": {
+        "id": "blazin-phoenix",
+        "base": [],
+        "special": [
+          {
+            "id": "imponte-blazin-phoenix",
+            "set": "Ripped & Shredded"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Phoenix '77",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "blazing-mallard",
+      "classification": {
+        "id": "blazing-mallard",
+        "base": [],
+        "special": [
+          {
+            "id": "lapwing-blazing-mallard",
+            "set": "Hot Rods"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Mallard",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "blista-1985",
+      "classification": {
+        "id": "blista-1985",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 2750,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 2750,
+            "source": "https://leonidabay.com/en/vehicles/blista-1985"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 825,
+            "source": "https://leonidabay.com/en/vehicles/blista-1985"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "blood-fever-sovereign",
+      "classification": {
+        "id": "blood-fever-sovereign",
+        "base": [],
+        "special": [
+          {
+            "id": "western-blood-fever-sovereign",
+            "set": "Hot Rods"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Sovereign 107",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "blood-moon-bandito",
+      "classification": {
+        "id": "blood-moon-bandito",
+        "base": [],
+        "special": [
+          {
+            "id": "bf-blood-moon-bandito",
+            "set": "All-Terrain"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Bandito '77",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 4750,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 4750,
+            "source": "https://leonidabay.com/en/vehicles/blood-moon-bandito"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 1650,
+            "source": "https://leonidabay.com/en/vehicles/blood-moon-bandito"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "bloodbath-phoenix",
+      "classification": {
+        "id": "bloodbath-phoenix",
+        "base": [],
+        "special": [
+          {
+            "id": "imponte-bloodbath-phoenix",
+            "set": "Ripped & Shredded"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 3550,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "bloodless-jugular",
+      "classification": {
+        "id": "bloodless-jugular",
+        "base": [],
+        "special": [
+          {
+            "id": "ocelot-bloodless-jugular",
+            "set": "Street Racer"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 28550,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "blue-drake-penumbra",
+      "classification": {
+        "id": "blue-drake-penumbra",
+        "base": [],
+        "special": [
+          {
+            "id": "maibatsu-blue-drake-penumbra",
+            "set": "Stock Car"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "blue-silk-walton",
+      "classification": {
+        "id": "blue-silk-walton",
+        "base": [],
+        "special": [
+          {
+            "id": "declasse-blue-silk-walton",
+            "set": "Donks"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Walton '81",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "bmx",
+      "classification": {
+        "id": "bmx",
+        "base": [
+          "tuff-bmx"
+        ],
+        "special": [],
+        "timesaver": [
+          "tuff-bmx"
+        ],
+        "tech": [
+          {
+            "model": "bmx",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "boat-trailer",
+      "classification": {
+        "id": "boat-trailer",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "trailerboats2",
+            "compendium": null
+          }
+        ],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "boat-trailer-2",
+      "classification": {
+        "id": "boat-trailer-2",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "trailerboats2",
+            "compendium": null
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "bobcat-500-1955",
+      "classification": {
+        "id": "bobcat-500-1955",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 14750,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 14750,
+            "source": "https://leonidabay.com/en/vehicles/bobcat-500-1955"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 4400,
+            "source": "https://leonidabay.com/en/vehicles/bobcat-500-1955"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "bobcat-xl",
+      "classification": {
+        "id": "bobcat-xl",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 7250,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 7250,
+            "source": "https://leonidabay.com/en/vehicles/bobcat-xl"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 775,
+            "source": "https://leonidabay.com/en/vehicles/bobcat-xl"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "bogan",
+      "classification": {
+        "id": "bogan",
+        "base": [
+          "bravado-bogan"
+        ],
+        "special": [],
+        "timesaver": [
+          "bravado-bogan"
+        ],
+        "tech": [
+          {
+            "model": "bogan",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 2150,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 2150,
+            "source": "https://leonidabay.com/en/vehicles/bogan"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 660,
+            "source": "https://leonidabay.com/en/vehicles/bogan"
+          }
+        ]
+      },
+      "external_stats_sources": {}
+    },
+    {
+      "id": "bogskimmer-sea-sparrow",
+      "classification": {
+        "id": "bogskimmer-sea-sparrow",
+        "base": [],
+        "special": [
+          {
+            "id": "nagasaki-bogskimmer-sea-sparrow",
+            "set": "Swamp Style"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Sea Sparrow",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "boomazoom",
+      "classification": {
+        "id": "boomazoom",
+        "base": [
+          "maibatsu-boomazoom"
+        ],
+        "special": [],
+        "timesaver": [
+          "maibatsu-boomazoom"
+        ],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 0.2,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 0.1,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 0.2,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 0.7,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "register_price": [
+          {
+            "value": 300,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 300,
+            "source": "https://leonidabay.com/en/vehicles/boomazoom"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 250,
+            "source": "https://leonidabay.com/en/vehicles/boomazoom"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "nettoge-fastest"
+        ],
+        "acceleration": [
+          "nettoge-fastest"
+        ],
+        "handling": [
+          "nettoge-fastest"
+        ],
+        "offroad": [
+          "nettoge-fastest"
+        ]
+      }
+    },
+    {
+      "id": "booty-bang-cavalcade",
+      "classification": {
+        "id": "booty-bang-cavalcade",
+        "base": [],
+        "special": [
+          {
+            "id": "albany-booty-bang-cavalcade",
+            "set": "Clout Chaser"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Cavalcade XL",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "booty-bang-nimbus",
+      "classification": {
+        "id": "booty-bang-nimbus",
+        "base": [],
+        "special": [
+          {
+            "id": "lapwing-booty-bang-nimbus",
+            "set": "Clout Chaser"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Nimbus",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "booty-fcr-1000",
+      "classification": {
+        "id": "booty-fcr-1000",
+        "base": [],
+        "special": [
+          {
+            "id": "ubermacht-booty-fcr-1000",
+            "set": "Blinged Up"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "FCR 1000",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "born-free-deviant",
+      "classification": {
+        "id": "born-free-deviant",
+        "base": [],
+        "special": [
+          {
+            "id": "schyster-born-free-deviant",
+            "set": "Patriot"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Deviant '72",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "bourbon-windsor",
+      "classification": {
+        "id": "bourbon-windsor",
+        "base": [],
+        "special": [
+          {
+            "id": "buckingham-bourbon-windsor",
+            "set": "Donks"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Windsor Drop",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 9500,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 9500,
+            "source": "https://leonidabay.com/en/vehicles/bourbon-windsor"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 24000,
+            "source": "https://leonidabay.com/en/vehicles/bourbon-windsor"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "boxville",
+      "classification": {
+        "id": "boxville",
+        "base": [
+          "brute-boxville"
+        ],
+        "special": [
+          {
+            "id": "brute-boxville",
+            "set": ""
+          }
+        ],
+        "timesaver": [
+          "brute-boxville"
+        ],
+        "tech": [
+          {
+            "model": "boxville",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 7400,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 7400,
+            "source": "https://leonidabay.com/en/vehicles/boxville"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 950,
+            "source": "https://leonidabay.com/en/vehicles/boxville"
+          }
+        ]
+      },
+      "external_stats_sources": {}
+    },
+    {
+      "id": "banshee",
+      "classification": {
+        "id": "banshee",
+        "base": [
+          "bravado-banshee"
+        ],
+        "special": [
+          {
+            "id": "bravado-banshee",
+            "set": ""
+          }
+        ],
+        "timesaver": [
+          "bravado-banshee"
+        ],
+        "tech": [
+          {
+            "model": "banshee",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 6,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 6.3,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 5.8,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 3.8,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "register_price": [
+          {
+            "value": 24500,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "nettoge-fastest"
+        ],
+        "acceleration": [
+          "nettoge-fastest"
+        ],
+        "handling": [
+          "nettoge-fastest"
+        ],
+        "offroad": [
+          "nettoge-fastest"
+        ]
+      }
+    },
+    {
+      "id": "bison",
+      "classification": {
+        "id": "bison",
+        "base": [
+          "bravado-bison"
+        ],
+        "special": [],
+        "timesaver": [
+          "bravado-bison"
+        ],
+        "tech": [
+          {
+            "model": "bison",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 9000,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          }
+        ]
+      },
+      "external_stats_sources": {}
+    },
+    {
+      "id": "gauntlet",
+      "classification": {
+        "id": "gauntlet",
+        "base": [
+          "bravado-gauntlet-hellfire"
+        ],
+        "special": [],
+        "timesaver": [
+          "bravado-gauntlet-hellfire"
+        ],
+        "tech": [
+          {
+            "model": "gauntlet4",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 7.8,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 7.8,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 3.6,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "nettoge-fastest"
+        ],
+        "acceleration": [
+          "nettoge-fastest"
+        ],
+        "offroad": [
+          "nettoge-fastest"
+        ]
+      }
+    },
+    {
+      "id": "brets-rebel",
+      "classification": {
+        "id": "brets-rebel",
+        "base": [],
+        "special": [
+          {
+            "id": "karin-brets-rebel",
+            "set": "All-Terrain"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Rebel '84",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "brigade",
+      "classification": {
+        "id": "brigade",
+        "base": [
+          "hauners-brigade"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "brigade",
+            "compendium": null
+          }
+        ],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "broken-oak-bobcat",
+      "classification": {
+        "id": "broken-oak-bobcat",
+        "base": [],
+        "special": [
+          {
+            "id": "declasse-broken-oak-bobcat",
+            "set": "Hot Rods"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Bobcat 500 '55",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 14750,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "bubblegum-growler",
+      "classification": {
+        "id": "bubblegum-growler",
+        "base": [],
+        "special": [
+          {
+            "id": "pfister-bubblegum-growler",
+            "set": "Girlypop"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Growler",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "buccaneer",
+      "classification": {
+        "id": "buccaneer",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 9400,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 9400,
+            "source": "https://leonidabay.com/en/vehicles/buccaneer"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 2805,
+            "source": "https://leonidabay.com/en/vehicles/buccaneer"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "buffalo-2007",
+      "classification": {
+        "id": "buffalo-2007",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 8000,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 8000,
+            "source": "https://leonidabay.com/en/vehicles/buffalo-2007"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 2365,
+            "source": "https://leonidabay.com/en/vehicles/buffalo-2007"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "buffalo-2019",
+      "classification": {
+        "id": "buffalo-2019",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 11250,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 11250,
+            "source": "https://leonidabay.com/en/vehicles/buffalo-2019"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 3355,
+            "source": "https://leonidabay.com/en/vehicles/buffalo-2019"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    }
+  ],
+  "summary": {
+    "examined": 60,
+    "ready": 50,
+    "pending": 10,
+    "base": 25,
+    "standout": 25,
+    "duplicate_ids_merged": 0,
+    "conflicts": 2,
+    "missing": {
+      "brand": 4,
+      "class": 0,
+      "register_price": 29,
+      "sell_value": 35,
+      "specialist_shop_id": 48,
+      "image_url": 50,
+      "base_model_id": 18,
+      "speed": 46,
+      "acceleration": 46,
+      "handling": 47,
+      "offroad": 46,
+      "strength": 50
+    }
+  }
+}

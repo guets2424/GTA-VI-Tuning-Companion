@@ -1,304 +1,370 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "0.1.0-demo",
+  "dataVersion": "0.3.0-preview",
   "updatedAt": "2026-12-30",
   "items": [
     {
-      "id": "shop_01",
-      "name": "Atelier 01 - Généraliste",
+      "id": "rideout-customs",
+      "name": "Rideout Customs",
       "region": "Vice City",
+      "district": "Vice City",
       "specialties": [
-        "general",
-        "cosmetic"
+        "Donks"
       ],
-      "supportedCategories": [
-        "engine",
-        "brakes",
-        "tires",
-        "exhaust",
-        "cosmetic"
-      ],
-      "position": null,
+      "supportedCategories": [],
+      "position": {
+        "x": 484.9,
+        "y": 481.9
+      },
+      "edition": "ultimate",
       "provenance": {
-        "status": "demo",
+        "status": "unverified",
         "gameVersion": null,
-        "sources": []
+        "sources": [
+          {
+            "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
+            "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
+            "checkedAt": "2026-12-30"
+          }
+        ]
       }
     },
     {
-      "id": "shop_02",
-      "name": "Atelier 02 - Performance",
-      "region": "Vice City",
-      "specialties": [
-        "performance",
-        "race"
-      ],
-      "supportedCategories": [
-        "engine",
-        "turbo",
-        "transmission",
-        "brakes",
-        "suspension",
-        "tires",
-        "aerodynamics",
-        "weight_reduction"
-      ],
-      "position": null,
-      "provenance": {
-        "status": "demo",
-        "gameVersion": null,
-        "sources": []
-      }
-    },
-    {
-      "id": "shop_03",
-      "name": "Atelier 03 - Drift",
-      "region": "Vice City",
-      "specialties": [
-        "drift"
-      ],
-      "supportedCategories": [
-        "engine",
-        "suspension",
-        "tires",
-        "differential",
-        "transmission"
-      ],
-      "position": null,
-      "provenance": {
-        "status": "demo",
-        "gameVersion": null,
-        "sources": []
-      }
-    },
-    {
-      "id": "shop_04",
-      "name": "Atelier 04 - Tout-Terrain",
-      "region": "Mount Kalaga",
-      "specialties": [
-        "offroad"
-      ],
-      "supportedCategories": [
-        "suspension",
-        "tires",
-        "differential",
-        "armor",
-        "transmission"
-      ],
-      "position": null,
-      "provenance": {
-        "status": "demo",
-        "gameVersion": null,
-        "sources": []
-      }
-    },
-    {
-      "id": "shop_05",
-      "name": "Atelier 05 - Drag",
+      "id": "whisler-motorsport",
+      "name": "Whisler Motorsport",
       "region": "Port Gellhorn",
+      "district": "Port Gellhorn",
       "specialties": [
-        "drag",
-        "performance"
+        "Racing"
       ],
-      "supportedCategories": [
-        "engine",
-        "turbo",
-        "transmission",
-        "tires",
-        "weight_reduction"
-      ],
-      "position": null,
+      "supportedCategories": [],
+      "position": {
+        "x": 311.3,
+        "y": 430.6
+      },
+      "edition": null,
       "provenance": {
-        "status": "demo",
+        "status": "unverified",
         "gameVersion": null,
-        "sources": []
+        "sources": [
+          {
+            "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
+            "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
+            "checkedAt": "2026-12-30"
+          }
+        ]
       }
     },
     {
-      "id": "shop_06",
-      "name": "Atelier 06 - Blindage",
-      "region": "Port Gellhorn",
-      "specialties": [
-        "armor"
-      ],
-      "supportedCategories": [
-        "armor",
-        "tires",
-        "brakes"
-      ],
-      "position": null,
-      "provenance": {
-        "status": "demo",
-        "gameVersion": null,
-        "sources": []
-      }
-    },
-    {
-      "id": "shop_07",
-      "name": "Atelier 07 - Custom",
+      "id": "euroform-automotive",
+      "name": "Euroform Automotive",
       "region": "Vice City",
+      "district": "Vice City",
       "specialties": [
-        "cosmetic",
-        "general"
+        "Luxury"
       ],
-      "supportedCategories": [
-        "cosmetic",
-        "exhaust",
-        "suspension",
-        "tires"
-      ],
-      "position": null,
+      "supportedCategories": [],
+      "position": {
+        "x": 476,
+        "y": 516.2
+      },
+      "edition": null,
       "provenance": {
-        "status": "demo",
+        "status": "unverified",
         "gameVersion": null,
-        "sources": []
+        "sources": [
+          {
+            "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
+            "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
+            "checkedAt": "2026-12-30"
+          }
+        ]
       }
     },
     {
-      "id": "shop_08",
-      "name": "Atelier 08 - Classiques",
-      "region": "Ambrosia",
+      "id": "coastal-auto-care",
+      "name": "Coastal Auto Care",
+      "region": "Key Lento",
+      "district": "Key Lento",
       "specialties": [
-        "classic",
-        "general"
+        "Retro"
       ],
-      "supportedCategories": [
-        "engine",
-        "brakes",
-        "exhaust",
-        "cosmetic"
-      ],
-      "position": null,
+      "supportedCategories": [],
+      "position": {
+        "x": 415.6,
+        "y": 718.6
+      },
+      "edition": null,
       "provenance": {
-        "status": "demo",
+        "status": "unverified",
         "gameVersion": null,
-        "sources": []
+        "sources": [
+          {
+            "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
+            "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
+            "checkedAt": "2026-12-30"
+          }
+        ]
       }
     },
     {
-      "id": "shop_09",
-      "name": "Atelier 09 - Motos",
+      "id": "capri-classic",
+      "name": "Capri Classic",
+      "region": "Capri",
+      "district": "Capri",
+      "specialties": [
+        "Muscle"
+      ],
+      "supportedCategories": [],
+      "position": {
+        "x": 305,
+        "y": 515.9
+      },
+      "edition": null,
+      "provenance": {
+        "status": "unverified",
+        "gameVersion": null,
+        "sources": [
+          {
+            "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
+            "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
+            "checkedAt": "2026-12-30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "two-wheel-fury-motorsports",
+      "name": "Two Wheel Fury Motorsports",
       "region": "Vice City",
+      "district": "Vice City",
       "specialties": [
-        "motorcycle"
+        "Sports Bikes"
       ],
-      "supportedCategories": [
-        "engine",
-        "brakes",
-        "tires",
-        "exhaust",
-        "cosmetic"
-      ],
-      "position": null,
+      "supportedCategories": [],
+      "position": {
+        "x": 447.7,
+        "y": 577.8
+      },
+      "edition": null,
       "provenance": {
-        "status": "demo",
+        "status": "unverified",
         "gameVersion": null,
-        "sources": []
+        "sources": [
+          {
+            "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
+            "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
+            "checkedAt": "2026-12-30"
+          }
+        ]
       }
     },
     {
-      "id": "shop_10",
-      "name": "Atelier 10 - Tout-Terrain",
-      "region": "Grassrivers",
+      "id": "vice-auto-customs",
+      "name": "Vice Auto Customs",
+      "region": "Vice City",
+      "district": "Vice City",
       "specialties": [
-        "offroad",
-        "general"
+        "Tuner"
       ],
-      "supportedCategories": [
-        "suspension",
-        "tires",
-        "differential",
-        "armor"
-      ],
-      "position": null,
+      "supportedCategories": [],
+      "position": {
+        "x": 461.8,
+        "y": 499.8
+      },
+      "edition": null,
       "provenance": {
-        "status": "demo",
+        "status": "unverified",
         "gameVersion": null,
-        "sources": []
+        "sources": [
+          {
+            "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
+            "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
+            "checkedAt": "2026-12-30"
+          }
+        ]
       }
     },
     {
-      "id": "shop_11",
-      "name": "Atelier 11 - Généraliste",
-      "region": "Leonida Keys",
+      "id": "lowballers-customs",
+      "name": "Lowballers Customs",
+      "region": "Vice City",
+      "district": "Vice City",
       "specialties": [
-        "general"
+        "Lowriders"
       ],
-      "supportedCategories": [
-        "engine",
-        "brakes",
-        "tires",
-        "cosmetic"
-      ],
-      "position": null,
+      "supportedCategories": [],
+      "position": {
+        "x": 441.8,
+        "y": 502.8
+      },
+      "edition": null,
       "provenance": {
-        "status": "demo",
+        "status": "unverified",
         "gameVersion": null,
-        "sources": []
+        "sources": [
+          {
+            "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
+            "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
+            "checkedAt": "2026-12-30"
+          }
+        ]
       }
     },
     {
-      "id": "shop_12",
-      "name": "Atelier 12 - Course",
-      "region": "Ambrosia",
+      "id": "vice-vinyl",
+      "name": "Vice Vinyl",
+      "region": "Vice City",
+      "district": "Vice City",
       "specialties": [
-        "race",
-        "performance"
+        "Vinyl"
       ],
-      "supportedCategories": [
-        "engine",
-        "turbo",
-        "brakes",
-        "transmission",
-        "aerodynamics",
-        "tires"
-      ],
-      "position": null,
+      "supportedCategories": [],
+      "position": {
+        "x": 500,
+        "y": 459
+      },
+      "edition": null,
       "provenance": {
-        "status": "demo",
+        "status": "unverified",
         "gameVersion": null,
-        "sources": []
+        "sources": [
+          {
+            "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
+            "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
+            "checkedAt": "2026-12-30"
+          }
+        ]
       }
     },
     {
-      "id": "shop_13",
-      "name": "Atelier 13 - Drift",
+      "id": "stockyard-speedshop",
+      "name": "Stockyard Speedshop",
+      "region": "Vice City",
+      "district": "Vice City",
+      "specialties": [
+        "Hot Rods"
+      ],
+      "supportedCategories": [],
+      "position": {
+        "x": 504.3,
+        "y": 451.1
+      },
+      "edition": null,
+      "provenance": {
+        "status": "unverified",
+        "gameVersion": null,
+        "sources": [
+          {
+            "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
+            "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
+            "checkedAt": "2026-12-30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dirt-merchants",
+      "name": "Dirt Merchants",
       "region": "Port Gellhorn",
+      "district": "Port Gellhorn",
       "specialties": [
-        "drift",
-        "cosmetic"
+        "Dirt Bikes"
       ],
-      "supportedCategories": [
-        "suspension",
-        "tires",
-        "differential",
-        "cosmetic"
-      ],
-      "position": null,
+      "supportedCategories": [],
+      "position": {
+        "x": 311.8,
+        "y": 424.8
+      },
+      "edition": null,
       "provenance": {
-        "status": "demo",
+        "status": "unverified",
         "gameVersion": null,
-        "sources": []
+        "sources": [
+          {
+            "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
+            "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
+            "checkedAt": "2026-12-30"
+          }
+        ]
       }
     },
     {
-      "id": "shop_14",
-      "name": "Atelier 14 - Blindage",
-      "region": "Ambrosia",
+      "id": "wasteland-off-road",
+      "name": "Wasteland Off-Road",
+      "region": "Port Gellhorn",
+      "district": "Port Gellhorn",
       "specialties": [
-        "armor",
-        "general"
+        "Off-Road"
       ],
-      "supportedCategories": [
-        "armor",
-        "brakes",
-        "tires"
-      ],
-      "position": null,
+      "supportedCategories": [],
+      "position": {
+        "x": 315,
+        "y": 379.9
+      },
+      "edition": null,
       "provenance": {
-        "status": "demo",
+        "status": "unverified",
         "gameVersion": null,
-        "sources": []
+        "sources": [
+          {
+            "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
+            "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
+            "checkedAt": "2026-12-30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "one-eyed-willies-auto-shop",
+      "name": "One-Eyed Willie’s Auto Shop",
+      "region": "vice",
+      "district": null,
+      "specialties": [
+        "Off-Road"
+      ],
+      "supportedCategories": [],
+      "position": {
+        "x": 454.3,
+        "y": 335.2
+      },
+      "edition": "ultimate",
+      "provenance": {
+        "status": "unverified",
+        "gameVersion": null,
+        "sources": [
+          {
+            "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
+            "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
+            "checkedAt": "2026-12-30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ledford-motorcycle-workshop",
+      "name": "Ledford Motorcycle Workshop",
+      "region": "hamlet",
+      "district": null,
+      "specialties": [
+        "Chopper"
+      ],
+      "supportedCategories": [],
+      "position": {
+        "x": 339.6,
+        "y": 294.8
+      },
+      "edition": null,
+      "provenance": {
+        "status": "unverified",
+        "gameVersion": null,
+        "sources": [
+          {
+            "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
+            "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
+            "checkedAt": "2026-12-30"
+          }
+        ]
       }
     }
   ]

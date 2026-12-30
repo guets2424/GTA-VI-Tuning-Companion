@@ -16,3 +16,8 @@
 - Contrat Vehicle exact, retrait des véhicules de simulation du catalogue de production.
 - Pipeline CSV/JSON sans réseau, lot de 60 véhicules maximum, conflits non résolus à null et rapports avant approbation.
 - Aucun véhicule réel importé et aucune interface métier réalisée.
+
+## 0.3.0-preview — 2026-12-30
+- Catalogue sourcé, recherche et filtres base/Standout/classe, 14 ateliers filtrables et sélection persistante dans l'atelier.
+- 11 lots de véhicules, rapports de qualité et provenance ; suppression des pièces fictives.
+- Aucun calcul de tuning sans prix, compatibilité et effets établis. Données provisoires et non déployées.

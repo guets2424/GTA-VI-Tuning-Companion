@@ -54,3 +54,8 @@ Le pipeline refuse de remplacer un lot existant ou une fiche déjà présente. C
 ```bash
 python -m unittest discover -s data-pipeline/scripts -p "test_*.py"
 ```
+
+## Version 0.3.0-preview
+Les lots révisés sont dans batches/v0.3.0 et reports/v0.3.0, les lots historiques restent intacts. Reconstituer le catalogue strict à partir de ces lots :
+`python data-pipeline/scripts/release_catalog.py`.
+Chaque rapport conserve les lignes exclues, les divergences et les rapprochements. Les identifiants de pièces techniques ne prouvent pas leur disponibilité en boutique : les fichiers offers et performance_effects restent vides tant que des observations fiables et réutilisables ne sont pas obtenues.

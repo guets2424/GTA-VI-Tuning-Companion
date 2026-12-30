@@ -1,0 +1,1370 @@
+[
+  {
+    "id": "love-buggy-outlaw",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Love Buggy Outlaw",
+    "brand": "Mer-Can",
+    "class": "Pickup trucks & off-road",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/love-buggy-outlaw"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "love-fist-shamal",
+    "base_model_id": "shamal",
+    "is_standout": true,
+    "name": "Love Fist Shamal",
+    "brand": "Buckingham",
+    "class": "Airplanes & airships",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/love-fist-shamal"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "love-fist-youga",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Love Fist Youga",
+    "brand": "Bravado",
+    "class": "Vans",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/love-fist-youga"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "lowline",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Lowline",
+    "brand": "Vapid",
+    "class": "Sedans & station wagons",
+    "register_price": 4750,
+    "sell_value": 750,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/lowline"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "lowrider-boomazoom",
+    "base_model_id": "boomazoom",
+    "is_standout": true,
+    "name": "Lowrider Boomazoom",
+    "brand": "Maibatsu",
+    "class": "Motorcycles",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/lowrider-boomazoom"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "lowrider-caddy",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Lowrider Caddy",
+    "brand": "Maibatsu",
+    "class": "Industrial, construction & public service",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/lowrider-caddy"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "lustrous-toros",
+    "base_model_id": "toros",
+    "is_standout": true,
+    "name": "Lustrous Toros",
+    "brand": "Pegassi",
+    "class": "SUVs",
+    "register_price": 29900,
+    "sell_value": 8580,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/lustrous-toros"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "luxor",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Luxor",
+    "brand": "Buckingham",
+    "class": "Airplanes & airships",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/luxor"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "magma-cliffhanger",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Magma Cliffhanger",
+    "brand": "Western",
+    "class": "Motorcycles",
+    "register_price": 9400,
+    "sell_value": 2805,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/magma-cliffhanger"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "sanchez",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Maibatsu Sanchez",
+    "brand": "Maibatsu",
+    "class": "Motorcycles",
+    "register_price": 3950,
+    "sell_value": null,
+    "specialist_shop_id": "dirt-merchants",
+    "base_stats": {
+      "speed": null,
+      "acceleration": 5.4,
+      "handling": 5.2,
+      "offroad": null,
+      "strength": 4
+    },
+    "image_url": null,
+    "sources": [
+      "https://atlasgta.com/data/vehicles.json",
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/sanchez",
+      "https://timesaver.gg/tools/gta-6/cars/data.json"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "malibu-zombie-bobber",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Malibu Zombie Bobber",
+    "brand": "Western",
+    "class": "Motorcycles",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/malibu-zombie-bobber"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "mallard",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Mallard",
+    "brand": null,
+    "class": "Airplanes & airships",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/mallard"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "mamba-gt",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Mamba GT",
+    "brand": "Declasse",
+    "class": "Sports & supercars",
+    "register_price": 29500,
+    "sell_value": 13365,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/mamba-gt"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "mammatus",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Mammatus",
+    "brand": null,
+    "class": "Airplanes & airships",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/mammatus"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "manana",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Manana",
+    "brand": "Albany",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 4900,
+    "sell_value": 1430,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/manana"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "manchez",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Manchez",
+    "brand": "Maibatsu",
+    "class": "Motorcycles",
+    "register_price": 2700,
+    "sell_value": 770,
+    "specialist_shop_id": "dirt-merchants",
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": 4
+    },
+    "image_url": null,
+    "sources": [
+      "https://atlasgta.com/data/vehicles.json",
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/manchez",
+      "https://timesaver.gg/tools/gta-6/cars/data.json"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "marquis",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Marquis",
+    "brand": null,
+    "class": "Boats",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/marquis"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "marshall",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Marshall",
+    "brand": null,
+    "class": "SUVs",
+    "register_price": 32150,
+    "sell_value": 7150,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/marshall"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "marthas-vamos",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Martha's Vamos",
+    "brand": "Declasse",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 1800,
+    "sell_value": 1510,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/marthas-vamos"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "mb2-10",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "MB2-10",
+    "brand": "Jobuilt",
+    "class": "Trucks",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/mb2-10"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "memorial-sanchez",
+    "base_model_id": "sanchez",
+    "is_standout": true,
+    "name": "Memorial Sanchez",
+    "brand": "Maibatsu",
+    "class": "Motorcycles",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/memorial-sanchez"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "mesa",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Mesa",
+    "brand": "Canis",
+    "class": "SUVs",
+    "register_price": 8000,
+    "sell_value": 1300,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/mesa"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "meteor-duster",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Meteor Duster",
+    "brand": "Bottcher",
+    "class": "Airplanes & airships",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/meteor-duster"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "midnight-sun-avarus",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Midnight Sun Avarus",
+    "brand": "LCC",
+    "class": "Motorcycles",
+    "register_price": 7000,
+    "sell_value": 2475,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/midnight-sun-avarus"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "midsummer-erode",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Midsummer Erode",
+    "brand": "Del Perro",
+    "class": "Bicycles & mobility devices",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/midsummer-erode"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "millionaire-bmx",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Millionaire BMX",
+    "brand": "Tuff",
+    "class": "Bicycles & mobility devices",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/millionaire-bmx"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "mojito-tempesta",
+    "base_model_id": "tempesta",
+    "is_standout": true,
+    "name": "Mojito Tempesta",
+    "brand": "Pegassi",
+    "class": "Sports & supercars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/mojito-tempesta"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "monarch-avarus",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Monarch Avarus",
+    "brand": "LCC",
+    "class": "Motorcycles",
+    "register_price": 2100,
+    "sell_value": 5390,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/monarch-avarus"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "monster-futo",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Monster Futo",
+    "brand": "Karin",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/monster-futo"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "montagne",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Montagne",
+    "brand": "Vapid",
+    "class": "SUVs",
+    "register_price": 2650,
+    "sell_value": 450,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/montagne"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "montagne-pickup",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Montagne Pickup",
+    "brand": "Vapid",
+    "class": "Pickup trucks & off-road",
+    "register_price": 5400,
+    "sell_value": 1450,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/montagne-pickup"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "montagne-xl",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Montagne XL",
+    "brand": "Vapid",
+    "class": "SUVs",
+    "register_price": 3400,
+    "sell_value": 550,
+    "specialist_shop_id": "wasteland-off-road",
+    "base_stats": {
+      "speed": 3.8,
+      "acceleration": 3.7,
+      "handling": 3.5,
+      "offroad": 4.2,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/montagne-xl",
+      "https://timesaver.gg/tools/gta-6/cars/data.json"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "moocher-1983",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Moocher",
+    "brand": "Willard",
+    "class": "Vans",
+    "register_price": 10750,
+    "sell_value": 1400,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/moocher-1983"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "mosaic-dibnah",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Mosaic Dibnah",
+    "brand": "Calder",
+    "class": "Boats",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/mosaic-dibnah"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "moses-sultan",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Moses' Sultan",
+    "brand": "Emperor",
+    "class": "Sports & supercars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/moses-sultan"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "mountain-yosemite",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Mountain Yosemite",
+    "brand": "Declasse",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 6250,
+    "sell_value": 2200,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/mountain-yosemite"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "muckspreader-bandito",
+    "base_model_id": "bandito-77",
+    "is_standout": true,
+    "name": "Muckspreader Bandito",
+    "brand": "BF",
+    "class": "Pickup trucks & off-road",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/muckspreader-bandito"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "mud-crasher-rancher",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Mud Crasher Rancher",
+    "brand": "Declasse",
+    "class": "Pickup trucks & off-road",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/mud-crasher-rancher"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "mule",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Mule",
+    "brand": "Maibatsu",
+    "class": "Trucks",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/mule"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "murica-dominator",
+    "base_model_id": "dominator-asp",
+    "is_standout": true,
+    "name": "Murica Dominator",
+    "brand": "Vapid",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/murica-dominator"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "myways-manchez",
+    "base_model_id": "manchez",
+    "is_standout": true,
+    "name": "MyWays Manchez",
+    "brand": "Maibatsu",
+    "class": "Motorcycles",
+    "register_price": 2700,
+    "sell_value": 935,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/myways-manchez"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "nancys-crawler",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Nancy's Crawler",
+    "brand": "Canis",
+    "class": "SUVs",
+    "register_price": 2350,
+    "sell_value": 2365,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/nancys-crawler"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "narcos-cavalcade",
+    "base_model_id": "cavalcade-xl",
+    "is_standout": true,
+    "name": "Narcos Cavalcade",
+    "brand": "Albany",
+    "class": "SUVs",
+    "register_price": 28250,
+    "sell_value": 9735,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/narcos-cavalcade"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "naughty-boy-airboat",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Naughty Boy Airboat",
+    "brand": "Airgator",
+    "class": "Boats",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/naughty-boy-airboat"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "neon",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Neon",
+    "brand": "Pfister",
+    "class": "Sedans & station wagons",
+    "register_price": 24250,
+    "sell_value": 4290,
+    "specialist_shop_id": "euroform-automotive",
+    "base_stats": {
+      "speed": 7.1,
+      "acceleration": 7.4,
+      "handling": 5.9,
+      "offroad": 3.9,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/neon",
+      "https://timesaver.gg/tools/gta-6/cars/data.json"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "nepa",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Nepa",
+    "brand": "Dingus",
+    "class": "Boats",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/nepa"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "nightblade",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Nightblade",
+    "brand": null,
+    "class": "Motorcycles",
+    "register_price": 9250,
+    "sell_value": 7150,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/nightblade"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "nightlight-schafter",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Nightlight Schafter",
+    "brand": "Benefactor",
+    "class": "Sedans & station wagons",
+    "register_price": 3650,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/nightlight-schafter"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "nimbe",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Nimbe",
+    "brand": "Nagasaki",
+    "class": "Motorcycles",
+    "register_price": 1700,
+    "sell_value": 330,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/nimbe"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "nimbus",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Nimbus",
+    "brand": "Buckingham / Lapwing",
+    "class": "Airplanes & airships",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/nimbus"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "nugget-boomazoom",
+    "base_model_id": "boomazoom",
+    "is_standout": true,
+    "name": "Nugget Boomazoom",
+    "brand": "Maibatsu",
+    "class": "Motorcycles",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/nugget-boomazoom"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "obsidian-sovereign",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Obsidian Sovereign",
+    "brand": "Western",
+    "class": "Motorcycles",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/obsidian-sovereign"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  }
+]

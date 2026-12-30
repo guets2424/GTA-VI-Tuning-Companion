@@ -1,0 +1,2451 @@
+{
+  "lot": 7,
+  "raw": [
+    {
+      "id": "love-buggy-outlaw",
+      "name": "Love Buggy Outlaw",
+      "brand": "Mer-Can",
+      "class": "Pickup trucks & off-road",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/love-buggy-outlaw"
+    },
+    {
+      "id": "love-fist-shamal",
+      "name": "Love Fist Shamal",
+      "brand": "Buckingham",
+      "class": "Airplanes & airships",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/love-fist-shamal"
+    },
+    {
+      "id": "love-fist-youga",
+      "name": "Love Fist Youga",
+      "brand": "Bravado",
+      "class": "Vans",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/love-fist-youga"
+    },
+    {
+      "id": "lowline",
+      "name": "Lowline",
+      "brand": "Vapid",
+      "class": "Sedans & station wagons",
+      "registration": "4750",
+      "source": "https://leonidabay.com/en/vehicles/lowline"
+    },
+    {
+      "id": "lowrider-boomazoom",
+      "name": "Lowrider Boomazoom",
+      "brand": "Maibatsu",
+      "class": "Motorcycles",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/lowrider-boomazoom"
+    },
+    {
+      "id": "lowrider-caddy",
+      "name": "Lowrider Caddy",
+      "brand": "Maibatsu",
+      "class": "Industrial, construction & public service",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/lowrider-caddy"
+    },
+    {
+      "id": "lowrider-verde",
+      "name": "Green lowrider with gold web pinstripes",
+      "brand": null,
+      "class": "American muscle cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/lowrider-verde"
+    },
+    {
+      "id": "lure-predator",
+      "name": "Lure Predator",
+      "brand": null,
+      "class": "Boats & watercraft",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/lure-predator"
+    },
+    {
+      "id": "lurssen-73m-coral-ocean",
+      "name": "Lurssen 73m Coral Ocean",
+      "brand": null,
+      "class": "Boats",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/lurssen-73m-coral-ocean"
+    },
+    {
+      "id": "lustrous-toros",
+      "name": "Lustrous Toros",
+      "brand": "Pegassi",
+      "class": "SUVs",
+      "registration": "29900",
+      "source": "https://leonidabay.com/en/vehicles/lustrous-toros"
+    },
+    {
+      "id": "luxor",
+      "name": "Luxor",
+      "brand": "Buckingham",
+      "class": "Airplanes & airships",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/luxor"
+    },
+    {
+      "id": "magma-cliffhanger",
+      "name": "Magma Cliffhanger",
+      "brand": "Western",
+      "class": "Motorcycles",
+      "registration": "9400",
+      "source": "https://leonidabay.com/en/vehicles/magma-cliffhanger"
+    },
+    {
+      "id": "sanchez",
+      "name": "Maibatsu Sanchez",
+      "brand": "Maibatsu",
+      "class": "Motorcycles",
+      "registration": "3950",
+      "source": "https://leonidabay.com/en/vehicles/sanchez"
+    },
+    {
+      "id": "malibu-zombie-bobber",
+      "name": "Malibu Zombie Bobber",
+      "brand": "Western",
+      "class": "Motorcycles",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/malibu-zombie-bobber"
+    },
+    {
+      "id": "mallard",
+      "name": "Mallard",
+      "brand": "Western Company",
+      "class": "Airplanes & airships",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/mallard"
+    },
+    {
+      "id": "mamba-gt",
+      "name": "Mamba GT",
+      "brand": "Declasse",
+      "class": "Sports & supercars",
+      "registration": "29500",
+      "source": "https://leonidabay.com/en/vehicles/mamba-gt"
+    },
+    {
+      "id": "mammatus",
+      "name": "Mammatus",
+      "brand": "Jobuilt / Lapwing",
+      "class": "Airplanes & airships",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/mammatus"
+    },
+    {
+      "id": "manana",
+      "name": "Manana",
+      "brand": "Albany",
+      "class": "Muscle & personal luxury cars",
+      "registration": "4900",
+      "source": "https://leonidabay.com/en/vehicles/manana"
+    },
+    {
+      "id": "manchez",
+      "name": "Manchez",
+      "brand": "Maibatsu",
+      "class": "Motorcycles",
+      "registration": "2700",
+      "source": "https://leonidabay.com/en/vehicles/manchez"
+    },
+    {
+      "id": "marquis",
+      "name": "Marquis",
+      "brand": "Dinka",
+      "class": "Boats",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/marquis"
+    },
+    {
+      "id": "marshall",
+      "name": "Marshall",
+      "brand": "Cheval",
+      "class": "SUVs",
+      "registration": "32150",
+      "source": "https://leonidabay.com/en/vehicles/marshall"
+    },
+    {
+      "id": "marthas-vamos",
+      "name": "Martha's Vamos",
+      "brand": "Declasse",
+      "class": "Muscle & personal luxury cars",
+      "registration": "1800",
+      "source": "https://leonidabay.com/en/vehicles/marthas-vamos"
+    },
+    {
+      "id": "maverick-air-ambulance",
+      "name": "Maverick (air ambulance)",
+      "brand": "Buckingham",
+      "class": "Emergency, rescue & government",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/maverick-air-ambulance"
+    },
+    {
+      "id": "mb2-10",
+      "name": "MB2-10",
+      "brand": "Jobuilt",
+      "class": "Trucks",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/mb2-10"
+    },
+    {
+      "id": "memorial-sanchez",
+      "name": "Memorial Sanchez",
+      "brand": "Maibatsu",
+      "class": "Motorcycles",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/memorial-sanchez"
+    },
+    {
+      "id": "mesa",
+      "name": "Mesa",
+      "brand": "Canis",
+      "class": "SUVs",
+      "registration": "8000",
+      "source": "https://leonidabay.com/en/vehicles/mesa"
+    },
+    {
+      "id": "meteor-duster",
+      "name": "Meteor Duster",
+      "brand": "Bottcher",
+      "class": "Airplanes & airships",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/meteor-duster"
+    },
+    {
+      "id": "vcmm-metro",
+      "name": "Vice City elevated metro (VCMM)",
+      "brand": null,
+      "class": "Service & transit",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/vcmm-metro"
+    },
+    {
+      "id": "metromule",
+      "name": "Metromule",
+      "brand": null,
+      "class": "Industrial, construction & public service",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/metromule"
+    },
+    {
+      "id": "metrotrain",
+      "name": "Metrotrain",
+      "brand": null,
+      "class": "Trains",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/metrotrain"
+    },
+    {
+      "id": "midnight-sun-avarus",
+      "name": "Midnight Sun Avarus",
+      "brand": "LCC",
+      "class": "Motorcycles",
+      "registration": "7000",
+      "source": "https://leonidabay.com/en/vehicles/midnight-sun-avarus"
+    },
+    {
+      "id": "midsummer-erode",
+      "name": "Midsummer Erode",
+      "brand": "Del Perro",
+      "class": "Bicycles & mobility devices",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/midsummer-erode"
+    },
+    {
+      "id": "millionaire-bmx",
+      "name": "Millionaire BMX",
+      "brand": "Tuff",
+      "class": "Bicycles & mobility devices",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/millionaire-bmx"
+    },
+    {
+      "id": "mojito-tempesta",
+      "name": "Mojito Tempesta",
+      "brand": "Pegassi",
+      "class": "Sports & supercars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/mojito-tempesta"
+    },
+    {
+      "id": "monarch-avarus",
+      "name": "Monarch Avarus",
+      "brand": "LCC",
+      "class": "Motorcycles",
+      "registration": "2100",
+      "source": "https://leonidabay.com/en/vehicles/monarch-avarus"
+    },
+    {
+      "id": "monster-futo",
+      "name": "Monster Futo",
+      "brand": "Karin",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/monster-futo"
+    },
+    {
+      "id": "montagne",
+      "name": "Montagne",
+      "brand": "Vapid",
+      "class": "SUVs",
+      "registration": "2650",
+      "source": "https://leonidabay.com/en/vehicles/montagne"
+    },
+    {
+      "id": "montagne-pickup",
+      "name": "Montagne Pickup",
+      "brand": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "registration": "5400",
+      "source": "https://leonidabay.com/en/vehicles/montagne-pickup"
+    },
+    {
+      "id": "montagne-pickup-lifeguard",
+      "name": "Montagne Pickup (lifeguard)",
+      "brand": "Vapid",
+      "class": "Emergency, rescue & government",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/montagne-pickup-lifeguard"
+    },
+    {
+      "id": "montagne-xl",
+      "name": "Montagne XL",
+      "brand": "Vapid",
+      "class": "SUVs",
+      "registration": "3400",
+      "source": "https://leonidabay.com/en/vehicles/montagne-xl"
+    },
+    {
+      "id": "moocher-1983",
+      "name": "Moocher",
+      "brand": "Willard",
+      "class": "Vans",
+      "registration": "10750",
+      "source": "https://leonidabay.com/en/vehicles/moocher-1983"
+    },
+    {
+      "id": "mosaic-dibnah",
+      "name": "Mosaic Dibnah",
+      "brand": "Calder",
+      "class": "Boats",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/mosaic-dibnah"
+    },
+    {
+      "id": "moses-sultan",
+      "name": "Moses' Sultan",
+      "brand": "Emperor",
+      "class": "Sports & supercars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/moses-sultan"
+    },
+    {
+      "id": "mountain-yosemite",
+      "name": "Mountain Yosemite",
+      "brand": "Declasse",
+      "class": "Muscle & personal luxury cars",
+      "registration": "6250",
+      "source": "https://leonidabay.com/en/vehicles/mountain-yosemite"
+    },
+    {
+      "id": "muckspreader-bandito",
+      "name": "Muckspreader Bandito",
+      "brand": "BF",
+      "class": "Pickup trucks & off-road",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/muckspreader-bandito"
+    },
+    {
+      "id": "mud-crasher-rancher",
+      "name": "Mud Crasher Rancher",
+      "brand": "Declasse",
+      "class": "Pickup trucks & off-road",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/mud-crasher-rancher"
+    },
+    {
+      "id": "mule",
+      "name": "Mule",
+      "brand": "Maibatsu",
+      "class": "Trucks",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/mule"
+    },
+    {
+      "id": "murica-dominator",
+      "name": "Murica Dominator",
+      "brand": "Vapid",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/murica-dominator"
+    },
+    {
+      "id": "myways-manchez",
+      "name": "MyWays Manchez",
+      "brand": "Maibatsu",
+      "class": "Motorcycles",
+      "registration": "2700",
+      "source": "https://leonidabay.com/en/vehicles/myways-manchez"
+    },
+    {
+      "id": "nancys-crawler",
+      "name": "Nancy's Crawler",
+      "brand": "Canis",
+      "class": "SUVs",
+      "registration": "2350",
+      "source": "https://leonidabay.com/en/vehicles/nancys-crawler"
+    },
+    {
+      "id": "narcos-cavalcade",
+      "name": "Narcos Cavalcade",
+      "brand": "Albany",
+      "class": "SUVs",
+      "registration": "28250",
+      "source": "https://leonidabay.com/en/vehicles/narcos-cavalcade"
+    },
+    {
+      "id": "naughty-boy-airboat",
+      "name": "Naughty Boy Airboat",
+      "brand": "Airgator",
+      "class": "Boats",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/naughty-boy-airboat"
+    },
+    {
+      "id": "neon",
+      "name": "Neon",
+      "brand": "Pfister",
+      "class": "Sedans & station wagons",
+      "registration": "24250",
+      "source": "https://leonidabay.com/en/vehicles/neon"
+    },
+    {
+      "id": "nepa",
+      "name": "Nepa",
+      "brand": "Dingus",
+      "class": "Boats",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/nepa"
+    },
+    {
+      "id": "nightblade",
+      "name": "Nightblade",
+      "brand": "Western Motorcycle Company",
+      "class": "Motorcycles",
+      "registration": "9250",
+      "source": "https://leonidabay.com/en/vehicles/nightblade"
+    },
+    {
+      "id": "nightlight-schafter",
+      "name": "Nightlight Schafter",
+      "brand": "Benefactor",
+      "class": "Sedans & station wagons",
+      "registration": "3650",
+      "source": "https://leonidabay.com/en/vehicles/nightlight-schafter"
+    },
+    {
+      "id": "nimbe",
+      "name": "Nimbe",
+      "brand": "Nagasaki",
+      "class": "Motorcycles",
+      "registration": "1700",
+      "source": "https://leonidabay.com/en/vehicles/nimbe"
+    },
+    {
+      "id": "nimbus",
+      "name": "Nimbus",
+      "brand": "Buckingham / Lapwing",
+      "class": "Airplanes & airships",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/nimbus"
+    },
+    {
+      "id": "nugget-boomazoom",
+      "name": "Nugget Boomazoom",
+      "brand": "Maibatsu",
+      "class": "Motorcycles",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/nugget-boomazoom"
+    },
+    {
+      "id": "obsidian-sovereign",
+      "name": "Obsidian Sovereign",
+      "brand": "Western",
+      "class": "Motorcycles",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/obsidian-sovereign"
+    }
+  ],
+  "pending": [
+    {
+      "id": "lowrider-verde",
+      "name": "Green lowrider with gold web pinstripes",
+      "brand": null,
+      "class": "American muscle cars",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/lowrider-verde",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "lowrider-verde",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "lure-predator",
+      "name": "Lure Predator",
+      "brand": null,
+      "class": "Boats & watercraft",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/lure-predator",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "lure-predator",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "lurssen-73m-coral-ocean",
+      "name": "Lurssen 73m Coral Ocean",
+      "brand": null,
+      "class": "Boats",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/lurssen-73m-coral-ocean",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "lurssen-73m-coral-ocean",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "maverick-air-ambulance",
+      "name": "Maverick (air ambulance)",
+      "brand": "Buckingham",
+      "class": "Emergency, rescue & government",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/maverick-air-ambulance",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "maverick-air-ambulance",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "vcmm-metro",
+      "name": "Vice City elevated metro (VCMM)",
+      "brand": null,
+      "class": "Service & transit",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/vcmm-metro",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "vcmm-metro",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "metromule",
+      "name": "Metromule",
+      "brand": null,
+      "class": "Industrial, construction & public service",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/metromule",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "metromule",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "metrotrain",
+      "name": "Metrotrain",
+      "brand": null,
+      "class": "Trains",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/metrotrain",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "metrotrain",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "montagne-pickup-lifeguard",
+      "name": "Montagne Pickup (lifeguard)",
+      "brand": "Vapid",
+      "class": "Emergency, rescue & government",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/montagne-pickup-lifeguard",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "montagne-pickup-lifeguard",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "sanchez",
+      "field": "speed",
+      "candidates": [
+        {
+          "value": 3.9,
+          "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+        },
+        {
+          "value": 4.5,
+          "source": "https://atlasgta.com/data/vehicles.json"
+        }
+      ]
+    },
+    {
+      "id": "sanchez",
+      "field": "offroad",
+      "candidates": [
+        {
+          "value": 7.7,
+          "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+        },
+        {
+          "value": 4.9,
+          "source": "https://atlasgta.com/data/vehicles.json"
+        }
+      ]
+    },
+    {
+      "id": "mallard",
+      "field": "brand",
+      "candidates": [
+        {
+          "value": "Western Company",
+          "source": "https://leonidabay.com/datos/vehiculos.json"
+        },
+        {
+          "value": "Lapwing",
+          "source": "https://gta6gang.com/data/vehicles.json"
+        }
+      ]
+    },
+    {
+      "id": "mammatus",
+      "field": "brand",
+      "candidates": [
+        {
+          "value": "Jobuilt / Lapwing",
+          "source": "https://leonidabay.com/datos/vehiculos.json"
+        },
+        {
+          "value": "Lapwing",
+          "source": "https://gta6gang.com/data/vehicles.json"
+        }
+      ]
+    },
+    {
+      "id": "manchez",
+      "field": "speed",
+      "candidates": [
+        {
+          "value": 3.9,
+          "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+        },
+        {
+          "value": 4.5,
+          "source": "https://atlasgta.com/data/vehicles.json"
+        }
+      ]
+    },
+    {
+      "id": "manchez",
+      "field": "acceleration",
+      "candidates": [
+        {
+          "value": 5.8,
+          "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+        },
+        {
+          "value": 4.8,
+          "source": "https://atlasgta.com/data/vehicles.json"
+        }
+      ]
+    },
+    {
+      "id": "manchez",
+      "field": "handling",
+      "candidates": [
+        {
+          "value": 5.2,
+          "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+        },
+        {
+          "value": 5.1,
+          "source": "https://atlasgta.com/data/vehicles.json"
+        }
+      ]
+    },
+    {
+      "id": "manchez",
+      "field": "offroad",
+      "candidates": [
+        {
+          "value": 7.7,
+          "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+        },
+        {
+          "value": 4.9,
+          "source": "https://atlasgta.com/data/vehicles.json"
+        }
+      ]
+    },
+    {
+      "id": "marquis",
+      "field": "brand",
+      "candidates": [
+        {
+          "value": "Dinka",
+          "source": "https://leonidabay.com/datos/vehiculos.json"
+        },
+        {
+          "value": "Calder",
+          "source": "https://gta6gang.com/data/vehicles.json"
+        }
+      ]
+    },
+    {
+      "id": "marshall",
+      "field": "brand",
+      "candidates": [
+        {
+          "value": "Cheval",
+          "source": "https://leonidabay.com/datos/vehiculos.json"
+        },
+        {
+          "value": "Vapid",
+          "source": "https://gta6gang.com/data/vehicles.json"
+        }
+      ]
+    },
+    {
+      "id": "nightblade",
+      "field": "brand",
+      "candidates": [
+        {
+          "value": "Western Motorcycle Company",
+          "source": "https://leonidabay.com/datos/vehiculos.json"
+        },
+        {
+          "value": "Western",
+          "source": "https://gta6gang.com/data/vehicles.json"
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "love-buggy-outlaw",
+      "classification": {
+        "id": "love-buggy-outlaw",
+        "base": [],
+        "special": [
+          {
+            "id": "mer-can-love-buggy-outlaw",
+            "set": "Mudder"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Outlaw",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "love-fist-shamal",
+      "classification": {
+        "id": "love-fist-shamal",
+        "base": [],
+        "special": [
+          {
+            "id": "buckingham-love-fist-shamal",
+            "set": "Throwback"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Shamal",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "love-fist-youga",
+      "classification": {
+        "id": "love-fist-youga",
+        "base": [],
+        "special": [
+          {
+            "id": "bravado-love-fist-youga",
+            "set": "Throwback"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Youga '74",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "lowline",
+      "classification": {
+        "id": "lowline",
+        "base": [
+          "vapid-lowline"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "lowline",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 4750,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 4750,
+            "source": "https://leonidabay.com/en/vehicles/lowline"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 750,
+            "source": "https://leonidabay.com/en/vehicles/lowline"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "lowrider-boomazoom",
+      "classification": {
+        "id": "lowrider-boomazoom",
+        "base": [],
+        "special": [
+          {
+            "id": "maibatsu-lowrider-boomazoom",
+            "set": "Leonida Man"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Boomazoom",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "lowrider-caddy",
+      "classification": {
+        "id": "lowrider-caddy",
+        "base": [],
+        "special": [
+          {
+            "id": "maibatsu-lowrider-caddy",
+            "set": "Leonida Man"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Caddy",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "lustrous-toros",
+      "classification": {
+        "id": "lustrous-toros",
+        "base": [],
+        "special": [
+          {
+            "id": "pegassi-lustrous-toros",
+            "set": "Blinged Up"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Toros",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 29900,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 29900,
+            "source": "https://leonidabay.com/en/vehicles/lustrous-toros"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 8580,
+            "source": "https://leonidabay.com/en/vehicles/lustrous-toros"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "luxor",
+      "classification": {
+        "id": "luxor",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "magma-cliffhanger",
+      "classification": {
+        "id": "magma-cliffhanger",
+        "base": [],
+        "special": [
+          {
+            "id": "western-magma-cliffhanger",
+            "set": "Retro"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Cliffhanger '72",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 9400,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 9400,
+            "source": "https://leonidabay.com/en/vehicles/magma-cliffhanger"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 2805,
+            "source": "https://leonidabay.com/en/vehicles/magma-cliffhanger"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "sanchez",
+      "classification": {
+        "id": "sanchez",
+        "base": [
+          "maibatsu-sanchez"
+        ],
+        "special": [],
+        "timesaver": [
+          "maibatsu-sanchez"
+        ],
+        "tech": [
+          {
+            "model": "sanchez",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 3.9,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          },
+          {
+            "value": 4.5,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 5.4,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 5.2,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          },
+          {
+            "value": 5.2,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 7.7,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          },
+          {
+            "value": 4.9,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "strength": [
+          {
+            "value": 4,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "register_price": [
+          {
+            "value": 3950,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "nettoge-fastest"
+        ],
+        "handling": [
+          "nettoge-fastest"
+        ],
+        "offroad": [
+          "nettoge-fastest"
+        ]
+      }
+    },
+    {
+      "id": "malibu-zombie-bobber",
+      "classification": {
+        "id": "malibu-zombie-bobber",
+        "base": [],
+        "special": [
+          {
+            "id": "western-malibu-zombie-bobber",
+            "set": "Throwback"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Harley Davidson Fat Bob Custom, Iron 883. It is a one-off version of the Zombie Bobber",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "mallard",
+      "classification": {
+        "id": "mallard",
+        "base": [
+          "lapwing-mallard"
+        ],
+        "special": [],
+        "timesaver": [
+          "lapwing-mallard"
+        ],
+        "tech": [
+          {
+            "model": "mallard",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "mamba-gt",
+      "classification": {
+        "id": "mamba-gt",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 29500,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 29500,
+            "source": "https://leonidabay.com/en/vehicles/mamba-gt"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 13365,
+            "source": "https://leonidabay.com/en/vehicles/mamba-gt"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "mammatus",
+      "classification": {
+        "id": "mammatus",
+        "base": [
+          "lapwing-mammatus"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "mammatus",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "manana",
+      "classification": {
+        "id": "manana",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 4900,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 4900,
+            "source": "https://leonidabay.com/en/vehicles/manana"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 1430,
+            "source": "https://leonidabay.com/en/vehicles/manana"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "manchez",
+      "classification": {
+        "id": "manchez",
+        "base": [
+          "maibatsu-manchez"
+        ],
+        "special": [],
+        "timesaver": [
+          "maibatsu-manchez"
+        ],
+        "tech": [
+          {
+            "model": "manchez",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 3.9,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          },
+          {
+            "value": 4.5,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 5.8,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          },
+          {
+            "value": 4.8,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 5.2,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          },
+          {
+            "value": 5.1,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 7.7,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          },
+          {
+            "value": 4.9,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "strength": [
+          {
+            "value": 4,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "register_price": [
+          {
+            "value": 2700,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 2700,
+            "source": "https://leonidabay.com/en/vehicles/manchez"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 770,
+            "source": "https://leonidabay.com/en/vehicles/manchez"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "nettoge-fastest"
+        ],
+        "acceleration": [
+          "nettoge-fastest"
+        ],
+        "handling": [
+          "nettoge-fastest"
+        ],
+        "offroad": [
+          "nettoge-fastest"
+        ]
+      }
+    },
+    {
+      "id": "marquis",
+      "classification": {
+        "id": "marquis",
+        "base": [
+          "calder-marquis"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "marquis",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "marshall",
+      "classification": {
+        "id": "marshall",
+        "base": [
+          "vapid-marshall"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "marshall",
+            "compendium": null
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 32150,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 32150,
+            "source": "https://leonidabay.com/en/vehicles/marshall"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 7150,
+            "source": "https://leonidabay.com/en/vehicles/marshall"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "marthas-vamos",
+      "classification": {
+        "id": "marthas-vamos",
+        "base": [],
+        "special": [
+          {
+            "id": "declasse-marthas-vamos",
+            "set": "Ripped & Shredded"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Vamos '74",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 1800,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 1800,
+            "source": "https://leonidabay.com/en/vehicles/marthas-vamos"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 1510,
+            "source": "https://leonidabay.com/en/vehicles/marthas-vamos"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "mb2-10",
+      "classification": {
+        "id": "mb2-10",
+        "base": [
+          "jobuilt-mb2-10"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "mb210",
+            "compendium": null
+          }
+        ],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "memorial-sanchez",
+      "classification": {
+        "id": "memorial-sanchez",
+        "base": [],
+        "special": [
+          {
+            "id": "maibatsu-memorial-sanchez",
+            "set": "Race Bikes"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Sanchez",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "mesa",
+      "classification": {
+        "id": "mesa",
+        "base": [
+          "canis-mesa"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "mesa",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 8000,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 8000,
+            "source": "https://leonidabay.com/en/vehicles/mesa"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 1300,
+            "source": "https://leonidabay.com/en/vehicles/mesa"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "meteor-duster",
+      "classification": {
+        "id": "meteor-duster",
+        "base": [],
+        "special": [
+          {
+            "id": "bottcher-meteor-duster",
+            "set": "Retro"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Duster",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "midnight-sun-avarus",
+      "classification": {
+        "id": "midnight-sun-avarus",
+        "base": [],
+        "special": [
+          {
+            "id": "lcc-midnight-sun-avarus",
+            "set": "Chopper"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Avarus",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 7000,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 7000,
+            "source": "https://leonidabay.com/en/vehicles/midnight-sun-avarus"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 2475,
+            "source": "https://leonidabay.com/en/vehicles/midnight-sun-avarus"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "midsummer-erode",
+      "classification": {
+        "id": "midsummer-erode",
+        "base": [],
+        "special": [
+          {
+            "id": "del-perro-midsummer-erode",
+            "set": "Pedal Power"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "millionaire-bmx",
+      "classification": {
+        "id": "millionaire-bmx",
+        "base": [],
+        "special": [
+          {
+            "id": "tuff-millionaire-bmx",
+            "set": "Pedal Power"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "BMX",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "mojito-tempesta",
+      "classification": {
+        "id": "mojito-tempesta",
+        "base": [],
+        "special": [
+          {
+            "id": "pegassi-mojito-tempesta",
+            "set": "Street Racer"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Tempesta",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "monarch-avarus",
+      "classification": {
+        "id": "monarch-avarus",
+        "base": [],
+        "special": [
+          {
+            "id": "lcc-monarch-avarus",
+            "set": "Chopper"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Avarus",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 2100,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 2100,
+            "source": "https://leonidabay.com/en/vehicles/monarch-avarus"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 5390,
+            "source": "https://leonidabay.com/en/vehicles/monarch-avarus"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "monster-futo",
+      "classification": {
+        "id": "monster-futo",
+        "base": [],
+        "special": [
+          {
+            "id": "karin-monster-futo",
+            "set": "Leonida Man"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Futo '85",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "montagne",
+      "classification": {
+        "id": "montagne",
+        "base": [
+          "vapid-montagne"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "montagne",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 2650,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 2650,
+            "source": "https://leonidabay.com/en/vehicles/montagne"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 450,
+            "source": "https://leonidabay.com/en/vehicles/montagne"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "montagne-pickup",
+      "classification": {
+        "id": "montagne-pickup",
+        "base": [
+          "vapid-montagne-pickup"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "montagnepu",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 5400,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 5400,
+            "source": "https://leonidabay.com/en/vehicles/montagne-pickup"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 1450,
+            "source": "https://leonidabay.com/en/vehicles/montagne-pickup"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "montagne-xl",
+      "classification": {
+        "id": "montagne-xl",
+        "base": [
+          "vapid-montagne-xl"
+        ],
+        "special": [],
+        "timesaver": [
+          "vapid-montagne-xl"
+        ],
+        "tech": [
+          {
+            "model": "montagnexl",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 3.8,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 3.7,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 3.5,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 4.2,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "register_price": [
+          {
+            "value": 3400,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 3400,
+            "source": "https://leonidabay.com/en/vehicles/montagne-xl"
+          },
+          {
+            "value": 3400,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 550,
+            "source": "https://leonidabay.com/en/vehicles/montagne-xl"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "nettoge-fastest"
+        ],
+        "acceleration": [
+          "nettoge-fastest"
+        ],
+        "handling": [
+          "nettoge-fastest"
+        ],
+        "offroad": [
+          "nettoge-fastest"
+        ]
+      }
+    },
+    {
+      "id": "moocher-1983",
+      "classification": {
+        "id": "moocher-1983",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 10750,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 10750,
+            "source": "https://leonidabay.com/en/vehicles/moocher-1983"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 1400,
+            "source": "https://leonidabay.com/en/vehicles/moocher-1983"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "mosaic-dibnah",
+      "classification": {
+        "id": "mosaic-dibnah",
+        "base": [],
+        "special": [
+          {
+            "id": "calder-mosaic-dibnah",
+            "set": "Ultra-Luxe"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "moses-sultan",
+      "classification": {
+        "id": "moses-sultan",
+        "base": [],
+        "special": [
+          {
+            "id": "emperor-moses-sultan",
+            "set": "Street Racer"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Sultan",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "mountain-yosemite",
+      "classification": {
+        "id": "mountain-yosemite",
+        "base": [],
+        "special": [
+          {
+            "id": "declasse-mountain-yosemite",
+            "set": "All-Terrain"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Yosemite '67",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 6250,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 6250,
+            "source": "https://leonidabay.com/en/vehicles/mountain-yosemite"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 2200,
+            "source": "https://leonidabay.com/en/vehicles/mountain-yosemite"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "muckspreader-bandito",
+      "classification": {
+        "id": "muckspreader-bandito",
+        "base": [],
+        "special": [
+          {
+            "id": "bf-muckspreader-bandito",
+            "set": "All-Terrain"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Bandito '77",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "mud-crasher-rancher",
+      "classification": {
+        "id": "mud-crasher-rancher",
+        "base": [],
+        "special": [
+          {
+            "id": "declasse-mud-crasher-rancher",
+            "set": "Mudder"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Rancher '86",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "mule",
+      "classification": {
+        "id": "mule",
+        "base": [
+          "maibatsu-mule"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "mule",
+            "compendium": null
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "murica-dominator",
+      "classification": {
+        "id": "murica-dominator",
+        "base": [],
+        "special": [
+          {
+            "id": "vapid-murica-dominator",
+            "set": "Stock Car"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Dominator ASP",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "myways-manchez",
+      "classification": {
+        "id": "myways-manchez",
+        "base": [],
+        "special": [
+          {
+            "id": "maibatsu-myways-manchez",
+            "set": "Leonida Man"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Manchez",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 2700,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 2700,
+            "source": "https://leonidabay.com/en/vehicles/myways-manchez"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 935,
+            "source": "https://leonidabay.com/en/vehicles/myways-manchez"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "nancys-crawler",
+      "classification": {
+        "id": "nancys-crawler",
+        "base": [],
+        "special": [
+          {
+            "id": "canis-nancys-crawler",
+            "set": "All-Terrain"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Crawler '82",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 2350,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 2350,
+            "source": "https://leonidabay.com/en/vehicles/nancys-crawler"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 2365,
+            "source": "https://leonidabay.com/en/vehicles/nancys-crawler"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "narcos-cavalcade",
+      "classification": {
+        "id": "narcos-cavalcade",
+        "base": [],
+        "special": [
+          {
+            "id": "albany-narcos-cavalcade",
+            "set": "Clout Chaser"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Cavalcade XL",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 28250,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 28250,
+            "source": "https://leonidabay.com/en/vehicles/narcos-cavalcade"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 9735,
+            "source": "https://leonidabay.com/en/vehicles/narcos-cavalcade"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "naughty-boy-airboat",
+      "classification": {
+        "id": "naughty-boy-airboat",
+        "base": [],
+        "special": [
+          {
+            "id": "airgator-naughty-boy-airboat",
+            "set": "Swamp Style"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Airboat 09",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "neon",
+      "classification": {
+        "id": "neon",
+        "base": [
+          "pfister-neon"
+        ],
+        "special": [],
+        "timesaver": [
+          "pfister-neon"
+        ],
+        "tech": [
+          {
+            "model": "neon",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 7.1,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 7.4,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 5.9,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 3.9,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "register_price": [
+          {
+            "value": 24250,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 24250,
+            "source": "https://leonidabay.com/en/vehicles/neon"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 4290,
+            "source": "https://leonidabay.com/en/vehicles/neon"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "nettoge-fastest"
+        ],
+        "acceleration": [
+          "nettoge-fastest"
+        ],
+        "handling": [
+          "nettoge-fastest"
+        ],
+        "offroad": [
+          "nettoge-fastest"
+        ]
+      }
+    },
+    {
+      "id": "nepa",
+      "classification": {
+        "id": "nepa",
+        "base": [
+          "dingus-nepa"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "nepa",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "nightblade",
+      "classification": {
+        "id": "nightblade",
+        "base": [
+          "western-nightblade"
+        ],
+        "special": [],
+        "timesaver": [
+          "western-nightblade"
+        ],
+        "tech": [
+          {
+            "model": "nightblade2",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 9250,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 9250,
+            "source": "https://leonidabay.com/en/vehicles/nightblade"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 7150,
+            "source": "https://leonidabay.com/en/vehicles/nightblade"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "nightlight-schafter",
+      "classification": {
+        "id": "nightlight-schafter",
+        "base": [],
+        "special": [
+          {
+            "id": "benefactor-nightlight-schafter",
+            "set": "Street Racer"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 3650,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "nimbe",
+      "classification": {
+        "id": "nimbe",
+        "base": [
+          "nagasaki-nimbe"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "nimbe",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 1700,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 1700,
+            "source": "https://leonidabay.com/en/vehicles/nimbe"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 330,
+            "source": "https://leonidabay.com/en/vehicles/nimbe"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "nimbus",
+      "classification": {
+        "id": "nimbus",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "nimbus",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "nugget-boomazoom",
+      "classification": {
+        "id": "nugget-boomazoom",
+        "base": [],
+        "special": [
+          {
+            "id": "maibatsu-nugget-boomazoom",
+            "set": "Blinged Up"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Boomazoom",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "obsidian-sovereign",
+      "classification": {
+        "id": "obsidian-sovereign",
+        "base": [],
+        "special": [
+          {
+            "id": "western-obsidian-sovereign",
+            "set": "Retro"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Sovereign 107",
+      "field_evidence": {},
+      "external_stats_sources": null
+    }
+  ],
+  "summary": {
+    "examined": 60,
+    "ready": 52,
+    "pending": 8,
+    "base": 22,
+    "standout": 30,
+    "duplicate_ids_merged": 0,
+    "conflicts": 11,
+    "missing": {
+      "brand": 5,
+      "class": 0,
+      "register_price": 28,
+      "sell_value": 30,
+      "specialist_shop_id": 48,
+      "image_url": 52,
+      "base_model_id": 20,
+      "speed": 50,
+      "acceleration": 49,
+      "handling": 49,
+      "offroad": 50,
+      "strength": 50
+    }
+  }
+}

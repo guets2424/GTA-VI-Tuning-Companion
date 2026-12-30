@@ -1,0 +1,3045 @@
+{
+  "lot": 1,
+  "raw": [
+    {
+      "id": "stanier",
+      "name": "’55 Vapid Stanier",
+      "brand": "Vapid",
+      "class": "Sedans",
+      "registration": "3400",
+      "source": "https://leonidabay.com/en/vehicles/stanier"
+    },
+    {
+      "id": "buggy67",
+      "name": "’67 Vapid Dominator Buggy",
+      "brand": null,
+      "class": "Off-road & pickups",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/buggy67"
+    },
+    {
+      "id": "cheetah95",
+      "name": "’95 Grotti Cheetah",
+      "brand": null,
+      "class": "Sports & supercars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/cheetah95"
+    },
+    {
+      "id": "8f-drafter",
+      "name": "8F Drafter",
+      "brand": "Obey",
+      "class": "Sports & supercars",
+      "registration": "18650",
+      "source": "https://leonidabay.com/en/vehicles/8f-drafter"
+    },
+    {
+      "id": "015a",
+      "name": "015A",
+      "brand": "Bottcher",
+      "class": "Airplanes & airships",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/015a"
+    },
+    {
+      "id": "020",
+      "name": "020",
+      "brand": "Bottcher",
+      "class": "Airplanes & airships",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/020"
+    },
+    {
+      "id": "300-h",
+      "name": "300-H",
+      "brand": "Western Company / Lapwing",
+      "class": "Airplanes & airships",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/300-h"
+    },
+    {
+      "id": "500",
+      "name": "500",
+      "brand": "Blade",
+      "class": "Boats",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/500"
+    },
+    {
+      "id": "700-gt",
+      "name": "700 GT",
+      "brand": "Speeder",
+      "class": "Boats",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/700-gt"
+    },
+    {
+      "id": "acid-youga",
+      "name": "Acid Youga",
+      "brand": "Bravado",
+      "class": "Vans",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/acid-youga"
+    },
+    {
+      "id": "aerobike",
+      "name": "Aerobike",
+      "brand": "Endurex",
+      "class": "Bicycles & mobility devices",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/aerobike"
+    },
+    {
+      "id": "ahol-blista",
+      "name": "Ahol Blista",
+      "brand": "Dinka",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/ahol-blista"
+    },
+    {
+      "id": "airboat",
+      "name": "Airboat (Grassrivers)",
+      "brand": null,
+      "class": "Boats & watercraft",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/airboat"
+    },
+    {
+      "id": "airboat-09",
+      "name": "Airboat 09",
+      "brand": "Airgator Airboats",
+      "class": "Boats",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/airboat-09"
+    },
+    {
+      "id": "airboat-09-police",
+      "name": "Airboat 09 (police)",
+      "brand": "Airgator Airboats",
+      "class": "Emergency, rescue & government",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/airboat-09-police"
+    },
+    {
+      "id": "airport-bus",
+      "name": "Airport Bus",
+      "brand": "Whiffler",
+      "class": "Industrial, construction & public service",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/airport-bus"
+    },
+    {
+      "id": "airtug",
+      "name": "Airtug",
+      "brand": "HVY",
+      "class": "Industrial, construction & public service",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/airtug"
+    },
+    {
+      "id": "akane",
+      "name": "Akane",
+      "brand": "Declasse",
+      "class": "Compacts & hatchbacks",
+      "registration": "5250",
+      "source": "https://leonidabay.com/en/vehicles/akane"
+    },
+    {
+      "id": "aleutian",
+      "name": "Aleutian",
+      "brand": "Vapid",
+      "class": "SUVs",
+      "registration": "8150",
+      "source": "https://leonidabay.com/en/vehicles/aleutian"
+    },
+    {
+      "id": "allander",
+      "name": "Allander",
+      "brand": "Karin",
+      "class": "SUVs",
+      "registration": "2650",
+      "source": "https://leonidabay.com/en/vehicles/allander"
+    },
+    {
+      "id": "allander-taxi",
+      "name": "Allander (taxi)",
+      "brand": "Karin",
+      "class": "SUVs",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/allander-taxi"
+    },
+    {
+      "id": "allegiance-dorado",
+      "name": "Allegiance Dorado",
+      "brand": "Bravado",
+      "class": "SUVs",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/allegiance-dorado"
+    },
+    {
+      "id": "alpha-bison",
+      "name": "Alpha Bison",
+      "brand": "Bravado",
+      "class": "Pickup trucks & off-road",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/alpha-bison"
+    },
+    {
+      "id": "alvino-v1",
+      "name": "Alvino V1",
+      "brand": "Principe",
+      "class": "Motorcycles",
+      "registration": "9150",
+      "source": "https://leonidabay.com/en/vehicles/alvino-v1"
+    },
+    {
+      "id": "ambergris-torlan",
+      "name": "Ambergris Torlan",
+      "brand": "Calder",
+      "class": "Boats",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/ambergris-torlan"
+    },
+    {
+      "id": "ambulance",
+      "name": "Ambulance",
+      "brand": "Brute",
+      "class": "Emergency, rescue & government",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/ambulance"
+    },
+    {
+      "id": "ambulance-90s",
+      "name": "Ambulance '90s",
+      "brand": "Declasse",
+      "class": "Emergency, rescue & government",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/ambulance-90s"
+    },
+    {
+      "id": "aml-205",
+      "name": "AML 205",
+      "brand": null,
+      "class": "Trains",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/aml-205"
+    },
+    {
+      "id": "aml-c2",
+      "name": "AML C2",
+      "brand": null,
+      "class": "Trains",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/aml-c2"
+    },
+    {
+      "id": "ge-genesis",
+      "name": "Amloco",
+      "brand": null,
+      "class": "Industrial, construction & public service",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/ge-genesis"
+    },
+    {
+      "id": "anarchist-dominator",
+      "name": "Anarchist Dominator",
+      "brand": "Vapid",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/anarchist-dominator"
+    },
+    {
+      "id": "andrew-nodes-thrax",
+      "name": "Andrew Node's Thrax",
+      "brand": "Truffade",
+      "class": "Sports & supercars",
+      "registration": "70000",
+      "source": "https://leonidabay.com/en/vehicles/andrew-nodes-thrax"
+    },
+    {
+      "id": "animus",
+      "name": "Animus",
+      "brand": "Obey",
+      "class": "Sedans & station wagons",
+      "registration": "8650",
+      "source": "https://leonidabay.com/en/vehicles/animus"
+    },
+    {
+      "id": "apc",
+      "name": "APC",
+      "brand": "HVY",
+      "class": "Emergency, rescue & government",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/apc"
+    },
+    {
+      "id": "aphid",
+      "name": "Aphid",
+      "brand": "Bravado",
+      "class": "Motorcycles",
+      "registration": "900",
+      "source": "https://leonidabay.com/en/vehicles/aphid"
+    },
+    {
+      "id": "apoc",
+      "name": "APOC",
+      "brand": "Übermacht",
+      "class": "Sports & supercars",
+      "registration": "6000",
+      "source": "https://leonidabay.com/en/vehicles/apoc"
+    },
+    {
+      "id": "apocalypse-stallion",
+      "name": "Apocalypse Stallion",
+      "brand": "Classique",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/apocalypse-stallion"
+    },
+    {
+      "id": "applesauce-bobcat",
+      "name": "Applesauce Bobcat",
+      "brand": "Declasse",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/applesauce-bobcat"
+    },
+    {
+      "id": "arcturus-1993",
+      "name": "Arcturus",
+      "brand": "Dundreary",
+      "class": "Muscle & personal luxury cars",
+      "registration": "3250",
+      "source": "https://leonidabay.com/en/vehicles/arcturus-1993"
+    },
+    {
+      "id": "asterope-gz",
+      "name": "Asterope GZ",
+      "brand": "Karin",
+      "class": "Sedans & station wagons",
+      "registration": "1650",
+      "source": "https://leonidabay.com/en/vehicles/asterope-gz"
+    },
+    {
+      "id": "astron",
+      "name": "Astron",
+      "brand": "Pfister",
+      "class": "SUVs",
+      "registration": "15500",
+      "source": "https://leonidabay.com/en/vehicles/astron"
+    },
+    {
+      "id": "atlantic-volatus",
+      "name": "Atlantic Volatus",
+      "brand": "Buckingham",
+      "class": "Helicopters",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/atlantic-volatus"
+    },
+    {
+      "id": "audacity-sanchez",
+      "name": "AudaCity Sanchez",
+      "brand": "Maibatsu",
+      "class": "Motorcycles",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/audacity-sanchez"
+    },
+    {
+      "id": "audacity-sandking",
+      "name": "AudaCity Sandking",
+      "brand": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "registration": "4400",
+      "source": "https://leonidabay.com/en/vehicles/audacity-sandking"
+    },
+    {
+      "id": "avalanche-supervolito",
+      "name": "Avalanche Supervolito",
+      "brand": "Buckingham",
+      "class": "Helicopters",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/avalanche-supervolito"
+    },
+    {
+      "id": "avarus",
+      "name": "Avarus",
+      "brand": "Liberty City Cycles",
+      "class": "Motorcycles",
+      "registration": "7000",
+      "source": "https://leonidabay.com/en/vehicles/avarus"
+    },
+    {
+      "id": "axanthic-transgressor",
+      "name": "Axanthic Transgressor",
+      "brand": "Sirius",
+      "class": "Muscle & personal luxury cars",
+      "registration": "21500",
+      "source": "https://leonidabay.com/en/vehicles/axanthic-transgressor"
+    },
+    {
+      "id": "azalea-street-blazer",
+      "name": "Azalea Street Blazer",
+      "brand": "Nagasaki",
+      "class": "Motorcycles",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/azalea-street-blazer"
+    },
+    {
+      "id": "azure",
+      "name": "Azure",
+      "brand": "Seashark",
+      "class": "Boats",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/azure"
+    },
+    {
+      "id": "b3000-excavator",
+      "name": "B3000 Excavator",
+      "brand": "Brute",
+      "class": "Industrial, construction & public service",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/b3000-excavator"
+    },
+    {
+      "id": "baggage-trailer",
+      "name": "Baggage trailer",
+      "brand": null,
+      "class": "Trailers",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/baggage-trailer"
+    },
+    {
+      "id": "baller-st-d",
+      "name": "Baller ST-D",
+      "brand": "Gallivanter",
+      "class": "SUVs",
+      "registration": "27600",
+      "source": "https://leonidabay.com/en/vehicles/baller-st-d"
+    },
+    {
+      "id": "bandito-77",
+      "name": "Bandito '77",
+      "brand": "BF",
+      "class": "Pickup trucks & off-road",
+      "registration": "4750",
+      "source": "https://leonidabay.com/en/vehicles/bandito-77"
+    },
+    {
+      "id": "bareback-cypher",
+      "name": "Bareback Cypher",
+      "brand": "Übermacht",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/bareback-cypher"
+    },
+    {
+      "id": "battler-picador",
+      "name": "Battler Picador",
+      "brand": "Declasse",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/battler-picador"
+    },
+    {
+      "id": "beach-candy-bobcat",
+      "name": "Beach Candy Bobcat",
+      "brand": "Declasse",
+      "class": "Pickup trucks & off-road",
+      "registration": "2150",
+      "source": "https://leonidabay.com/en/vehicles/beach-candy-bobcat"
+    },
+    {
+      "id": "beast-chino",
+      "name": "Beast Chino",
+      "brand": "Dundreary",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/beast-chino"
+    },
+    {
+      "id": "beer-buggy-bandito",
+      "name": "Beer Buggy Bandito",
+      "brand": "BF",
+      "class": "Pickup trucks & off-road",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/beer-buggy-bandito"
+    },
+    {
+      "id": "beer-monster-marshall",
+      "name": "Beer Monster Marshall",
+      "brand": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/beer-monster-marshall"
+    },
+    {
+      "id": "beer-nuts-yosemite",
+      "name": "Beer Nuts Yosemite",
+      "brand": "Declasse",
+      "class": "Pickup trucks & off-road",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/beer-nuts-yosemite"
+    }
+  ],
+  "pending": [
+    {
+      "id": "airboat",
+      "name": "Airboat (Grassrivers)",
+      "brand": null,
+      "class": "Boats & watercraft",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/airboat",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "airboat",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "airboat-09-police",
+      "name": "Airboat 09 (police)",
+      "brand": "Airgator Airboats",
+      "class": "Emergency, rescue & government",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/airboat-09-police",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "airboat-09-police",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "airport-bus",
+      "name": "Airport Bus",
+      "brand": "Whiffler",
+      "class": "Industrial, construction & public service",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/airport-bus",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "airport-bus",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "airbus",
+            "compendium": null
+          }
+        ],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "allander-taxi",
+      "name": "Allander (taxi)",
+      "brand": "Karin",
+      "class": "SUVs",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/allander-taxi",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "allander-taxi",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "ambulance-90s",
+      "name": "Ambulance '90s",
+      "brand": "Declasse",
+      "class": "Emergency, rescue & government",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/ambulance-90s",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "ambulance-90s",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "aml-205",
+      "name": "AML 205",
+      "brand": null,
+      "class": "Trains",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/aml-205",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "aml-205",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "train",
+            "compendium": null
+          }
+        ],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "aml-c2",
+      "name": "AML C2",
+      "brand": null,
+      "class": "Trains",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/aml-c2",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "aml-c2",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "traincar2",
+            "compendium": null
+          }
+        ],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "ge-genesis",
+      "name": "Amloco",
+      "brand": null,
+      "class": "Industrial, construction & public service",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/ge-genesis",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "ge-genesis",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "300-h",
+      "field": "brand",
+      "candidates": [
+        {
+          "value": "Western Company / Lapwing",
+          "source": "https://leonidabay.com/datos/vehiculos.json"
+        },
+        {
+          "value": "Lapwing",
+          "source": "https://gta6gang.com/data/vehicles.json"
+        }
+      ]
+    },
+    {
+      "id": "airboat-09",
+      "field": "brand",
+      "candidates": [
+        {
+          "value": "Airgator Airboats",
+          "source": "https://leonidabay.com/datos/vehiculos.json"
+        },
+        {
+          "value": "Airgator",
+          "source": "https://gta6gang.com/data/vehicles.json"
+        }
+      ]
+    },
+    {
+      "id": "allander",
+      "field": "sell_value",
+      "candidates": [
+        {
+          "value": 450,
+          "source": "https://leonidabay.com/en/vehicles/allander"
+        },
+        {
+          "value": 450,
+          "source": "https://leonidabay.com/en/vehicles/allander"
+        },
+        {
+          "value": 770,
+          "source": "https://atlasgta.com/data/vehicles.json"
+        }
+      ]
+    },
+    {
+      "id": "ambulance",
+      "field": "brand",
+      "candidates": [
+        {
+          "value": "Brute",
+          "source": "https://leonidabay.com/datos/vehiculos.json"
+        },
+        {
+          "value": "Declasse",
+          "source": "https://gta6gang.com/data/vehicles.json"
+        }
+      ]
+    },
+    {
+      "id": "apc",
+      "field": "brand",
+      "candidates": [
+        {
+          "value": "HVY",
+          "source": "https://leonidabay.com/datos/vehiculos.json"
+        },
+        {
+          "value": "Hauners",
+          "source": "https://gta6gang.com/data/vehicles.json"
+        }
+      ]
+    },
+    {
+      "id": "avarus",
+      "field": "brand",
+      "candidates": [
+        {
+          "value": "Liberty City Cycles",
+          "source": "https://leonidabay.com/datos/vehiculos.json"
+        },
+        {
+          "value": "LCC",
+          "source": "https://gta6gang.com/data/vehicles.json"
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "stanier",
+      "classification": {
+        "id": "stanier",
+        "base": [],
+        "special": [],
+        "timesaver": [
+          "55-vapid-stanier"
+        ],
+        "tech": [
+          {
+            "model": "stanier55",
+            "compendium": "held back"
+          }
+        ],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 3.9,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 3.7,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 3.2,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 3.7,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "register_price": [
+          {
+            "value": 3400,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "nettoge-fastest"
+        ],
+        "acceleration": [
+          "nettoge-fastest"
+        ],
+        "handling": [
+          "nettoge-fastest"
+        ],
+        "offroad": [
+          "nettoge-fastest"
+        ]
+      }
+    },
+    {
+      "id": "buggy67",
+      "classification": {
+        "id": "buggy67",
+        "base": [
+          "67-vapid-dominator-buggy"
+        ],
+        "special": [],
+        "timesaver": [
+          "67-vapid-dominator-buggy"
+        ],
+        "tech": [
+          {
+            "model": "dominatorbuggy",
+            "compendium": null
+          }
+        ],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 5,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 6.1,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 3.5,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 6.7,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "nettoge-fastest"
+        ],
+        "acceleration": [
+          "nettoge-fastest"
+        ],
+        "handling": [
+          "nettoge-fastest"
+        ],
+        "offroad": [
+          "nettoge-fastest"
+        ]
+      }
+    },
+    {
+      "id": "cheetah95",
+      "classification": {
+        "id": "cheetah95",
+        "base": [
+          "95-grotti-cheetah"
+        ],
+        "special": [],
+        "timesaver": [
+          "95-grotti-cheetah"
+        ],
+        "tech": [
+          {
+            "model": "cheetah2",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 6.6,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          },
+          {
+            "value": 6.6,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 5.9,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 6.5,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          },
+          {
+            "value": 6.5,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 4.4,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          },
+          {
+            "value": 4.4,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "strength": [
+          {
+            "value": 3,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "register_price": [
+          {
+            "value": 32750,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 16775,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "nettoge-fastest",
+          "gtabase-vehicles"
+        ],
+        "handling": [
+          "nettoge-fastest"
+        ],
+        "offroad": [
+          "nettoge-fastest"
+        ]
+      }
+    },
+    {
+      "id": "8f-drafter",
+      "classification": {
+        "id": "8f-drafter",
+        "base": [
+          "obey-8f-drafter"
+        ],
+        "special": [],
+        "timesaver": [
+          "obey-8f-drafter"
+        ],
+        "tech": [
+          {
+            "model": "drafter",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": {
+          "is_standout": false,
+          "base_model_id": null
+        }
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 5.3,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          },
+          {
+            "value": 5.3,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 6.6,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 5,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 4.5,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "strength": [
+          {
+            "value": 3,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "register_price": [
+          {
+            "value": 18650,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 18650,
+            "source": "https://leonidabay.com/en/vehicles/8f-drafter"
+          },
+          {
+            "value": 18650,
+            "source": "https://leonidabay.com/en/vehicles/8f-drafter"
+          },
+          {
+            "value": 18650,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 5555,
+            "source": "https://leonidabay.com/en/vehicles/8f-drafter"
+          },
+          {
+            "value": 5555,
+            "source": "https://leonidabay.com/en/vehicles/8f-drafter"
+          },
+          {
+            "value": 5555,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "gtabase-vehicles"
+        ]
+      }
+    },
+    {
+      "id": "015a",
+      "classification": {
+        "id": "015a",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "jet2",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": {
+          "is_standout": false,
+          "base_model_id": null
+        }
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "020",
+      "classification": {
+        "id": "020",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "jet",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": {
+          "is_standout": false,
+          "base_model_id": null
+        }
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "300-h",
+      "classification": {
+        "id": "300-h",
+        "base": [
+          "lapwing-300-h"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "duster2",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": {
+          "is_standout": false,
+          "base_model_id": null
+        }
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "500",
+      "classification": {
+        "id": "500",
+        "base": [
+          "blade-500"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "blade500",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": {
+          "is_standout": false,
+          "base_model_id": null
+        }
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "700-gt",
+      "classification": {
+        "id": "700-gt",
+        "base": [
+          "speeder-700-gt"
+        ],
+        "special": [],
+        "timesaver": [
+          "speeder-700-gt"
+        ],
+        "tech": [
+          {
+            "model": "speeder700gt",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": {
+          "is_standout": false,
+          "base_model_id": null
+        }
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": {}
+    },
+    {
+      "id": "acid-youga",
+      "classification": {
+        "id": "acid-youga",
+        "base": [],
+        "special": [
+          {
+            "id": "bravado-acid-youga",
+            "set": "Fine Art"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": {
+          "is_standout": true,
+          "base_model_id": "youga-xl-1979"
+        }
+      },
+      "origin": "One-off version",
+      "parent_name": "Youga XL '79",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "aerobike",
+      "classification": {
+        "id": "aerobike",
+        "base": [
+          "endurex-aerobike"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "tribike",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": {
+          "is_standout": false,
+          "base_model_id": null
+        }
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "ahol-blista",
+      "classification": {
+        "id": "ahol-blista",
+        "base": [],
+        "special": [
+          {
+            "id": "dinka-ahol-blista",
+            "set": "Fine Art"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": {
+          "is_standout": true,
+          "base_model_id": "blista-1985"
+        }
+      },
+      "origin": "One-off version",
+      "parent_name": "Blista '85",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "airboat-09",
+      "classification": {
+        "id": "airboat-09",
+        "base": [
+          "airgator-airboat-09"
+        ],
+        "special": [],
+        "timesaver": [
+          "airboat-09",
+          "airgator-airboat-09"
+        ],
+        "tech": [],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "airtug",
+      "classification": {
+        "id": "airtug",
+        "base": [
+          "hvy-airtug"
+        ],
+        "special": [],
+        "timesaver": [
+          "hvy-airtug"
+        ],
+        "tech": [
+          {
+            "model": "airtug",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": {
+          "is_standout": false,
+          "base_model_id": null
+        }
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": {}
+    },
+    {
+      "id": "akane",
+      "classification": {
+        "id": "akane",
+        "base": [
+          "declasse-akane"
+        ],
+        "special": [],
+        "timesaver": [
+          "declasse-akane"
+        ],
+        "tech": [
+          {
+            "model": "akane",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": {
+          "is_standout": false,
+          "base_model_id": null
+        }
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 4.3,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          },
+          {
+            "value": 4.3,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 5,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 3.5,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 4.3,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "strength": [
+          {
+            "value": 3,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "register_price": [
+          {
+            "value": 5250,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 5250,
+            "source": "https://leonidabay.com/en/vehicles/akane"
+          },
+          {
+            "value": 5250,
+            "source": "https://leonidabay.com/en/vehicles/akane"
+          },
+          {
+            "value": 5250,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 1595,
+            "source": "https://leonidabay.com/en/vehicles/akane"
+          },
+          {
+            "value": 1595,
+            "source": "https://leonidabay.com/en/vehicles/akane"
+          },
+          {
+            "value": 1595,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "gtabase-vehicles"
+        ]
+      }
+    },
+    {
+      "id": "aleutian",
+      "classification": {
+        "id": "aleutian",
+        "base": [
+          "vapid-aleutian"
+        ],
+        "special": [],
+        "timesaver": [
+          "vapid-aleutian"
+        ],
+        "tech": [
+          {
+            "model": "aleutian",
+            "compendium": "likely"
+          }
+        ],
+        "prior": {
+          "is_standout": false,
+          "base_model_id": null
+        }
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 4.3,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          },
+          {
+            "value": 4.3,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 5.1,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          },
+          {
+            "value": 5.1,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 4.3,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          },
+          {
+            "value": 4.3,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 4.8,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          },
+          {
+            "value": 4.8,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "strength": [
+          {
+            "value": 3,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "register_price": [
+          {
+            "value": 8150,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 8150,
+            "source": "https://leonidabay.com/en/vehicles/aleutian"
+          },
+          {
+            "value": 8150,
+            "source": "https://leonidabay.com/en/vehicles/aleutian"
+          },
+          {
+            "value": 8150,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 2420,
+            "source": "https://leonidabay.com/en/vehicles/aleutian"
+          },
+          {
+            "value": 2420,
+            "source": "https://leonidabay.com/en/vehicles/aleutian"
+          },
+          {
+            "value": 2420,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "nettoge-fastest",
+          "gtabase-vehicles"
+        ],
+        "acceleration": [
+          "nettoge-fastest"
+        ],
+        "handling": [
+          "nettoge-fastest"
+        ],
+        "offroad": [
+          "nettoge-fastest"
+        ]
+      }
+    },
+    {
+      "id": "allander",
+      "classification": {
+        "id": "allander",
+        "base": [
+          "karin-allander"
+        ],
+        "special": [],
+        "timesaver": [
+          "karin-allander"
+        ],
+        "tech": [
+          {
+            "model": "allander",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": {
+          "is_standout": false,
+          "base_model_id": null
+        }
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 3.6,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          },
+          {
+            "value": 3.6,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 4.4,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 3.9,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 4.6,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "strength": [
+          {
+            "value": 3,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "register_price": [
+          {
+            "value": 2650,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 2650,
+            "source": "https://leonidabay.com/en/vehicles/allander"
+          },
+          {
+            "value": 2650,
+            "source": "https://leonidabay.com/en/vehicles/allander"
+          },
+          {
+            "value": 2650,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 450,
+            "source": "https://leonidabay.com/en/vehicles/allander"
+          },
+          {
+            "value": 450,
+            "source": "https://leonidabay.com/en/vehicles/allander"
+          },
+          {
+            "value": 770,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "gtabase-vehicles"
+        ]
+      }
+    },
+    {
+      "id": "allegiance-dorado",
+      "classification": {
+        "id": "allegiance-dorado",
+        "base": [],
+        "special": [
+          {
+            "id": "bravado-allegiance-dorado",
+            "set": "Patriot"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": {
+          "is_standout": true,
+          "base_model_id": "dorado"
+        }
+      },
+      "origin": "One-off version",
+      "parent_name": "Dorado",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "alpha-bison",
+      "classification": {
+        "id": "alpha-bison",
+        "base": [],
+        "special": [
+          {
+            "id": "bravado-alpha-bison",
+            "set": "Law & Order"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": {
+          "is_standout": true,
+          "base_model_id": "bison-1800"
+        }
+      },
+      "origin": "One-off version",
+      "parent_name": "Bison 1800",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "alvino-v1",
+      "classification": {
+        "id": "alvino-v1",
+        "base": [
+          "principe-alvino-v1"
+        ],
+        "special": [],
+        "timesaver": [
+          "principe-alvino-v1"
+        ],
+        "tech": [
+          {
+            "model": "alvinov1",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": {
+          "is_standout": false,
+          "base_model_id": null
+        }
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 6.9,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 7.9,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 7.9,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 2.3,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "register_price": [
+          {
+            "value": 9150,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 9150,
+            "source": "https://leonidabay.com/en/vehicles/alvino-v1"
+          },
+          {
+            "value": 9150,
+            "source": "https://leonidabay.com/en/vehicles/alvino-v1"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 2695,
+            "source": "https://leonidabay.com/en/vehicles/alvino-v1"
+          },
+          {
+            "value": 2695,
+            "source": "https://leonidabay.com/en/vehicles/alvino-v1"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "nettoge-fastest"
+        ],
+        "acceleration": [
+          "nettoge-fastest"
+        ],
+        "handling": [
+          "nettoge-fastest"
+        ],
+        "offroad": [
+          "nettoge-fastest"
+        ]
+      }
+    },
+    {
+      "id": "ambergris-torlan",
+      "classification": {
+        "id": "ambergris-torlan",
+        "base": [],
+        "special": [
+          {
+            "id": "calder-ambergris-torlan",
+            "set": "Blinged Up"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "ambulance",
+      "classification": {
+        "id": "ambulance",
+        "base": [
+          "declasse-ambulance"
+        ],
+        "special": [],
+        "timesaver": [
+          "interstate-ambulance"
+        ],
+        "tech": [
+          {
+            "model": "ambulance",
+            "compendium": null
+          },
+          {
+            "model": "ambulance2",
+            "compendium": null
+          }
+        ],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "anarchist-dominator",
+      "classification": {
+        "id": "anarchist-dominator",
+        "base": [],
+        "special": [
+          {
+            "id": "vapid-anarchist-dominator",
+            "set": "Ripped & Shredded"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": {
+          "is_standout": true,
+          "base_model_id": "dominator-1965"
+        }
+      },
+      "origin": "One-off version",
+      "parent_name": "Dominator '65",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "andrew-nodes-thrax",
+      "classification": {
+        "id": "andrew-nodes-thrax",
+        "base": [],
+        "special": [
+          {
+            "id": "truffade-andrew-nodes-thrax",
+            "set": "Ultra-Luxe"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": {
+          "is_standout": true,
+          "base_model_id": "thrax"
+        }
+      },
+      "origin": "One-off version",
+      "parent_name": "Thrax",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 70000,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 70000,
+            "source": "https://leonidabay.com/en/vehicles/andrew-nodes-thrax"
+          },
+          {
+            "value": 70000,
+            "source": "https://leonidabay.com/en/vehicles/andrew-nodes-thrax"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 23375,
+            "source": "https://leonidabay.com/en/vehicles/andrew-nodes-thrax"
+          },
+          {
+            "value": 23375,
+            "source": "https://leonidabay.com/en/vehicles/andrew-nodes-thrax"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "animus",
+      "classification": {
+        "id": "animus",
+        "base": [
+          "obey-animus"
+        ],
+        "special": [],
+        "timesaver": [
+          "obey-animus"
+        ],
+        "tech": [
+          {
+            "model": "animus",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": {
+          "is_standout": false,
+          "base_model_id": null
+        }
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 4.6,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          },
+          {
+            "value": 4.6,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 5.6,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 4.4,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 4.4,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "strength": [
+          {
+            "value": 3,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "register_price": [
+          {
+            "value": 8650,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 8650,
+            "source": "https://leonidabay.com/en/vehicles/animus"
+          },
+          {
+            "value": 8650,
+            "source": "https://leonidabay.com/en/vehicles/animus"
+          },
+          {
+            "value": 8650,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 2585,
+            "source": "https://leonidabay.com/en/vehicles/animus"
+          },
+          {
+            "value": 2585,
+            "source": "https://leonidabay.com/en/vehicles/animus"
+          },
+          {
+            "value": 2585,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "gtabase-vehicles"
+        ]
+      }
+    },
+    {
+      "id": "apc",
+      "classification": {
+        "id": "apc",
+        "base": [
+          "hauners-apc"
+        ],
+        "special": [],
+        "timesaver": [
+          "hauners-apc"
+        ],
+        "tech": [
+          {
+            "model": "apc",
+            "compendium": null
+          }
+        ],
+        "prior": {
+          "is_standout": false,
+          "base_model_id": null
+        }
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "aphid",
+      "classification": {
+        "id": "aphid",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "aphid",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": {
+          "is_standout": false,
+          "base_model_id": null
+        }
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 900,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 900,
+            "source": "https://leonidabay.com/en/vehicles/aphid"
+          },
+          {
+            "value": 900,
+            "source": "https://leonidabay.com/en/vehicles/aphid"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 250,
+            "source": "https://leonidabay.com/en/vehicles/aphid"
+          },
+          {
+            "value": 250,
+            "source": "https://leonidabay.com/en/vehicles/aphid"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "apoc",
+      "classification": {
+        "id": "apoc",
+        "base": [
+          "ubermacht-apoc"
+        ],
+        "special": [],
+        "timesaver": [
+          "ubermacht-apoc"
+        ],
+        "tech": [
+          {
+            "model": "zion2",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": {
+          "is_standout": false,
+          "base_model_id": null
+        }
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 4.8,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          },
+          {
+            "value": 4.8,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 5.4,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 4.3,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 4.1,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "strength": [
+          {
+            "value": 3,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "register_price": [
+          {
+            "value": 6000,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 6000,
+            "source": "https://leonidabay.com/en/vehicles/apoc"
+          },
+          {
+            "value": 6000,
+            "source": "https://leonidabay.com/en/vehicles/apoc"
+          },
+          {
+            "value": 6000,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 1760,
+            "source": "https://leonidabay.com/en/vehicles/apoc"
+          },
+          {
+            "value": 1760,
+            "source": "https://leonidabay.com/en/vehicles/apoc"
+          },
+          {
+            "value": 1760,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "gtabase-vehicles"
+        ]
+      }
+    },
+    {
+      "id": "apocalypse-stallion",
+      "classification": {
+        "id": "apocalypse-stallion",
+        "base": [],
+        "special": [
+          {
+            "id": "classique-apocalypse-stallion",
+            "set": "Demolition Derby"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": {
+          "is_standout": true,
+          "base_model_id": "stallion"
+        }
+      },
+      "origin": "One-off version",
+      "parent_name": "Stallion '68",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "applesauce-bobcat",
+      "classification": {
+        "id": "applesauce-bobcat",
+        "base": [],
+        "special": [
+          {
+            "id": "declasse-applesauce-bobcat",
+            "set": "Retro"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": {
+          "is_standout": true,
+          "base_model_id": "bobcat-500-1955"
+        }
+      },
+      "origin": "One-off version",
+      "parent_name": "Bobcat 500 '55",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "arcturus-1993",
+      "classification": {
+        "id": "arcturus-1993",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": {
+          "is_standout": false,
+          "base_model_id": null
+        }
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 3250,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 3250,
+            "source": "https://leonidabay.com/en/vehicles/arcturus-1993"
+          },
+          {
+            "value": 3250,
+            "source": "https://leonidabay.com/en/vehicles/arcturus-1993"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 990,
+            "source": "https://leonidabay.com/en/vehicles/arcturus-1993"
+          },
+          {
+            "value": 990,
+            "source": "https://leonidabay.com/en/vehicles/arcturus-1993"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "asterope-gz",
+      "classification": {
+        "id": "asterope-gz",
+        "base": [
+          "karin-asterope-gz"
+        ],
+        "special": [],
+        "timesaver": [
+          "karin-asterope-gz"
+        ],
+        "tech": [
+          {
+            "model": "asterope2",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": {
+          "is_standout": false,
+          "base_model_id": null
+        }
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 4.4,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          },
+          {
+            "value": 4.4,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 4.5,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 3.4,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 4.2,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "strength": [
+          {
+            "value": 3,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "register_price": [
+          {
+            "value": 1650,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 1650,
+            "source": "https://leonidabay.com/en/vehicles/asterope-gz"
+          },
+          {
+            "value": 1650,
+            "source": "https://leonidabay.com/en/vehicles/asterope-gz"
+          },
+          {
+            "value": 1650,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 495,
+            "source": "https://leonidabay.com/en/vehicles/asterope-gz"
+          },
+          {
+            "value": 495,
+            "source": "https://leonidabay.com/en/vehicles/asterope-gz"
+          },
+          {
+            "value": 495,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "gtabase-vehicles"
+        ]
+      }
+    },
+    {
+      "id": "astron",
+      "classification": {
+        "id": "astron",
+        "base": [
+          "pfister-astron"
+        ],
+        "special": [],
+        "timesaver": [
+          "pfister-astron"
+        ],
+        "tech": [
+          {
+            "model": "astron",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": {
+          "is_standout": false,
+          "base_model_id": null
+        }
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 5.3,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          },
+          {
+            "value": 5.3,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 6.5,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 5.1,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 4.5,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "strength": [
+          {
+            "value": 3,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "register_price": [
+          {
+            "value": 15500,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 15500,
+            "source": "https://leonidabay.com/en/vehicles/astron"
+          },
+          {
+            "value": 15500,
+            "source": "https://leonidabay.com/en/vehicles/astron"
+          },
+          {
+            "value": 15500,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 4620,
+            "source": "https://leonidabay.com/en/vehicles/astron"
+          },
+          {
+            "value": 4620,
+            "source": "https://leonidabay.com/en/vehicles/astron"
+          },
+          {
+            "value": 4620,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "gtabase-vehicles"
+        ]
+      }
+    },
+    {
+      "id": "atlantic-volatus",
+      "classification": {
+        "id": "atlantic-volatus",
+        "base": [],
+        "special": [
+          {
+            "id": "buckingham-atlantic-volatus",
+            "set": "Ultra-Luxe"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": {
+          "is_standout": true,
+          "base_model_id": "volatus"
+        }
+      },
+      "origin": "One-off version",
+      "parent_name": "Volatus",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "audacity-sanchez",
+      "classification": {
+        "id": "audacity-sanchez",
+        "base": [],
+        "special": [
+          {
+            "id": "maibatsu-audacity-sanchez",
+            "set": "Leonida Man"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": {
+          "is_standout": true,
+          "base_model_id": "sanchez"
+        }
+      },
+      "origin": "One-off version",
+      "parent_name": "Sanchez",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "audacity-sandking",
+      "classification": {
+        "id": "audacity-sandking",
+        "base": [],
+        "special": [
+          {
+            "id": "vapid-audacity-sandking",
+            "set": "Leonida Man"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": {
+          "is_standout": true,
+          "base_model_id": "sandking-xl"
+        }
+      },
+      "origin": "One-off version",
+      "parent_name": "Sandking XL",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 4400,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 4400,
+            "source": "https://leonidabay.com/en/vehicles/audacity-sandking"
+          },
+          {
+            "value": 4400,
+            "source": "https://leonidabay.com/en/vehicles/audacity-sandking"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 11385,
+            "source": "https://leonidabay.com/en/vehicles/audacity-sandking"
+          },
+          {
+            "value": 11385,
+            "source": "https://leonidabay.com/en/vehicles/audacity-sandking"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "avalanche-supervolito",
+      "classification": {
+        "id": "avalanche-supervolito",
+        "base": [],
+        "special": [
+          {
+            "id": "buckingham-avalanche-supervolito",
+            "set": "Ultra-Luxe"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": {
+          "is_standout": true,
+          "base_model_id": "supervolito"
+        }
+      },
+      "origin": "One-off version",
+      "parent_name": "SuperVolito",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "avarus",
+      "classification": {
+        "id": "avarus",
+        "base": [
+          "lcc-avarus"
+        ],
+        "special": [],
+        "timesaver": [
+          "lcc-avarus"
+        ],
+        "tech": [
+          {
+            "model": "avarus",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": {
+          "is_standout": false,
+          "base_model_id": null
+        }
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 7000,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 7000,
+            "source": "https://leonidabay.com/en/vehicles/avarus"
+          },
+          {
+            "value": 7000,
+            "source": "https://leonidabay.com/en/vehicles/avarus"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 2090,
+            "source": "https://leonidabay.com/en/vehicles/avarus"
+          },
+          {
+            "value": 2090,
+            "source": "https://leonidabay.com/en/vehicles/avarus"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "axanthic-transgressor",
+      "classification": {
+        "id": "axanthic-transgressor",
+        "base": [],
+        "special": [
+          {
+            "id": "sirius-axanthic-transgressor",
+            "set": "Ripped & Shredded"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 21500,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "azalea-street-blazer",
+      "classification": {
+        "id": "azalea-street-blazer",
+        "base": [],
+        "special": [
+          {
+            "id": "nagasaki-azalea-street-blazer",
+            "set": "Girlypop"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": {
+          "is_standout": true,
+          "base_model_id": "blazer-2"
+        }
+      },
+      "origin": "One-off version",
+      "parent_name": "Street Blazer",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "azure",
+      "classification": {
+        "id": "azure",
+        "base": [
+          "seashark-azure"
+        ],
+        "special": [],
+        "timesaver": [
+          "seashark-azure"
+        ],
+        "tech": [
+          {
+            "model": "azure",
+            "compendium": "likely"
+          }
+        ],
+        "prior": {
+          "is_standout": false,
+          "base_model_id": null
+        }
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": {}
+    },
+    {
+      "id": "b3000-excavator",
+      "classification": {
+        "id": "b3000-excavator",
+        "base": [
+          "b3000-excavator"
+        ],
+        "special": [],
+        "timesaver": [
+          "b3000-excavator"
+        ],
+        "tech": [],
+        "prior": {
+          "is_standout": false,
+          "base_model_id": null
+        }
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": {}
+    },
+    {
+      "id": "baggage-trailer",
+      "classification": {
+        "id": "baggage-trailer",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": {
+          "is_standout": false,
+          "base_model_id": null
+        }
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "baller-st-d",
+      "classification": {
+        "id": "baller-st-d",
+        "base": [
+          "gallivanter-baller-st-d"
+        ],
+        "special": [],
+        "timesaver": [
+          "gallivanter-baller-st-d"
+        ],
+        "tech": [
+          {
+            "model": "baller8",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": {
+          "is_standout": false,
+          "base_model_id": null
+        }
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 5.3,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 6.4,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 4.2,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 5,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "register_price": [
+          {
+            "value": 27600,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 27600,
+            "source": "https://leonidabay.com/en/vehicles/baller-st-d"
+          },
+          {
+            "value": 27600,
+            "source": "https://leonidabay.com/en/vehicles/baller-st-d"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 7050,
+            "source": "https://leonidabay.com/en/vehicles/baller-st-d"
+          },
+          {
+            "value": 7050,
+            "source": "https://leonidabay.com/en/vehicles/baller-st-d"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "nettoge-fastest"
+        ],
+        "acceleration": [
+          "nettoge-fastest"
+        ],
+        "handling": [
+          "nettoge-fastest"
+        ],
+        "offroad": [
+          "nettoge-fastest"
+        ]
+      }
+    },
+    {
+      "id": "bandito-77",
+      "classification": {
+        "id": "bandito-77",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": {
+          "is_standout": false,
+          "base_model_id": null
+        }
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 4750,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 4750,
+            "source": "https://leonidabay.com/en/vehicles/bandito-77"
+          },
+          {
+            "value": 4750,
+            "source": "https://leonidabay.com/en/vehicles/bandito-77"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 3460,
+            "source": "https://leonidabay.com/en/vehicles/bandito-77"
+          },
+          {
+            "value": 3460,
+            "source": "https://leonidabay.com/en/vehicles/bandito-77"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "bareback-cypher",
+      "classification": {
+        "id": "bareback-cypher",
+        "base": [],
+        "special": [
+          {
+            "id": "ubermacht-bareback-cypher",
+            "set": "Street Racer"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": {
+          "is_standout": true,
+          "base_model_id": "cypher"
+        }
+      },
+      "origin": "One-off version",
+      "parent_name": "Cypher",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "battler-picador",
+      "classification": {
+        "id": "battler-picador",
+        "base": [],
+        "special": [
+          {
+            "id": "declasse-battler-picador",
+            "set": "Stock Car"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": {
+          "is_standout": true,
+          "base_model_id": "picador-1972"
+        }
+      },
+      "origin": "One-off version",
+      "parent_name": "Picador '72",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "beach-candy-bobcat",
+      "classification": {
+        "id": "beach-candy-bobcat",
+        "base": [],
+        "special": [
+          {
+            "id": "declasse-beach-candy-bobcat",
+            "set": "Girlypop"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": {
+          "is_standout": true,
+          "base_model_id": "bobcat-xl"
+        }
+      },
+      "origin": "One-off version",
+      "parent_name": "Bobcat XL '84",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 2150,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 2150,
+            "source": "https://leonidabay.com/en/vehicles/beach-candy-bobcat"
+          },
+          {
+            "value": 2150,
+            "source": "https://leonidabay.com/en/vehicles/beach-candy-bobcat"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 2145,
+            "source": "https://leonidabay.com/en/vehicles/beach-candy-bobcat"
+          },
+          {
+            "value": 2145,
+            "source": "https://leonidabay.com/en/vehicles/beach-candy-bobcat"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "beast-chino",
+      "classification": {
+        "id": "beast-chino",
+        "base": [],
+        "special": [
+          {
+            "id": "dundreary-beast-chino",
+            "set": "Retro"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": {
+          "is_standout": true,
+          "base_model_id": "chino"
+        }
+      },
+      "origin": "One-off version",
+      "parent_name": "Chino '65",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "beer-buggy-bandito",
+      "classification": {
+        "id": "beer-buggy-bandito",
+        "base": [],
+        "special": [
+          {
+            "id": "bf-beer-buggy-bandito",
+            "set": "Patriot"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "beer-monster-marshall",
+      "classification": {
+        "id": "beer-monster-marshall",
+        "base": [],
+        "special": [
+          {
+            "id": "vapid-beer-monster-marshall",
+            "set": "Patriot"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": {
+          "is_standout": true,
+          "base_model_id": "marshall"
+        }
+      },
+      "origin": "One-off version",
+      "parent_name": "Marshall",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "beer-nuts-yosemite",
+      "classification": {
+        "id": "beer-nuts-yosemite",
+        "base": [],
+        "special": [
+          {
+            "id": "declasse-beer-nuts-yosemite",
+            "set": "Leonida Man"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": {
+          "is_standout": true,
+          "base_model_id": "yosemite-1500"
+        }
+      },
+      "origin": "One-off version",
+      "parent_name": "Yosemite 1500",
+      "field_evidence": {},
+      "external_stats_sources": null
+    }
+  ],
+  "summary": {
+    "examined": 60,
+    "ready": 52,
+    "pending": 8,
+    "base": 30,
+    "standout": 22,
+    "duplicate_ids_merged": 0,
+    "conflicts": 6,
+    "missing": {
+      "brand": 6,
+      "class": 0,
+      "register_price": 32,
+      "sell_value": 35,
+      "specialist_shop_id": 48,
+      "image_url": 52,
+      "base_model_id": 3,
+      "speed": 39,
+      "acceleration": 39,
+      "handling": 39,
+      "offroad": 39,
+      "strength": 43
+    }
+  }
+}

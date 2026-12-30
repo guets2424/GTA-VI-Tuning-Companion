@@ -1,0 +1,1439 @@
+[
+  {
+    "id": "crest-kayak",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Crest Kayak",
+    "brand": "Crest",
+    "class": "Boats & watercraft",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/crest-kayak"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "cretacean",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Cretacean",
+    "brand": "Rugger",
+    "class": "Boats",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/cretacean"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "cruiser",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Cruiser",
+    "brand": null,
+    "class": "Bicycles & mobility devices",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/cruiser"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "crushed-velvet-double-t",
+    "base_model_id": "double-t",
+    "is_standout": true,
+    "name": "Crushed Velvet Double-T",
+    "brand": "Dinka",
+    "class": "Motorcycles",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/crushed-velvet-double-t"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "crusher",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Crusher",
+    "brand": null,
+    "class": "Bicycles & mobility devices",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/crusher"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "cuban-hermes",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Cuban Hermes",
+    "brand": "Albany",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 21650,
+    "sell_value": 5850,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/cuban-hermes"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "cultist-nightblade",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Cultist Nightblade",
+    "brand": "Western",
+    "class": "Motorcycles",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/cultist-nightblade"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "cultivator-sandking",
+    "base_model_id": "sandking-xt",
+    "is_standout": true,
+    "name": "Cultivator Sandking",
+    "brand": "Vapid",
+    "class": "Pickup trucks & off-road",
+    "register_price": 6300,
+    "sell_value": 16095,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/cultivator-sandking"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "cypher",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Cypher",
+    "brand": "Übermacht",
+    "class": "Compacts & hatchbacks",
+    "register_price": 23000,
+    "sell_value": 6875,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/cypher"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "d7700",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "D7700",
+    "brand": "Declasse",
+    "class": "Trucks",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/d7700"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "dantes-vitello",
+    "base_model_id": "vitello",
+    "is_standout": true,
+    "name": "Dante's Vitello",
+    "brand": "Pegassi",
+    "class": "Sports & supercars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/dantes-vitello"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "darkling-dominator",
+    "base_model_id": "dominator-asp",
+    "is_standout": true,
+    "name": "Darkling Dominator",
+    "brand": "Vapid",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/darkling-dominator"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "dashound",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Dashound",
+    "brand": "Whiffler",
+    "class": "Industrial, construction & public service",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": 2,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/dashound",
+      "https://timesaver.gg/tools/gta-6/cars/data.json"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "granger",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Declasse Granger 3600LX",
+    "brand": "Declasse",
+    "class": "Off-road & pickups",
+    "register_price": 6400,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/granger"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "devanity-1959",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Devanity",
+    "brand": "Albany",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 21750,
+    "sell_value": 6490,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/devanity-1959"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "deviant",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Deviant",
+    "brand": "Schyster",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 7400,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/deviant"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "devils-rope-gauntlet",
+    "base_model_id": "gauntlet-hellfire",
+    "is_standout": true,
+    "name": "Devil's Rope Gauntlet",
+    "brand": "Bravado",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 8500,
+    "sell_value": 21890,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/devils-rope-gauntlet"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "diamond-jubilee",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Diamond Jubilee",
+    "brand": "Buckingham",
+    "class": "SUVs",
+    "register_price": 34900,
+    "sell_value": 17215,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/diamond-jubilee"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "dibnah",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Dibnah",
+    "brand": "Calder",
+    "class": "Boats",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/dibnah"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "dirt-rocket-zombie-bobber",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Dirt Rocket Zombie Bobber",
+    "brand": "Western",
+    "class": "Motorcycles",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/dirt-rocket-zombie-bobber"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "diy-chavos",
+    "base_model_id": "chavos-xs",
+    "is_standout": true,
+    "name": "DIY Chavos",
+    "brand": "Dinka",
+    "class": "Sedans & station wagons",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/diy-chavos"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "dock-trailer",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Dock Trailer",
+    "brand": null,
+    "class": "Trailers",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/dock-trailer"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "dodo",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Dodo",
+    "brand": "Mammoth",
+    "class": "Airplanes & airships",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/dodo"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "dogfight-fcr",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Dogfight FCR",
+    "brand": "Übermacht",
+    "class": "Motorcycles",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/dogfight-fcr"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "dolce-vita-rsx",
+    "base_model_id": "itali-rsx",
+    "is_standout": true,
+    "name": "Dolce Vita RSX",
+    "brand": "Grotti",
+    "class": "Sports & supercars",
+    "register_price": 40650,
+    "sell_value": 7800,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/dolce-vita-rsx"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "dominator-1965",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Dominator (1965)",
+    "brand": "Vapid",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 6900,
+    "sell_value": 2035,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/dominator-1965"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "dominator-asp",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Dominator ASP",
+    "brand": "Vapid",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 11250,
+    "sell_value": 3355,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/dominator-asp"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "dominator-buggy-1967",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Dominator Buggy",
+    "brand": "Vapid",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 11000,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/dominator-buggy-1967"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "dominator-gt",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Dominator GT",
+    "brand": "Vapid",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 10750,
+    "sell_value": 3245,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/dominator-gt"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "donk-boomazoom",
+    "base_model_id": "boomazoom",
+    "is_standout": true,
+    "name": "Donk Boomazoom",
+    "brand": "Maibatsu",
+    "class": "Motorcycles",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/donk-boomazoom"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "donk-caddy",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Donk Caddy",
+    "brand": "Maibatsu",
+    "class": "Industrial, construction & public service",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/donk-caddy"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "donk-verus",
+    "base_model_id": "verus",
+    "is_standout": true,
+    "name": "Donk Verus",
+    "brand": "Dinka",
+    "class": "Motorcycles",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/donk-verus"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "dorado",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Dorado",
+    "brand": "Bravado",
+    "class": "SUVs",
+    "register_price": 4000,
+    "sell_value": 650,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/dorado"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "dot-matrix-dibnah",
+    "base_model_id": "dibnah",
+    "is_standout": true,
+    "name": "Dot Matrix Dibnah",
+    "brand": "Calder",
+    "class": "Boats",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/dot-matrix-dibnah"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "double-t",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Double T",
+    "brand": "Dinka",
+    "class": "Motorcycles",
+    "register_price": 6250,
+    "sell_value": 1870,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/double-t"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "dr-sheehans-airboat",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Dr Sheehan's Airboat",
+    "brand": "Airgator",
+    "class": "Boats",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/dr-sheehans-airboat"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "dragon-gate-furia",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Dragon Gate Furia",
+    "brand": "Piccia",
+    "class": "Sports & supercars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/dragon-gate-furia"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "dragonfly-volatus",
+    "base_model_id": "volatus",
+    "is_standout": true,
+    "name": "Dragonfly Volatus",
+    "brand": "Buckingham",
+    "class": "Helicopters",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/dragonfly-volatus"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "drifter-elegy",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Drifter Elegy",
+    "brand": "Annis",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 14250,
+    "sell_value": 2375,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/drifter-elegy"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "driveshaft-banshee",
+    "base_model_id": "banshee",
+    "is_standout": true,
+    "name": "DriveShaft Banshee",
+    "brand": "Bravado",
+    "class": "Sports & supercars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/driveshaft-banshee"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "driveshaft-devanity",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "DriveShaft Devanity",
+    "brand": "Albany",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 21750,
+    "sell_value": 6490,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/driveshaft-devanity"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "driveshaft-gauntlet",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "DriveShaft Gauntlet",
+    "brand": "Bravado",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/driveshaft-gauntlet"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "driveshaft-hustler",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "DriveShaft Hustler",
+    "brand": "Vapid",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/driveshaft-hustler"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "driveshaft-journey",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "DriveShaft Journey",
+    "brand": "Osprey",
+    "class": "Vans",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/driveshaft-journey"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "driveshaft-marshall",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "DriveShaft Marshall",
+    "brand": "Vapid",
+    "class": "Pickup trucks & off-road",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/driveshaft-marshall"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "driveshaft-sovereign",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "DriveShaft Sovereign",
+    "brand": "Western",
+    "class": "Motorcycles",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/driveshaft-sovereign"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "driveshaft-youga",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "DriveShaft Youga",
+    "brand": "Bravado",
+    "class": "Vans",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/driveshaft-youga"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "dump",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Dump",
+    "brand": "HVY",
+    "class": "Industrial, construction & public service",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/dump"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "dwnplys-schutzen",
+    "base_model_id": "schutzen",
+    "is_standout": true,
+    "name": "DWNPLY's Schutzen",
+    "brand": "Benefactor",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/dwnplys-schutzen"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "elegy-1990",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Elegy",
+    "brand": "Annis",
+    "class": "Sports & supercars",
+    "register_price": 14250,
+    "sell_value": 4235,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/elegy-1990"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "elven-queen-youga",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Elven Queen Youga",
+    "brand": "Bravado",
+    "class": "Vans",
+    "register_price": 3200,
+    "sell_value": 3190,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/elven-queen-youga"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "emancipator-stallion",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Emancipator Stallion",
+    "brand": "Classique",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 10650,
+    "sell_value": 3190,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/emancipator-stallion"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "emerald-zombie-bobber",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Emerald Zombie Bobber",
+    "brand": "Western",
+    "class": "Motorcycles",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/emerald-zombie-bobber"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "emerus",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Emerus",
+    "brand": "Progen",
+    "class": "Sports & supercars",
+    "register_price": 59900,
+    "sell_value": 21890,
+    "specialist_shop_id": "euroform-automotive",
+    "base_stats": {
+      "speed": 8.3,
+      "acceleration": 8.3,
+      "handling": 8.4,
+      "offroad": 3.4,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/emerus",
+      "https://timesaver.gg/tools/gta-6/cars/data.json"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "emilios-lectro",
+    "base_model_id": "lectro",
+    "is_standout": true,
+    "name": "Emilio's Lectro",
+    "brand": "Principe",
+    "class": "Motorcycles",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/emilios-lectro"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  }
+]

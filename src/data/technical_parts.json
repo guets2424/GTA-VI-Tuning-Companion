@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "0.3.0-preview",
+  "updatedAt": "2026-12-30",
+  "items": [
+    {
+      "id": "e7481c10",
+      "internal_name": "vehiclemod_cmn_respray_eng_exh_tips_metal_chrome",
+      "label": null,
+      "vehicle_model": null,
+      "price": null,
+      "shop_id": null,
+      "availability": null,
+      "effects": null,
+      "confidence": "partial",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/items.tsv"
+      ]
+    },
+    {
+      "id": "e3e36685",
+      "internal_name": "vehiclemod_cmn_respray_ext_bonnet_paint1",
+      "label": null,
+      "vehicle_model": null,
+      "price": null,
+      "shop_id": null,
+      "availability": null,
+      "effects": null,
+      "confidence": "partial",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/items.tsv"
+      ]
+    },
+    {
+      "id": "db6bd880",
+      "internal_name": "vehiclemod_cmn_respray_ext_bumper_f_metal_black",
+      "label": null,
+      "vehicle_model": null,
+      "price": null,
+      "shop_id": null,
+      "availability": null,
+      "effects": null,
+      "confidence": "partial",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/items.tsv"
+      ]
+    },
+    {
+      "id": "2691234d",
+      "internal_name": "vehiclemod_cmn_respray_ext_bumper_f_metal_chrome",
+      "label": null,
+      "vehicle_model": null,
+      "price": null,
+      "shop_id": null,
+      "availability": null,
+      "effects": null,
+      "confidence": "partial",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/items.tsv"
+      ]
+    },
+    {
+      "id": "a6339ed2",
+      "internal_name": "vehiclemod_cmn_respray_ext_bumper_r_metal_black",
+      "label": null,
+      "vehicle_model": null,
+      "price": null,
+      "shop_id": null,
+      "availability": null,
+      "effects": null,
+      "confidence": "partial",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/items.tsv"
+      ]
+    },
+    {
+      "id": "459a3419",
+      "internal_name": "vehiclemod_cmn_respray_ext_bumper_r_metal_chrome",
+      "label": null,
+      "vehicle_model": null,
+      "price": null,
+      "shop_id": null,
+      "availability": null,
+      "effects": null,
+      "confidence": "partial",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/items.tsv"
+      ]
+    },
+    {
+      "id": "97c78f65",
+      "internal_name": "vehiclemod_cmn_respray_ext_mirrors_metal_chrome",
+      "label": null,
+      "vehicle_model": null,
+      "price": null,
+      "shop_id": null,
+      "availability": null,
+      "effects": null,
+      "confidence": "partial",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/items.tsv"
+      ]
+    },
+    {
+      "id": "8bf38de0",
+      "internal_name": "vehiclemod_cmn_respray_ext_roof_colour_black1",
+      "label": null,
+      "vehicle_model": null,
+      "price": null,
+      "shop_id": null,
+      "availability": null,
+      "effects": null,
+      "confidence": "partial",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/items.tsv"
+      ]
+    },
+    {
+      "id": "bd46f5dd",
+      "internal_name": "vehiclemod_cmn_respray_ext_trim1_metal_chrome",
+      "label": null,
+      "vehicle_model": null,
+      "price": null,
+      "shop_id": null,
+      "availability": null,
+      "effects": null,
+      "confidence": "partial",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/items.tsv"
+      ]
+    },
+    {
+      "id": "7521f812",
+      "internal_name": "vehiclemod_cmn_wearstate_bodywork_clean",
+      "label": "Restore Bodywork",
+      "vehicle_model": null,
+      "price": null,
+      "shop_id": null,
+      "availability": null,
+      "effects": null,
+      "confidence": "partial",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/items.tsv"
+      ]
+    },
+    {
+      "id": "f976a238",
+      "internal_name": "vehiclemod_cmn_wearstate_engine_clean",
+      "label": "Restore Engine",
+      "vehicle_model": null,
+      "price": null,
+      "shop_id": null,
+      "availability": null,
+      "effects": null,
+      "confidence": "partial",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/items.tsv"
+      ]
+    },
+    {
+      "id": "f6d8fc32",
+      "internal_name": "vehiclemod_cmn_wearstate_exhaust_clean",
+      "label": "Restore Exhaust",
+      "vehicle_model": null,
+      "price": null,
+      "shop_id": null,
+      "availability": null,
+      "effects": null,
+      "confidence": "partial",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/items.tsv"
+      ]
+    },
+    {
+      "id": "d43ad209",
+      "internal_name": "vehiclemod_cmn_wearstate_interior_clean",
+      "label": "Restore Interior",
+      "vehicle_model": null,
+      "price": null,
+      "shop_id": null,
+      "availability": null,
+      "effects": null,
+      "confidence": "partial",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/items.tsv"
+      ]
+    },
+    {
+      "id": "7e417c7c",
+      "internal_name": "vehiclemod_cmn_wearstate_tires_clean",
+      "label": "Restore Tires",
+      "vehicle_model": null,
+      "price": null,
+      "shop_id": null,
+      "availability": null,
+      "effects": null,
+      "confidence": "partial",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/items.tsv"
+      ]
+    },
+    {
+      "id": "9b13bceb",
+      "internal_name": "vehiclemod_cmn_wearstate_wheels_clean",
+      "label": "Restore Wheels",
+      "vehicle_model": null,
+      "price": null,
+      "shop_id": null,
+      "availability": null,
+      "effects": null,
+      "confidence": "partial",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/items.tsv"
+      ]
+    },
+    {
+      "id": "9779c2ef",
+      "internal_name": "vehiclemod_front_rear_lplate_leo_classic_01",
+      "label": null,
+      "vehicle_model": null,
+      "price": null,
+      "shop_id": null,
+      "availability": null,
+      "effects": null,
+      "confidence": "partial",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/items.tsv"
+      ]
+    },
+    {
+      "id": "4b1fcfda",
+      "internal_name": "vehiclemod_front_rear_lplate_leo_modern_01",
+      "label": null,
+      "vehicle_model": null,
+      "price": null,
+      "shop_id": null,
+      "availability": null,
+      "effects": null,
+      "confidence": "partial",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/items.tsv"
+      ]
+    },
+    {
+      "id": "164c49d1",
+      "internal_name": "vehiclemod_lplate_mount01",
+      "label": null,
+      "vehicle_model": null,
+      "price": null,
+      "shop_id": null,
+      "availability": null,
+      "effects": null,
+      "confidence": "partial",
+      "needs_review": true,
+      "sources": [
+        "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/items.tsv"
+      ]
+    }
+  ]
+}

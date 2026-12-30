@@ -34,3 +34,22 @@ Aucune entrée de production n'a été importée. Lot 001 préparé à partir de
 
 - 14 ateliers extraits de fbritoferreira/gta6 (CC BY 4.0, données originales), tous avec spécialité et position dans le jeu. Deux localités manquantes ; deux restrictions Ultimate annoncées. Fiches communautaires à valider.
 - [Rapport ateliers et offres](shop_lot_001_report.md) et [lot ateliers](../batches/shop_lot_001.json). Les 14 ateliers et 17 pièces de démonstration de la PWA restent inchangés avant migration et validation. Pas de tarifs ni d'effets inventés. Aucun déploiement.
+
+## v0.3.0 — revue des 11 lots
+
+{
+  "source": 656,
+  "ready": 570,
+  "pending": 86,
+  "base": 288,
+  "standout": 282,
+  "parents": 107,
+  "conflicts": 42,
+  "stats": 45,
+  "allStats": 9,
+  "shop": 26,
+  "registration": 225,
+  "resale": 204
+}
+
+Les lots historiques restent conservés. Les rapports v0.3.0 détaillent les valeurs absentes, conflits et preuves. Le statut Standout de 86 lignes reste non établi ou contradictoire. Les 14 ateliers sont communautaires, les 18 références de pièces sont techniques uniquement, sans offre ni effet commercial confirmé. Les pièces démo ne sont plus utilisées. Aucune publication.

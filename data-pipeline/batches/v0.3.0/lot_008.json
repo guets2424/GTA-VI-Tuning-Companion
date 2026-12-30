@@ -1,0 +1,1281 @@
+[
+  {
+    "id": "ocean-pearl-cb69",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Ocean Pearl CB69",
+    "brand": "Calder",
+    "class": "Boats",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/ocean-pearl-cb69"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "old-glory-caracara",
+    "base_model_id": "caracara-4x4",
+    "is_standout": true,
+    "name": "Old Glory Caracara",
+    "brand": "Vapid",
+    "class": "Pickup trucks & off-road",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/old-glory-caracara"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "oubliette-coquette",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Oubliette Coquette",
+    "brand": "Invetero",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/oubliette-coquette"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "outlaw",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Outlaw",
+    "brand": null,
+    "class": "Pickup trucks & off-road",
+    "register_price": 8150,
+    "sell_value": 1155,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/outlaw"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "oxygen-zombie-bobber",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Oxygen Zombie Bobber",
+    "brand": "Western",
+    "class": "Motorcycles",
+    "register_price": 12500,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/oxygen-zombie-bobber"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "p-996-lazer",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "P-996 LAZER",
+    "brand": null,
+    "class": "Airplanes & airships",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/p-996-lazer"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "pacific-manchez",
+    "base_model_id": "manchez",
+    "is_standout": true,
+    "name": "Pacific Manchez",
+    "brand": "Maibatsu",
+    "class": "Motorcycles",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/pacific-manchez"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "packer",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Packer",
+    "brand": "MTL",
+    "class": "Trucks",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/packer"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "paragon-r-2",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Paragon",
+    "brand": "Ascot",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 31400,
+    "sell_value": 16555,
+    "specialist_shop_id": "euroform-automotive",
+    "base_stats": {
+      "speed": 6.2,
+      "acceleration": 7.2,
+      "handling": 5.8,
+      "offroad": 3.9,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/paragon-r-2",
+      "https://timesaver.gg/tools/gta-6/cars/data.json"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "paragon-r",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Paragon R",
+    "brand": "Enus",
+    "class": "Sports & supercars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/paragon-r"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "party-girl-penumbra",
+    "base_model_id": "penumbra",
+    "is_standout": true,
+    "name": "Party Girl Penumbra",
+    "brand": "Maibatsu",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/party-girl-penumbra"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "partytime-caddy",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Partytime Caddy",
+    "brand": "Maibatsu",
+    "class": "Industrial, construction & public service",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/partytime-caddy"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "patriot-mil-spec",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Patriot",
+    "brand": "Mammoth",
+    "class": "Pickup trucks & off-road",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/patriot-mil-spec"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "peacock-sovereign",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Peacock Sovereign",
+    "brand": "Western",
+    "class": "Motorcycles",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/peacock-sovereign"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "tempesta",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Pegassi Tempesta",
+    "brand": "Pegassi",
+    "class": "Sports & supercars",
+    "register_price": 38750,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": 7.6,
+      "acceleration": 7.8,
+      "handling": 6.9,
+      "offroad": 3.8,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/tempesta",
+      "https://timesaver.gg/tools/gta-6/cars/data.json"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "penumbra",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Penumbra",
+    "brand": "Maibatsu",
+    "class": "Compacts & hatchbacks",
+    "register_price": 4250,
+    "sell_value": 1265,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/penumbra"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "penumbra-ff",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Penumbra FF",
+    "brand": "Maibatsu",
+    "class": "Compacts & hatchbacks",
+    "register_price": 6750,
+    "sell_value": 915,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/penumbra-ff"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "peppermint-stanier",
+    "base_model_id": "stanier-g2",
+    "is_standout": true,
+    "name": "Peppermint Stanier",
+    "brand": "Vapid",
+    "class": "Sedans & station wagons",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/peppermint-stanier"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "1776-phantom",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Phantom 1776",
+    "brand": "JoBuilt",
+    "class": "Trucks",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/1776-phantom"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "phantom-custom-1981",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Phantom Custom",
+    "brand": "Jobuilt",
+    "class": "Trucks",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/phantom-custom-1981"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "pharaoh-sanchez",
+    "base_model_id": "sanchez",
+    "is_standout": true,
+    "name": "Pharaoh Sanchez",
+    "brand": "Maibatsu",
+    "class": "Motorcycles",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/pharaoh-sanchez"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "phoenix",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Phoenix",
+    "brand": "Imponte",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 11900,
+    "sell_value": 3575,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/phoenix"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "picador-1972",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Picador",
+    "brand": "Cheval",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 9900,
+    "sell_value": 2970,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/picador-1972"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "pink-champagne-caddy",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Pink Champagne Caddy",
+    "brand": "Maibatsu",
+    "class": "Industrial, construction & public service",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/pink-champagne-caddy"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "pink-gin-tulip",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Pink Gin Tulip",
+    "brand": "Declasse",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 2450,
+    "sell_value": 6325,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/pink-gin-tulip"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "pink-licorice-astron",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Pink Licorice Astron",
+    "brand": "Pfister",
+    "class": "SUVs",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/pink-licorice-astron"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "pink-sunset-baller",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Pink Sunset Baller",
+    "brand": "Gallivanter",
+    "class": "SUVs",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/pink-sunset-baller"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "pixel-elegy",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Pixel Elegy",
+    "brand": "Annis",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/pixel-elegy"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "pmp-700",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "PMP 700",
+    "brand": "Schyster",
+    "class": "Sedans & station wagons",
+    "register_price": 5400,
+    "sell_value": 3200,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://atlasgta.com/data/vehicles.json",
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/pmp-700"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "police-maverick",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Police Maverick",
+    "brand": "Western Company",
+    "class": "Helicopters",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/police-maverick"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "police-montagne",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Police Montagne",
+    "brand": "Vapid",
+    "class": "Emergency, rescue & government",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/police-montagne"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "police-riot",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Police Riot",
+    "brand": "Brute",
+    "class": "Emergency, rescue & government",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": 2.4,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/police-riot",
+      "https://timesaver.gg/tools/gta-6/cars/data.json"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "pontoon",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Pontoon",
+    "brand": "Hulls",
+    "class": "Boats",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/pontoon"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "pop-art-cypher",
+    "base_model_id": "cypher",
+    "is_standout": true,
+    "name": "Pop Art Cypher",
+    "brand": "Übermacht",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/pop-art-cypher"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "preachers-moocher",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Preacher's Moocher",
+    "brand": "Willard",
+    "class": "Vans",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/preachers-moocher"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "preziosa-cheetah",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Preziosa Cheetah",
+    "brand": "Grotti",
+    "class": "Sports & supercars",
+    "register_price": 32750,
+    "sell_value": 16775,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/preziosa-cheetah"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "primo",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Primo",
+    "brand": "Albany",
+    "class": "Sedans & station wagons",
+    "register_price": 2250,
+    "sell_value": 660,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/primo"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "princess-jubilee",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Princess Jubilee",
+    "brand": "Buckingham",
+    "class": "SUVs",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/princess-jubilee"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "alvino",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Principe Alvino V1",
+    "brand": "Principe",
+    "class": "Motorcycles",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": 6.9,
+      "acceleration": 7.9,
+      "handling": 7.9,
+      "offroad": 2.3,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/alvino",
+      "https://timesaver.gg/tools/gta-6/cars/data.json"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "pumper",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Pumper",
+    "brand": "MTL",
+    "class": "Emergency, rescue & government",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/pumper"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "punk-putter-caddy",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Punk Putter Caddy",
+    "brand": "Maibatsu",
+    "class": "Industrial, construction & public service",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/punk-putter-caddy"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "purple-drank-emerus",
+    "base_model_id": "emerus",
+    "is_standout": true,
+    "name": "Purple Drank Emerus",
+    "brand": "Progen",
+    "class": "Sports & supercars",
+    "register_price": 29900,
+    "sell_value": 33000,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/purple-drank-emerus"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "pussycat-mammatus",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Pussycat Mammatus",
+    "brand": "Lapwing",
+    "class": "Airplanes & airships",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/pussycat-mammatus"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "queen-bee-paragon",
+    "base_model_id": "paragon-r-2",
+    "is_standout": true,
+    "name": "Queen Bee Paragon",
+    "brand": "Ascot",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/queen-bee-paragon"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "ragno",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Ragno",
+    "brand": "Taci",
+    "class": "Motorcycles",
+    "register_price": 2250,
+    "sell_value": 660,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/ragno"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "raiden",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Raiden",
+    "brand": "Coil",
+    "class": "Sedans & station wagons",
+    "register_price": 27750,
+    "sell_value": 8250,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/raiden"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "rainbow-ripple-l20s",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Rainbow Ripple L20S",
+    "brand": "Lure Predator",
+    "class": "Boats",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/rainbow-ripple-l20s"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "rampant-stallion",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Rampant Stallion",
+    "brand": "Classique",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/rampant-stallion"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "rauls-coquette-classic",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Raul's Coquette Classic",
+    "brand": "Invetero",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/rauls-coquette-classic"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  }
+]

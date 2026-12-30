@@ -4,7 +4,7 @@ export type VehicleStats = Record<StatKey, number>;
 export type StatModifiers = Partial<VehicleStats>;
 export type VehicleClass = 'super' | 'sports' | 'sports_classic' | 'muscle' | 'coupe' | 'sedan' | 'compact' | 'suv' | 'offroad' | 'motorcycle' | 'van' | 'utility' | 'commercial' | 'industrial' | 'emergency' | 'special';
 export type Drivetrain = 'FWD' | 'RWD' | 'AWD' | '4WD' | 'OTHER';
-export type ShopSpecialty = 'general' | 'performance' | 'race' | 'drift' | 'offroad' | 'drag' | 'armor' | 'cosmetic' | 'classic' | 'motorcycle';
+export type ShopSpecialty = string;
 export type PartCategory = 'engine' | 'turbo' | 'transmission' | 'brakes' | 'suspension' | 'tires' | 'differential' | 'armor' | 'weight_reduction' | 'aerodynamics' | 'exhaust' | 'cosmetic';
 export type BuildObjective = 'race' | 'drift' | 'offroad' | 'drag' | 'armored';
 export type BuildMode = 'free' | 'guided';
@@ -29,7 +29,7 @@ export interface Vehicle {
   needs_review: boolean;
 }
 export interface MapPosition { x: number; y: number; z?: number }
-export interface ModShop { id: ID; name: string; region: string; district?: string; specialties: ShopSpecialty[]; supportedCategories: PartCategory[]; position: MapPosition | null; image?: string; unlockCondition?: string; provenance: DataProvenance }
+export interface ModShop { id: ID; name: string; region: string; district?: string | null; edition?: string | null; specialties: ShopSpecialty[]; supportedCategories: PartCategory[]; position: MapPosition | null; image?: string; unlockCondition?: string; provenance: DataProvenance }
 export interface PartCompatibility { allowedVehicleIds?: ID[]; excludedVehicleIds?: ID[]; allowedClasses?: VehicleClass[]; allowedDrivetrains?: Drivetrain[]; requiredVehicleTags?: string[]; excludedVehicleTags?: string[]; requiredPartIds?: ID[]; incompatiblePartIds?: ID[] }
 export interface PartAvailability { shopIds: ID[]; specialties: ShopSpecialty[] }
 export interface Part { id: ID; name: string; description: string; category: PartCategory; level: number; price: number | null; statModifiers: StatModifiers | null; objectiveBonuses?: Partial<Record<BuildObjective, number>>; availability: PartAvailability; compatibility: PartCompatibility; unlockCondition?: string; image?: string; provenance: DataProvenance }
@@ -45,3 +45,7 @@ export interface Roadmap { buildId: ID; steps: RoadmapStep[]; completedPartIds: 
 export interface GarageState { schemaVersion: number; builds: Build[]; activeBuildId: ID | null; roadmaps: Record<ID, Roadmap>; updatedAt: string }
 export interface AppSettings { language: 'fr' | 'en'; theme: 'dark' | 'oled'; allowEstimatedData: boolean; allowDemoData: boolean }
 export type AppTab = 'vehicles' | 'configurator' | 'shops' | 'garage';
+
+export interface TechnicalPart { id: string; internal_name: string; label: string | null; vehicle_model: string | null; price: null; shop_id: null; availability: null; effects: null; confidence: 'partial' | 'community'; needs_review: true; sources: string[] }
+export interface ShopOffer { id: ID; part_id: ID; shop_id: ID; vehicle_id: ID; base_price: number | null; observed_price: number | null; discount_percent: number | null; currency: 'GTA$'; game_version: string | null; date_observed: string | null; unlock_condition: string | null; exclusive: boolean | null; sources: string[]; confidence: 'verified' | 'partial' | 'community'; needs_review: boolean }
+export interface PerformanceEffect { id: ID; part_id: ID; vehicle_id: ID; installed_part_ids: ID[] | null; deltas: Record<StatKey, number | null>; game_version: string | null; date_observed: string | null; sources: string[]; confidence: 'verified' | 'partial' | 'community'; needs_review: boolean }

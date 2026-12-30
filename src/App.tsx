@@ -5,10 +5,11 @@ import ConfiguratorPage from './pages/ConfiguratorPage';
 import ShopsPage from './pages/ShopsPage';
 import GaragePage from './pages/GaragePage';
 import {datasets} from './data';
+import {useLocalStorage} from './hooks/useLocalStorage';
 import type {AppTab} from './types';
-const screens={vehicles:VehiclesPage,configurator:ConfiguratorPage,shops:ShopsPage,garage:GaragePage};
 export default function App(){
  const [tab,setTab]=useState<AppTab>('vehicles');
- const Page=screens[tab];
- return <AppShell activeTab={tab} onTabChange={setTab}><Page/><p className="mt-5 text-xs leading-relaxed text-app-muted">{datasets.vehicles.length} véhicules importés. {datasets.shops.items.length} ateliers et {datasets.parts.items.length} pièces restent des données de démonstration non vérifiées. Aucun calcul de tuning n’est disponible à ce stade.</p></AppShell>;
+ const selected=useLocalStorage<string>('gtavi-tuning:selected-vehicle','',(x):x is string=>typeof x==='string');
+ const v=datasets.vehicles.find(x=>x.id===selected.value);
+ return <AppShell activeTab={tab} onTabChange={setTab}>{tab==='vehicles'?<VehiclesPage onSelect={x=>{selected.setValue(x.id);setTab('configurator')}}/>:tab==='configurator'?<ConfiguratorPage selected={v} onBrowse={()=>setTab('vehicles')}/>:tab==='shops'?<ShopsPage/>:<GaragePage/>}<p className="mt-5 text-xs leading-relaxed text-app-muted">Catalogue indépendant · données communautaires à valider · aucun prix ni gain inventé.</p></AppShell>;
 }

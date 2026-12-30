@@ -1,3 +1,10 @@
-import {MapPin} from 'lucide-react';
-import EmptyState from '../components/ui/EmptyState';
-export default function ShopsPage(){return <EmptyState icon={MapPin} title="Ateliers" description="Le catalogue des ateliers sera développé à l’étape 5."/>;}
+import {useState} from 'react';
+import {MapPin,Wrench} from 'lucide-react';
+import {datasets} from '../data';
+import SearchBar from '../components/ui/SearchBar';
+import {normalize} from '../utils/catalogue';
+export default function ShopsPage(){
+ const [query,setQuery]=useState(''),[region,setRegion]=useState('all'),[specialty,setSpecialty]=useState('all');
+ const shops=datasets.shops.items;const list=shops.filter(s=>(region==='all'||s.region===region)&&(specialty==='all'||s.specialties.includes(specialty))&&normalize(s.name+' '+s.specialties.join(' ')).includes(normalize(query)));
+ return <section className="space-y-4"><h2 className="text-2xl font-bold">Ateliers</h2><p className="text-sm text-app-muted">14 ateliers recensés · disponibilités et prix à vérifier.</p><SearchBar value={query} onChange={setQuery} label="Nom ou spécialité"/><div className="grid grid-cols-2 gap-2">{([{label:'Région',value:region,change:setRegion,options:[...new Set(shops.map(s=>s.region))]},{label:'Spécialité',value:specialty,change:setSpecialty,options:[...new Set(shops.flatMap(s=>s.specialties))]}]).map(f=><label key={f.label} className="min-w-0 text-sm text-app-muted">{f.label}<select className="mt-1 min-h-11 w-full rounded-xl border border-app-border bg-app-surface px-2 text-app-text" value={f.value} onChange={e=>f.change(e.target.value)}><option value="all">Toutes</option>{f.options.sort().map(o=><option key={o}>{o}</option>)}</select></label>)}</div><p className="text-sm text-app-muted">{list.length} ateliers</p><div className="grid gap-3 md:grid-cols-2">{list.map(s=><article key={s.id} className="rounded-2xl border border-app-border bg-app-surface p-4"><div className="flex gap-3"><Wrench className="shrink-0 text-accent"/><div><h3 className="font-bold">{s.name}</h3><p className="text-sm text-accent">{s.specialties.join(', ')}</p><p className="mt-2 flex items-center gap-1 text-sm text-app-muted"><MapPin size={16}/> {s.region}</p></div></div>{s.edition&&<p className="mt-2 text-sm text-accent">Édition {s.edition} indiquée, à vérifier</p>}<p className="mt-3 text-sm text-app-muted">Pièces et tarifs : non documentés</p><a className="mt-2 inline-block text-xs text-accent underline" href={s.provenance.sources[0]?.url} target="_blank" rel="noreferrer">Source communautaire</a></article>)}</div>{!list.length&&<p>Aucun atelier correspondant.</p>}</section>
+}

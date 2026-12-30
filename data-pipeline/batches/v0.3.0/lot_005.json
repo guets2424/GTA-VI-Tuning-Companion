@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "endurance-mamba-gt",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Endurance Mamba GT",
+    "brand": "Declasse",
+    "class": "Sports & supercars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/endurance-mamba-gt"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "enforcer-coquette",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Enforcer Coquette",
+    "brand": "Invetero",
+    "class": "Sports & supercars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/enforcer-coquette"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "erode",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Erode",
+    "brand": "Del Perro",
+    "class": "Bicycles & mobility devices",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/erode"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "erotic-journey",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Erotic Journey",
+    "brand": "Osprey",
+    "class": "Vans",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/erotic-journey"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "esskey",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Esskey",
+    "brand": null,
+    "class": "Motorcycles",
+    "register_price": 4250,
+    "sell_value": 1265,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/esskey"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "fan-e",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Fan-E",
+    "brand": "Shift-E",
+    "class": "Bicycles & mobility devices",
+    "register_price": 250,
+    "sell_value": 250,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/fan-e"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "fatstaks-dubsta",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Fatstaks Dubsta",
+    "brand": "Benefactor",
+    "class": "SUVs",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/fatstaks-dubsta"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "fcr-1000",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "FCR 1000",
+    "brand": "Pegassi",
+    "class": "Motorcycles",
+    "register_price": 4450,
+    "sell_value": 1320,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/fcr-1000"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "feroci",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Feroci",
+    "brand": "Bravado",
+    "class": "Sedans & station wagons",
+    "register_price": 3150,
+    "sell_value": 935,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/feroci"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "final-chapter-avarus",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Final Chapter Avarus",
+    "brand": "LCC",
+    "class": "Motorcycles",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/final-chapter-avarus"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "finns-reclaimer",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Finns Reclaimer",
+    "brand": "Vapid",
+    "class": "Pickup trucks & off-road",
+    "register_price": 7500,
+    "sell_value": 2165,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/finns-reclaimer"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "firebug-dominator",
+    "base_model_id": "dominator",
+    "is_standout": true,
+    "name": "Firebug Dominator",
+    "brand": "Vapid",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 2950,
+    "sell_value": 7205,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/firebug-dominator"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "flamingo-bobcat",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Flamingo Bobcat",
+    "brand": "Declasse",
+    "class": "Pickup trucks & off-road",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/flamingo-bobcat"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "flatdeck",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Flatdeck",
+    "brand": "Hulls",
+    "class": "Boats",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/flatdeck"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "flipside-enduro",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Flipside Enduro",
+    "brand": "Dinka",
+    "class": "Motorcycles",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/flipside-enduro"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "flower-child-woodland",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Flower Child Woodland",
+    "brand": "Schyster",
+    "class": "Sedans & station wagons",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/flower-child-woodland"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "flower-powered-rancher",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Flower Powered Rancher",
+    "brand": "Declasse",
+    "class": "Pickup trucks & off-road",
+    "register_price": 1400,
+    "sell_value": 1430,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/flower-powered-rancher"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "fortune",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Fortune",
+    "brand": "Rugger",
+    "class": "Boats",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/fortune"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "fr36",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "FR36",
+    "brand": "Fathom",
+    "class": "Sports & supercars",
+    "register_price": 3650,
+    "sell_value": 1100,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/fr36"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "freddies-dubsta",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Freddie's Dubsta",
+    "brand": "Benefactor",
+    "class": "SUVs",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/freddies-dubsta"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "freight-trailer",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Freight Trailer",
+    "brand": null,
+    "class": "Trailers",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/freight-trailer"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "freight-train",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Freight Train",
+    "brand": null,
+    "class": "Trains",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/freight-train"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "freight-train-tanker",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Freight Train (tanker)",
+    "brand": null,
+    "class": "Trains",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/freight-train-tanker"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "fruit-outlet-walton",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Fruit Outlet Walton",
+    "brand": "Declasse",
+    "class": "Pickup trucks & off-road",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/fruit-outlet-walton"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "furia",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Furia",
+    "brand": null,
+    "class": "Sports & supercars",
+    "register_price": 66250,
+    "sell_value": 23045,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/furia"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "furrow-tc2350",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Furrow TC2350",
+    "brand": "Stanley",
+    "class": "Industrial, construction & public service",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/furrow-tc2350"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "futo",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Futo",
+    "brand": "Karin",
+    "class": "Compacts & hatchbacks",
+    "register_price": 4750,
+    "sell_value": 1650,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/futo"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "ganado-1970",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Ganado",
+    "brand": "Vapid",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 6500,
+    "sell_value": 1980,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/ganado-1970"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "garda",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Garda",
+    "brand": "Dingus",
+    "class": "Emergency, rescue & government",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/garda"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "gator-shack-bison",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Gator Shack Bison",
+    "brand": "Bravado",
+    "class": "Pickup trucks & off-road",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/gator-shack-bison"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "gauntlet-hellfire",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Gauntlet Hellfire",
+    "brand": "Bravado",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 28400,
+    "sell_value": 10120,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": 7.8,
+      "acceleration": 7.8,
+      "handling": null,
+      "offroad": 3.6,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/gauntlet-hellfire",
+      "https://timesaver.gg/tools/gta-6/cars/data.json"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "gauntlet-interceptor",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Gauntlet Interceptor",
+    "brand": "Bravado",
+    "class": "Emergency, rescue & government",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/gauntlet-interceptor"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "ge-genesis-inspired-locomotive",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "GE Genesis-inspired locomotive",
+    "brand": null,
+    "class": "Trains",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/ge-genesis-inspired-locomotive"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "gentrifier-comet",
+    "base_model_id": "comet-s2",
+    "is_standout": true,
+    "name": "Gentrifier Comet",
+    "brand": "Pfister",
+    "class": "Sports & supercars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/gentrifier-comet"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "getaway-grouse",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Getaway Grouse",
+    "brand": "Willard",
+    "class": "Sedans & station wagons",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/getaway-grouse"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "ghost-cruiser",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Ghost Cruiser",
+    "brand": "Walter",
+    "class": "Bicycles & mobility devices",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/ghost-cruiser"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "ghosts-exposed-parkland",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Ghosts Exposed Parkland",
+    "brand": "Declasse",
+    "class": "Sedans & station wagons",
+    "register_price": 10500,
+    "sell_value": 3135,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/ghosts-exposed-parkland"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "gilded-dubsta",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Gilded Dubsta",
+    "brand": "Benefactor",
+    "class": "SUVs",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/gilded-dubsta"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "gilf-windsor",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "GILF Windsor",
+    "brand": "Buckingham",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/gilf-windsor"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "glacier-erode",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Glacier Erode",
+    "brand": "Del Perro",
+    "class": "Bicycles & mobility devices",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/glacier-erode"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "glamor-caddy",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Glamor Caddy",
+    "brand": "Maibatsu",
+    "class": "Industrial, construction & public service",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/glamor-caddy"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "glitterbomb-apoc",
+    "base_model_id": "apoc",
+    "is_standout": true,
+    "name": "Glitterbomb APOC",
+    "brand": "Übermacht",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/glitterbomb-apoc"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "gold-rope-infernus",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Gold Rope Infernus",
+    "brand": "Pegassi",
+    "class": "Sports & supercars",
+    "register_price": 34750,
+    "sell_value": 17160,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/gold-rope-infernus"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "gold-rush-tempesta",
+    "base_model_id": "tempesta",
+    "is_standout": true,
+    "name": "Gold Rush Tempesta",
+    "brand": "Pegassi",
+    "class": "Sports & supercars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/gold-rush-tempesta"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "gold-scarab-windsor",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Gold Scarab Windsor",
+    "brand": "Buckingham",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/gold-scarab-windsor"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "golfer-1932",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Golfer",
+    "brand": "Vapid",
+    "class": "Pickup trucks & off-road",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/golfer-1932"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "gradys-slamvan",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Grady's Slamvan",
+    "brand": "Vapid",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 17500,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/gradys-slamvan"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "granger-taxi",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Granger (taxi)",
+    "brand": "Declasse",
+    "class": "SUVs",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/granger-taxi"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "granger-3600lx",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Granger 3600LX",
+    "brand": "Declasse",
+    "class": "SUVs",
+    "register_price": 8150,
+    "sell_value": 2420,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/granger-3600lx"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "gravekeeper-walton",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Gravekeeper Walton",
+    "brand": "Declasse",
+    "class": "Pickup trucks & off-road",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/gravekeeper-walton"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  }
+]

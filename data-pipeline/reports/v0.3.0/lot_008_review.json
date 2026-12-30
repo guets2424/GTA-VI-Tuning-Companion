@@ -1,0 +1,2086 @@
+{
+  "lot": 8,
+  "raw": [
+    {
+      "id": "ocean-pearl-cb69",
+      "name": "Ocean Pearl CB69",
+      "brand": "Calder",
+      "class": "Boats",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/ocean-pearl-cb69"
+    },
+    {
+      "id": "old-glory-caracara",
+      "name": "Old Glory Caracara",
+      "brand": "Vapid",
+      "class": "Pickup trucks & off-road",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/old-glory-caracara"
+    },
+    {
+      "id": "oubliette-coquette",
+      "name": "Oubliette Coquette",
+      "brand": "Invetero",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/oubliette-coquette"
+    },
+    {
+      "id": "outlaw",
+      "name": "Outlaw",
+      "brand": "Nagasaki",
+      "class": "Pickup trucks & off-road",
+      "registration": "8150",
+      "source": "https://leonidabay.com/en/vehicles/outlaw"
+    },
+    {
+      "id": "oxygen-zombie-bobber",
+      "name": "Oxygen Zombie Bobber",
+      "brand": "Western",
+      "class": "Motorcycles",
+      "registration": "12500",
+      "source": "https://leonidabay.com/en/vehicles/oxygen-zombie-bobber"
+    },
+    {
+      "id": "p-996-lazer",
+      "name": "P-996 LAZER",
+      "brand": "Jobuilt",
+      "class": "Airplanes & airships",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/p-996-lazer"
+    },
+    {
+      "id": "pacific-manchez",
+      "name": "Pacific Manchez",
+      "brand": "Maibatsu",
+      "class": "Motorcycles",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/pacific-manchez"
+    },
+    {
+      "id": "packer",
+      "name": "Packer",
+      "brand": "MTL",
+      "class": "Trucks",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/packer"
+    },
+    {
+      "id": "paragon-r-2",
+      "name": "Paragon",
+      "brand": "Ascot",
+      "class": "Muscle & personal luxury cars",
+      "registration": "31400",
+      "source": "https://leonidabay.com/en/vehicles/paragon-r-2"
+    },
+    {
+      "id": "paragon-r",
+      "name": "Paragon R",
+      "brand": "Enus",
+      "class": "Sports & supercars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/paragon-r"
+    },
+    {
+      "id": "parkland-1971",
+      "name": "Parkland",
+      "brand": "Declasse",
+      "class": "Sedans & station wagons",
+      "registration": "10500",
+      "source": "https://leonidabay.com/en/vehicles/parkland-1971"
+    },
+    {
+      "id": "party-girl-penumbra",
+      "name": "Party Girl Penumbra",
+      "brand": "Maibatsu",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/party-girl-penumbra"
+    },
+    {
+      "id": "partytime-caddy",
+      "name": "Partytime Caddy",
+      "brand": "Maibatsu",
+      "class": "Industrial, construction & public service",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/partytime-caddy"
+    },
+    {
+      "id": "passenger-stair-trailer",
+      "name": "Passenger stair trailer",
+      "brand": null,
+      "class": "Trailers",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/passenger-stair-trailer"
+    },
+    {
+      "id": "patriot-mil-spec",
+      "name": "Patriot",
+      "brand": "Mammoth",
+      "class": "Pickup trucks & off-road",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/patriot-mil-spec"
+    },
+    {
+      "id": "peacock-sovereign",
+      "name": "Peacock Sovereign",
+      "brand": "Western",
+      "class": "Motorcycles",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/peacock-sovereign"
+    },
+    {
+      "id": "tempesta",
+      "name": "Pegassi Tempesta",
+      "brand": "Pegassi",
+      "class": "Sports & supercars",
+      "registration": "38750",
+      "source": "https://leonidabay.com/en/vehicles/tempesta"
+    },
+    {
+      "id": "penumbra",
+      "name": "Penumbra",
+      "brand": "Maibatsu",
+      "class": "Compacts & hatchbacks",
+      "registration": "4250",
+      "source": "https://leonidabay.com/en/vehicles/penumbra"
+    },
+    {
+      "id": "penumbra-paul-walker-tribute",
+      "name": "Penumbra (Paul Walker Tribute)",
+      "brand": "Maibatsu",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/penumbra-paul-walker-tribute"
+    },
+    {
+      "id": "penumbra-ff",
+      "name": "Penumbra FF",
+      "brand": "Maibatsu",
+      "class": "Compacts & hatchbacks",
+      "registration": "6750",
+      "source": "https://leonidabay.com/en/vehicles/penumbra-ff"
+    },
+    {
+      "id": "peppermint-stanier",
+      "name": "Peppermint Stanier",
+      "brand": "Vapid",
+      "class": "Sedans & station wagons",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/peppermint-stanier"
+    },
+    {
+      "id": "comet-s2-cabrio",
+      "name": "Pfister Comet S2 Cabrio",
+      "brand": null,
+      "class": "Sports & supercars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/comet-s2-cabrio"
+    },
+    {
+      "id": "1776-phantom",
+      "name": "Phantom 1776",
+      "brand": "JoBuilt",
+      "class": "Trucks",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/1776-phantom"
+    },
+    {
+      "id": "phantom-custom-1981",
+      "name": "Phantom Custom",
+      "brand": "Jobuilt",
+      "class": "Trucks",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/phantom-custom-1981"
+    },
+    {
+      "id": "pharaoh-sanchez",
+      "name": "Pharaoh Sanchez",
+      "brand": "Maibatsu",
+      "class": "Motorcycles",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/pharaoh-sanchez"
+    },
+    {
+      "id": "phoenix",
+      "name": "Phoenix",
+      "brand": "Imponte",
+      "class": "Muscle & personal luxury cars",
+      "registration": "11900",
+      "source": "https://leonidabay.com/en/vehicles/phoenix"
+    },
+    {
+      "id": "picador-1972",
+      "name": "Picador",
+      "brand": "Cheval",
+      "class": "Muscle & personal luxury cars",
+      "registration": "9900",
+      "source": "https://leonidabay.com/en/vehicles/picador-1972"
+    },
+    {
+      "id": "pink-champagne-caddy",
+      "name": "Pink Champagne Caddy",
+      "brand": "Maibatsu",
+      "class": "Industrial, construction & public service",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/pink-champagne-caddy"
+    },
+    {
+      "id": "pink-gin-tulip",
+      "name": "Pink Gin Tulip",
+      "brand": "Declasse",
+      "class": "Muscle & personal luxury cars",
+      "registration": "2450",
+      "source": "https://leonidabay.com/en/vehicles/pink-gin-tulip"
+    },
+    {
+      "id": "pink-licorice-astron",
+      "name": "Pink Licorice Astron",
+      "brand": "Pfister",
+      "class": "SUVs",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/pink-licorice-astron"
+    },
+    {
+      "id": "pink-sunset-baller",
+      "name": "Pink Sunset Baller",
+      "brand": "Gallivanter",
+      "class": "SUVs",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/pink-sunset-baller"
+    },
+    {
+      "id": "pixel-elegy",
+      "name": "Pixel Elegy",
+      "brand": "Annis",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/pixel-elegy"
+    },
+    {
+      "id": "pmp-700",
+      "name": "PMP 700",
+      "brand": "Schyster",
+      "class": "Sedans & station wagons",
+      "registration": "5400",
+      "source": "https://leonidabay.com/en/vehicles/pmp-700"
+    },
+    {
+      "id": "police-buffalo-2019",
+      "name": "Police Buffalo",
+      "brand": "Bravado",
+      "class": "Emergency, rescue & government",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/police-buffalo-2019"
+    },
+    {
+      "id": "police-ghost-stanier-le",
+      "name": "Police Ghost (Stanier LE)",
+      "brand": "Vapid",
+      "class": "Emergency, rescue & government",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/police-ghost-stanier-le"
+    },
+    {
+      "id": "police-lowline",
+      "name": "Police Lowline",
+      "brand": "Vapid",
+      "class": "Emergency, rescue & government",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/police-lowline"
+    },
+    {
+      "id": "maverick",
+      "name": "Police Maverick",
+      "brand": "Western Company",
+      "class": "Aircraft",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/maverick"
+    },
+    {
+      "id": "police-maverick",
+      "name": "Police Maverick",
+      "brand": "Western Company",
+      "class": "Helicopters",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/police-maverick"
+    },
+    {
+      "id": "police-maverick-civilian",
+      "name": "Police Maverick (civilian)",
+      "brand": "Buckingham",
+      "class": "Helicopters",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/police-maverick-civilian"
+    },
+    {
+      "id": "police-montagne",
+      "name": "Police Montagne",
+      "brand": "Vapid",
+      "class": "Emergency, rescue & government",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/police-montagne"
+    },
+    {
+      "id": "police-riot",
+      "name": "Police Riot",
+      "brand": "Brute",
+      "class": "Emergency, rescue & government",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/police-riot"
+    },
+    {
+      "id": "police-sovereign-107",
+      "name": "Police Sovereign 107",
+      "brand": "Western Motorcycle Company",
+      "class": "Emergency, rescue & government",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/police-sovereign-107"
+    },
+    {
+      "id": "police-stanier-g2",
+      "name": "Police Stanier G2",
+      "brand": "Vapid",
+      "class": "Emergency, rescue & government",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/police-stanier-g2"
+    },
+    {
+      "id": "pontoon",
+      "name": "Pontoon",
+      "brand": "Hulls",
+      "class": "Boats",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/pontoon"
+    },
+    {
+      "id": "pop-art-cypher",
+      "name": "Pop Art Cypher",
+      "brand": "Übermacht",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/pop-art-cypher"
+    },
+    {
+      "id": "preachers-moocher",
+      "name": "Preacher's Moocher",
+      "brand": "Willard",
+      "class": "Vans",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/preachers-moocher"
+    },
+    {
+      "id": "preziosa-cheetah",
+      "name": "Preziosa Cheetah",
+      "brand": "Grotti",
+      "class": "Sports & supercars",
+      "registration": "32750",
+      "source": "https://leonidabay.com/en/vehicles/preziosa-cheetah"
+    },
+    {
+      "id": "primo",
+      "name": "Primo",
+      "brand": "Albany",
+      "class": "Sedans & station wagons",
+      "registration": "2250",
+      "source": "https://leonidabay.com/en/vehicles/primo"
+    },
+    {
+      "id": "princess-jubilee",
+      "name": "Princess Jubilee",
+      "brand": "Buckingham",
+      "class": "SUVs",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/princess-jubilee"
+    },
+    {
+      "id": "alvino",
+      "name": "Principe Alvino V1",
+      "brand": null,
+      "class": "Motorcycles",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/alvino"
+    },
+    {
+      "id": "pumper",
+      "name": "Pumper",
+      "brand": "MTL",
+      "class": "Emergency, rescue & government",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/pumper"
+    },
+    {
+      "id": "punk-putter-caddy",
+      "name": "Punk Putter Caddy",
+      "brand": "Maibatsu",
+      "class": "Industrial, construction & public service",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/punk-putter-caddy"
+    },
+    {
+      "id": "purple-drank-emerus",
+      "name": "Purple Drank Emerus",
+      "brand": "Progen",
+      "class": "Sports & supercars",
+      "registration": "29900",
+      "source": "https://leonidabay.com/en/vehicles/purple-drank-emerus"
+    },
+    {
+      "id": "pussycat-mammatus",
+      "name": "Pussycat Mammatus",
+      "brand": "Lapwing",
+      "class": "Airplanes & airships",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/pussycat-mammatus"
+    },
+    {
+      "id": "queen-bee-paragon",
+      "name": "Queen Bee Paragon",
+      "brand": "Ascot",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/queen-bee-paragon"
+    },
+    {
+      "id": "ragno",
+      "name": "Ragno",
+      "brand": "Taci",
+      "class": "Motorcycles",
+      "registration": "2250",
+      "source": "https://leonidabay.com/en/vehicles/ragno"
+    },
+    {
+      "id": "raiden",
+      "name": "Raiden",
+      "brand": "Coil",
+      "class": "Sedans & station wagons",
+      "registration": "27750",
+      "source": "https://leonidabay.com/en/vehicles/raiden"
+    },
+    {
+      "id": "rainbow-ripple-l20s",
+      "name": "Rainbow Ripple L20S",
+      "brand": "Lure Predator",
+      "class": "Boats",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/rainbow-ripple-l20s"
+    },
+    {
+      "id": "rampant-stallion",
+      "name": "Rampant Stallion",
+      "brand": "Classique",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/rampant-stallion"
+    },
+    {
+      "id": "rauls-coquette-classic",
+      "name": "Raul's Coquette Classic",
+      "brand": "Invetero",
+      "class": "Muscle & personal luxury cars",
+      "registration": null,
+      "source": "https://leonidabay.com/en/vehicles/rauls-coquette-classic"
+    }
+  ],
+  "pending": [
+    {
+      "id": "parkland-1971",
+      "name": "Parkland",
+      "brand": "Declasse",
+      "class": "Sedans & station wagons",
+      "register_price": 10500,
+      "source_url": "https://leonidabay.com/en/vehicles/parkland-1971",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "parkland-1971",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "passenger-stair-trailer",
+      "name": "Passenger stair trailer",
+      "brand": null,
+      "class": "Trailers",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/passenger-stair-trailer",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "passenger-stair-trailer",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "penumbra-paul-walker-tribute",
+      "name": "Penumbra (Paul Walker Tribute)",
+      "brand": "Maibatsu",
+      "class": "Muscle & personal luxury cars",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/penumbra-paul-walker-tribute",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "penumbra-paul-walker-tribute",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "comet-s2-cabrio",
+      "name": "Pfister Comet S2 Cabrio",
+      "brand": null,
+      "class": "Sports & supercars",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/comet-s2-cabrio",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "comet-s2-cabrio",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "police-buffalo-2019",
+      "name": "Police Buffalo",
+      "brand": "Bravado",
+      "class": "Emergency, rescue & government",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/police-buffalo-2019",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "police-buffalo-2019",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "police-ghost-stanier-le",
+      "name": "Police Ghost (Stanier LE)",
+      "brand": "Vapid",
+      "class": "Emergency, rescue & government",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/police-ghost-stanier-le",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "police-ghost-stanier-le",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "police-lowline",
+      "name": "Police Lowline",
+      "brand": "Vapid",
+      "class": "Emergency, rescue & government",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/police-lowline",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "police-lowline",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "maverick",
+      "name": "Police Maverick",
+      "brand": "Western Company",
+      "class": "Aircraft",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/maverick",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "maverick",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "polmav",
+            "compendium": null
+          }
+        ],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "police-maverick-civilian",
+      "name": "Police Maverick (civilian)",
+      "brand": "Buckingham",
+      "class": "Helicopters",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/police-maverick-civilian",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "police-maverick-civilian",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "police-sovereign-107",
+      "name": "Police Sovereign 107",
+      "brand": "Western Motorcycle Company",
+      "class": "Emergency, rescue & government",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/police-sovereign-107",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "police-sovereign-107",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    },
+    {
+      "id": "police-stanier-g2",
+      "name": "Police Stanier G2",
+      "brand": "Vapid",
+      "class": "Emergency, rescue & government",
+      "register_price": null,
+      "source_url": "https://leonidabay.com/en/vehicles/police-stanier-g2",
+      "reason": "Classification de base/Standout non établie ou contradictoire",
+      "evidence": {
+        "id": "police-stanier-g2",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "detail": null
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "outlaw",
+      "field": "brand",
+      "candidates": [
+        {
+          "value": "Nagasaki",
+          "source": "https://leonidabay.com/datos/vehiculos.json"
+        },
+        {
+          "value": "Mer-Can",
+          "source": "https://gta6gang.com/data/vehicles.json"
+        }
+      ]
+    },
+    {
+      "id": "p-996-lazer",
+      "field": "brand",
+      "candidates": [
+        {
+          "value": "Jobuilt",
+          "source": "https://leonidabay.com/datos/vehiculos.json"
+        },
+        {
+          "value": "Hauners",
+          "source": "https://gta6gang.com/data/vehicles.json"
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ocean-pearl-cb69",
+      "classification": {
+        "id": "ocean-pearl-cb69",
+        "base": [],
+        "special": [
+          {
+            "id": "calder-ocean-pearl-cb69",
+            "set": "Girlypop"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "old-glory-caracara",
+      "classification": {
+        "id": "old-glory-caracara",
+        "base": [],
+        "special": [
+          {
+            "id": "vapid-old-glory-caracara",
+            "set": "Patriot"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Caracara 4x4",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "oubliette-coquette",
+      "classification": {
+        "id": "oubliette-coquette",
+        "base": [],
+        "special": [
+          {
+            "id": "invetero-oubliette-coquette",
+            "set": "Retro"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Coquette '64",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "outlaw",
+      "classification": {
+        "id": "outlaw",
+        "base": [
+          "mer-can-outlaw"
+        ],
+        "special": [],
+        "timesaver": [
+          "mer-can-outlaw"
+        ],
+        "tech": [
+          {
+            "model": "outlaw",
+            "compendium": null
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 8150,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 8150,
+            "source": "https://leonidabay.com/en/vehicles/outlaw"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 1155,
+            "source": "https://leonidabay.com/en/vehicles/outlaw"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "oxygen-zombie-bobber",
+      "classification": {
+        "id": "oxygen-zombie-bobber",
+        "base": [],
+        "special": [
+          {
+            "id": "western-oxygen-zombie-bobber",
+            "set": "Hot Rods"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Harley Davidson Fat Bob Custom, Iron 883. It is a one-off version of the Zombie Bobber",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 12500,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "p-996-lazer",
+      "classification": {
+        "id": "p-996-lazer",
+        "base": [
+          "hauners-p-996-lazer"
+        ],
+        "special": [],
+        "timesaver": [
+          "hauners-p-996-lazer"
+        ],
+        "tech": [
+          {
+            "model": "lazer",
+            "compendium": null
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "pacific-manchez",
+      "classification": {
+        "id": "pacific-manchez",
+        "base": [],
+        "special": [
+          {
+            "id": "maibatsu-pacific-manchez",
+            "set": "Race Bikes"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Manchez",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "packer",
+      "classification": {
+        "id": "packer",
+        "base": [
+          "mtl-packer"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "packer",
+            "compendium": null
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "paragon-r-2",
+      "classification": {
+        "id": "paragon-r-2",
+        "base": [
+          "ascot-paragon"
+        ],
+        "special": [],
+        "timesaver": [
+          "ascot-paragon"
+        ],
+        "tech": [
+          {
+            "model": "paragon",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 6.2,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 7.2,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 5.8,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 3.9,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "register_price": [
+          {
+            "value": 31400,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 31400,
+            "source": "https://leonidabay.com/en/vehicles/paragon-r-2"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 16555,
+            "source": "https://leonidabay.com/en/vehicles/paragon-r-2"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "nettoge-fastest"
+        ],
+        "acceleration": [
+          "nettoge-fastest"
+        ],
+        "handling": [
+          "nettoge-fastest"
+        ],
+        "offroad": [
+          "nettoge-fastest"
+        ]
+      }
+    },
+    {
+      "id": "paragon-r",
+      "classification": {
+        "id": "paragon-r",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "party-girl-penumbra",
+      "classification": {
+        "id": "party-girl-penumbra",
+        "base": [],
+        "special": [
+          {
+            "id": "maibatsu-party-girl-penumbra",
+            "set": "Girlypop"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Penumbra",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "partytime-caddy",
+      "classification": {
+        "id": "partytime-caddy",
+        "base": [],
+        "special": [
+          {
+            "id": "maibatsu-partytime-caddy",
+            "set": "Leonida Man"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Caddy",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "patriot-mil-spec",
+      "classification": {
+        "id": "patriot-mil-spec",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "peacock-sovereign",
+      "classification": {
+        "id": "peacock-sovereign",
+        "base": [],
+        "special": [
+          {
+            "id": "western-peacock-sovereign",
+            "set": "Retro"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Sovereign 107",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "tempesta",
+      "classification": {
+        "id": "tempesta",
+        "base": [
+          "pegassi-tempesta"
+        ],
+        "special": [],
+        "timesaver": [
+          "pegassi-tempesta"
+        ],
+        "tech": [
+          {
+            "model": "tempesta",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 7.6,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 7.8,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 6.9,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 3.8,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "register_price": [
+          {
+            "value": 38750,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "nettoge-fastest"
+        ],
+        "acceleration": [
+          "nettoge-fastest"
+        ],
+        "handling": [
+          "nettoge-fastest"
+        ],
+        "offroad": [
+          "nettoge-fastest"
+        ]
+      }
+    },
+    {
+      "id": "penumbra",
+      "classification": {
+        "id": "penumbra",
+        "base": [
+          "maibatsu-penumbra"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "penumbra",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 4250,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 4250,
+            "source": "https://leonidabay.com/en/vehicles/penumbra"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 1265,
+            "source": "https://leonidabay.com/en/vehicles/penumbra"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "penumbra-ff",
+      "classification": {
+        "id": "penumbra-ff",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 6750,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 6750,
+            "source": "https://leonidabay.com/en/vehicles/penumbra-ff"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 915,
+            "source": "https://leonidabay.com/en/vehicles/penumbra-ff"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "peppermint-stanier",
+      "classification": {
+        "id": "peppermint-stanier",
+        "base": [],
+        "special": [
+          {
+            "id": "vapid-peppermint-stanier",
+            "set": "Donks"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Stanier G2",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "1776-phantom",
+      "classification": {
+        "id": "1776-phantom",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Phantom Custom '81",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "phantom-custom-1981",
+      "classification": {
+        "id": "phantom-custom-1981",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "pharaoh-sanchez",
+      "classification": {
+        "id": "pharaoh-sanchez",
+        "base": [],
+        "special": [
+          {
+            "id": "maibatsu-pharaoh-sanchez",
+            "set": "Race Bikes"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Sanchez",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "phoenix",
+      "classification": {
+        "id": "phoenix",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 11900,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 11900,
+            "source": "https://leonidabay.com/en/vehicles/phoenix"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 3575,
+            "source": "https://leonidabay.com/en/vehicles/phoenix"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "picador-1972",
+      "classification": {
+        "id": "picador-1972",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 9900,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 9900,
+            "source": "https://leonidabay.com/en/vehicles/picador-1972"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 2970,
+            "source": "https://leonidabay.com/en/vehicles/picador-1972"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "pink-champagne-caddy",
+      "classification": {
+        "id": "pink-champagne-caddy",
+        "base": [],
+        "special": [
+          {
+            "id": "maibatsu-pink-champagne-caddy",
+            "set": "Girlypop"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Caddy",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "pink-gin-tulip",
+      "classification": {
+        "id": "pink-gin-tulip",
+        "base": [],
+        "special": [
+          {
+            "id": "declasse-pink-gin-tulip",
+            "set": "Donks"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Tulip M-100 '78",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 2450,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 2450,
+            "source": "https://leonidabay.com/en/vehicles/pink-gin-tulip"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 6325,
+            "source": "https://leonidabay.com/en/vehicles/pink-gin-tulip"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "pink-licorice-astron",
+      "classification": {
+        "id": "pink-licorice-astron",
+        "base": [],
+        "special": [
+          {
+            "id": "pfister-pink-licorice-astron",
+            "set": "Girlypop"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "pink-sunset-baller",
+      "classification": {
+        "id": "pink-sunset-baller",
+        "base": [],
+        "special": [
+          {
+            "id": "gallivanter-pink-sunset-baller",
+            "set": "Blinged Up"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "pixel-elegy",
+      "classification": {
+        "id": "pixel-elegy",
+        "base": [],
+        "special": [
+          {
+            "id": "annis-pixel-elegy",
+            "set": "Street Racer"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Elegy '90",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "pmp-700",
+      "classification": {
+        "id": "pmp-700",
+        "base": [
+          "schyster-pmp-700"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "pmp700",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 5400,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 5400,
+            "source": "https://leonidabay.com/en/vehicles/pmp-700"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 3200,
+            "source": "https://leonidabay.com/en/vehicles/pmp-700"
+          },
+          {
+            "value": 3200,
+            "source": "https://atlasgta.com/data/vehicles.json"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "police-maverick",
+      "classification": {
+        "id": "police-maverick",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "polmav",
+            "compendium": null
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "police-montagne",
+      "classification": {
+        "id": "police-montagne",
+        "base": [],
+        "special": [],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "police-riot",
+      "classification": {
+        "id": "police-riot",
+        "base": [
+          "brute-police-riot"
+        ],
+        "special": [],
+        "timesaver": [
+          "brute-police-riot"
+        ],
+        "tech": [
+          {
+            "model": "riot",
+            "compendium": null
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 2.4,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "nettoge-service"
+        ]
+      }
+    },
+    {
+      "id": "pontoon",
+      "classification": {
+        "id": "pontoon",
+        "base": [
+          "hulls-pontoon"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "pontoon",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "pop-art-cypher",
+      "classification": {
+        "id": "pop-art-cypher",
+        "base": [],
+        "special": [
+          {
+            "id": "ubermacht-pop-art-cypher",
+            "set": "Fine Art"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Cypher",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "preachers-moocher",
+      "classification": {
+        "id": "preachers-moocher",
+        "base": [],
+        "special": [
+          {
+            "id": "willard-preachers-moocher",
+            "set": "Leonida Man"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Moocher '83",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "preziosa-cheetah",
+      "classification": {
+        "id": "preziosa-cheetah",
+        "base": [],
+        "special": [
+          {
+            "id": "grotti-preziosa-cheetah",
+            "set": "Ultra-Luxe"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Cheetah '95",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 32750,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 32750,
+            "source": "https://leonidabay.com/en/vehicles/preziosa-cheetah"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 16775,
+            "source": "https://leonidabay.com/en/vehicles/preziosa-cheetah"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "primo",
+      "classification": {
+        "id": "primo",
+        "base": [
+          "albany-primo"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "primo",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 2250,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 2250,
+            "source": "https://leonidabay.com/en/vehicles/primo"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 660,
+            "source": "https://leonidabay.com/en/vehicles/primo"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "princess-jubilee",
+      "classification": {
+        "id": "princess-jubilee",
+        "base": [],
+        "special": [
+          {
+            "id": "buckingham-princess-jubilee",
+            "set": "Girlypop"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Jubilee",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "alvino",
+      "classification": {
+        "id": "alvino",
+        "base": [
+          "principe-alvino-v1"
+        ],
+        "special": [],
+        "timesaver": [
+          "principe-alvino-v1"
+        ],
+        "tech": [
+          {
+            "model": "alvinov1",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {
+        "speed": [
+          {
+            "value": 6.9,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "acceleration": [
+          {
+            "value": 7.9,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "handling": [
+          {
+            "value": 7.9,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ],
+        "offroad": [
+          {
+            "value": 2.3,
+            "source": "https://timesaver.gg/tools/gta-6/cars/data.json"
+          }
+        ]
+      },
+      "external_stats_sources": {
+        "speed": [
+          "nettoge-fastest"
+        ],
+        "acceleration": [
+          "nettoge-fastest"
+        ],
+        "handling": [
+          "nettoge-fastest"
+        ],
+        "offroad": [
+          "nettoge-fastest"
+        ]
+      }
+    },
+    {
+      "id": "pumper",
+      "classification": {
+        "id": "pumper",
+        "base": [
+          "mtl-pumper"
+        ],
+        "special": [],
+        "timesaver": [
+          "mtl-pumper"
+        ],
+        "tech": [
+          {
+            "model": "firetruk2",
+            "compendium": null
+          }
+        ],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": {}
+    },
+    {
+      "id": "punk-putter-caddy",
+      "classification": {
+        "id": "punk-putter-caddy",
+        "base": [],
+        "special": [
+          {
+            "id": "maibatsu-punk-putter-caddy",
+            "set": "Leonida Man"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Caddy",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "purple-drank-emerus",
+      "classification": {
+        "id": "purple-drank-emerus",
+        "base": [],
+        "special": [
+          {
+            "id": "progen-purple-drank-emerus",
+            "set": "Ultra-Luxe"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Emerus",
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 29900,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 29900,
+            "source": "https://leonidabay.com/en/vehicles/purple-drank-emerus"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 33000,
+            "source": "https://leonidabay.com/en/vehicles/purple-drank-emerus"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "pussycat-mammatus",
+      "classification": {
+        "id": "pussycat-mammatus",
+        "base": [],
+        "special": [
+          {
+            "id": "lapwing-pussycat-mammatus",
+            "set": "Girlypop"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Mammatus",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "queen-bee-paragon",
+      "classification": {
+        "id": "queen-bee-paragon",
+        "base": [],
+        "special": [
+          {
+            "id": "ascot-queen-bee-paragon",
+            "set": "Blinged Up"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Paragon",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "ragno",
+      "classification": {
+        "id": "ragno",
+        "base": [
+          "taci-ragno"
+        ],
+        "special": [
+          {
+            "id": "taci-ragno",
+            "set": ""
+          }
+        ],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "ragno",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "New in GTA VI",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 2250,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 2250,
+            "source": "https://leonidabay.com/en/vehicles/ragno"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 660,
+            "source": "https://leonidabay.com/en/vehicles/ragno"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "raiden",
+      "classification": {
+        "id": "raiden",
+        "base": [
+          "coil-raiden"
+        ],
+        "special": [],
+        "timesaver": [],
+        "tech": [
+          {
+            "model": "raiden",
+            "compendium": "confirmed"
+          }
+        ],
+        "prior": null
+      },
+      "origin": "Returns from earlier games",
+      "parent_name": null,
+      "field_evidence": {
+        "register_price": [
+          {
+            "value": 27750,
+            "source": "https://leonidabay.com/datos/vehiculos.json"
+          },
+          {
+            "value": 27750,
+            "source": "https://leonidabay.com/en/vehicles/raiden"
+          }
+        ],
+        "sell_value": [
+          {
+            "value": 8250,
+            "source": "https://leonidabay.com/en/vehicles/raiden"
+          }
+        ]
+      },
+      "external_stats_sources": null
+    },
+    {
+      "id": "rainbow-ripple-l20s",
+      "classification": {
+        "id": "rainbow-ripple-l20s",
+        "base": [],
+        "special": [
+          {
+            "id": "lure-predator-rainbow-ripple-l20s",
+            "set": "Clout Chaser"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "rampant-stallion",
+      "classification": {
+        "id": "rampant-stallion",
+        "base": [],
+        "special": [
+          {
+            "id": "classique-rampant-stallion",
+            "set": "Hot Rods"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": "One-off version",
+      "parent_name": "Stallion '68",
+      "field_evidence": {},
+      "external_stats_sources": null
+    },
+    {
+      "id": "rauls-coquette-classic",
+      "classification": {
+        "id": "rauls-coquette-classic",
+        "base": [],
+        "special": [
+          {
+            "id": "invetero-rauls-coquette-classic",
+            "set": "Retro"
+          }
+        ],
+        "timesaver": [],
+        "tech": [],
+        "prior": null
+      },
+      "origin": null,
+      "parent_name": null,
+      "field_evidence": {},
+      "external_stats_sources": null
+    }
+  ],
+  "summary": {
+    "examined": 60,
+    "ready": 49,
+    "pending": 11,
+    "base": 22,
+    "standout": 27,
+    "duplicate_ids_merged": 0,
+    "conflicts": 2,
+    "missing": {
+      "brand": 2,
+      "class": 0,
+      "register_price": 34,
+      "sell_value": 36,
+      "specialist_shop_id": 48,
+      "image_url": 49,
+      "base_model_id": 19,
+      "speed": 45,
+      "acceleration": 46,
+      "handling": 46,
+      "offroad": 46,
+      "strength": 49
+    }
+  }
+}

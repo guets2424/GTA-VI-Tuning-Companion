@@ -39,3 +39,12 @@ Compilation : JS principal ~244 kB (~76 kB gzip), CSS ~11,3 kB (~3,5 kB gzip), p
 - Pipeline hors ligne CSV/JSON, fusion prudente, rapports et intégration après approbation ; maximum 60 véhicules distincts par lot.
 - En attente du lot 001 (observation ou export autorisé). Aucun catalogue interactif, aucune publication.
 - Contrôles de cette branche : 10 tests Python réussis, 11 tests Vitest réussis, compilation TypeScript/Vite et ESLint réussis. Catalogue de production validé à 0 entrée. Les tests de fusion utilisent uniquement des exemples synthétiques temporaires.
+
+## 30 décembre 2026 — v0.3.0-preview (étape 3)
+- 656 entrées Leonida Bay examinées en 11 lots (10 × 60 + 56), 570 fiches au schéma strict, 86 mises en attente.
+- 288 modèles de base, 282 variantes présumées, 107 liens parent résolus ; 42 champs contradictoires neutralisés ou signalés. Aucun slug dupliqué. 225 prix d'enregistrement et 204 valeurs de revente ; 45 véhicules avec au moins une stat, 9 avec les cinq ; 26 spécialistes liés et 570 images absentes. Aucune fiche déclarée vérifiée.
+- Catalogue et filtres interactifs, sélection d'un véhicule pour l'atelier persistante localement, 14 ateliers et filtres, références techniques de 18 pièces. Pièces démo retirées. Les offres et effets de tuning sont vides faute de preuves réutilisables ; l'interface refuse un calcul ou un build non documenté. Le mode guidé et la gestion métier du Garage restent à développer.
+- 11 JSON de lots et rapports dans data-pipeline/{batches,reports}/v0.3.0. Les rapports préservent les candidats et les données manquantes ; les données réutilisées sont attribuées dans DATA_LICENSES.md. Les données Atlas dérivées sont sous CC BY-SA 4.0.
+- Tests : 10 Python et 10 Vitest, ESLint et compilation Vite/TypeScript réussis ; service worker généré (564,45 KiB). Un avertissement de taille du bundle Vite est présent. Aucun déploiement, aucune fusion sur main.
+
+- Chromium headless : navigation mobile, recherche Cheetah, sélection atelier, refus de simulation guidée sans offres, recherche Euroform, persistance du thème, service worker et rechargement hors ligne, tailles 320/393/1280 px : réussis. Safari/iPhone physique non testé.

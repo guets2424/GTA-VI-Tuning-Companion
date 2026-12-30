@@ -1,0 +1,1303 @@
+[
+  {
+    "id": "dubsta",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Benefactor Dubsta",
+    "brand": "Benefactor",
+    "class": "Off-road & pickups",
+    "register_price": 20750,
+    "sell_value": null,
+    "specialist_shop_id": "vice-auto-customs",
+    "base_stats": {
+      "speed": 4.7,
+      "acceleration": 5.5,
+      "handling": 3.9,
+      "offroad": 5,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/dubsta",
+      "https://timesaver.gg/tools/gta-6/cars/data.json"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "benson-1997",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Benson",
+    "brand": "Vapid",
+    "class": "Trucks",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/benson-1997"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "berserker-sanchez",
+    "base_model_id": "sanchez",
+    "is_standout": true,
+    "name": "Berserker Sanchez",
+    "brand": "Maibatsu",
+    "class": "Motorcycles",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/berserker-sanchez"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "biff",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Biff",
+    "brand": null,
+    "class": "Trucks",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/biff"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "big-cat-furia",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Big Cat Furia",
+    "brand": "Piccia",
+    "class": "Sports & supercars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/big-cat-furia"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "big-game-airboat",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Big Game Airboat",
+    "brand": "Airgator",
+    "class": "Boats",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/big-game-airboat"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "big-shot-baller-std",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Big Shot Baller-STD",
+    "brand": "Gallivanter",
+    "class": "SUVs",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/big-shot-baller-std"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "bison-900-police",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Bison 900 (police)",
+    "brand": "Bravado",
+    "class": "Emergency, rescue & government",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/bison-900-police"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "bison-1800",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Bison 1800",
+    "brand": "Bravado",
+    "class": "Pickup trucks & off-road",
+    "register_price": 8250,
+    "sell_value": 2475,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/bison-1800"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "bison-3800",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Bison 3800",
+    "brand": "Bravado",
+    "class": "Pickup trucks & off-road",
+    "register_price": 13500,
+    "sell_value": 4015,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/bison-3800"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "black-dragon-mallard",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Black Dragon Mallard",
+    "brand": "Lapwing",
+    "class": "Airplanes & airships",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/black-dragon-mallard"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "black-dragon-maverick",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Black Dragon Maverick",
+    "brand": "Buckingham",
+    "class": "Helicopters",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/black-dragon-maverick"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "black-moth-kamacho",
+    "base_model_id": "kamacho",
+    "is_standout": true,
+    "name": "Black Moth Kamacho",
+    "brand": "Canis",
+    "class": "SUVs",
+    "register_price": 6700,
+    "sell_value": 16315,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/black-moth-kamacho"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "black-widow-emerus",
+    "base_model_id": "emerus",
+    "is_standout": true,
+    "name": "Black Widow Emerus",
+    "brand": "Progen",
+    "class": "Sports & supercars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/black-widow-emerus"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "blast",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Blast",
+    "brand": "Mer-Can",
+    "class": "Pickup trucks & off-road",
+    "register_price": 4650,
+    "sell_value": 1430,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/blast"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "blast-police",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Blast (police)",
+    "brand": "Mer-Can",
+    "class": "Emergency, rescue & government",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/blast-police"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "blazer",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Blazer",
+    "brand": "Nagasaki",
+    "class": "Pickup trucks & off-road",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/blazer"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "blazin-phoenix",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Blazin' Phoenix",
+    "brand": "Imponte",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/blazin-phoenix"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "blazing-mallard",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Blazing Mallard",
+    "brand": "Lapwing",
+    "class": "Airplanes & airships",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/blazing-mallard"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "blista-1985",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Blista",
+    "brand": "Dinka",
+    "class": "Compacts & hatchbacks",
+    "register_price": 2750,
+    "sell_value": 825,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/blista-1985"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "blood-fever-sovereign",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Blood Fever Sovereign",
+    "brand": "Western",
+    "class": "Motorcycles",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/blood-fever-sovereign"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "blood-moon-bandito",
+    "base_model_id": "bandito-77",
+    "is_standout": true,
+    "name": "Blood Moon Bandito",
+    "brand": "BF",
+    "class": "Pickup trucks & off-road",
+    "register_price": 4750,
+    "sell_value": 1650,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/blood-moon-bandito"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "bloodbath-phoenix",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Bloodbath Phoenix",
+    "brand": "Imponte",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 3550,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/bloodbath-phoenix"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "bloodless-jugular",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Bloodless Jugular",
+    "brand": "Ocelot",
+    "class": "Sedans & station wagons",
+    "register_price": 28550,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/bloodless-jugular"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "blue-drake-penumbra",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Blue Drake Penumbra",
+    "brand": "Maibatsu",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/blue-drake-penumbra"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "blue-silk-walton",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Blue Silk Walton",
+    "brand": "Declasse",
+    "class": "Pickup trucks & off-road",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/blue-silk-walton"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "bmx",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "BMX",
+    "brand": null,
+    "class": "Bicycles & mobility devices",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/bmx"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "boat-trailer",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Boat trailer",
+    "brand": null,
+    "class": "Trailers",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/boat-trailer"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "boat-trailer-2",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Boat Trailer",
+    "brand": null,
+    "class": "Trailers",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/boat-trailer-2"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "bobcat-500-1955",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Bobcat 500",
+    "brand": "Declasse",
+    "class": "Pickup trucks & off-road",
+    "register_price": 14750,
+    "sell_value": 4400,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/bobcat-500-1955"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "bobcat-xl",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Bobcat XL",
+    "brand": "Vapid",
+    "class": "Pickup trucks & off-road",
+    "register_price": 7250,
+    "sell_value": 775,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/bobcat-xl"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "bogan",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Bogan",
+    "brand": "Bravado",
+    "class": "Sedans & station wagons",
+    "register_price": 2150,
+    "sell_value": 660,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/bogan"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "bogskimmer-sea-sparrow",
+    "base_model_id": "sea-sparrow",
+    "is_standout": true,
+    "name": "Bogskimmer Sea Sparrow",
+    "brand": "Nagasaki",
+    "class": "Helicopters",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/bogskimmer-sea-sparrow"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "boomazoom",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Boomazoom",
+    "brand": "Maibatsu",
+    "class": "Bicycles & mobility devices",
+    "register_price": 300,
+    "sell_value": 250,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": 0.2,
+      "acceleration": 0.1,
+      "handling": 0.2,
+      "offroad": 0.7,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/boomazoom",
+      "https://timesaver.gg/tools/gta-6/cars/data.json"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "booty-bang-cavalcade",
+    "base_model_id": "cavalcade-xl",
+    "is_standout": true,
+    "name": "Booty Bang Cavalcade",
+    "brand": "Albany",
+    "class": "SUVs",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/booty-bang-cavalcade"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "booty-bang-nimbus",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Booty Bang Nimbus",
+    "brand": "Lapwing",
+    "class": "Airplanes & airships",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/booty-bang-nimbus"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "booty-fcr-1000",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Booty FCR 1000",
+    "brand": "Übermacht",
+    "class": "Motorcycles",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/booty-fcr-1000"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "born-free-deviant",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Born Free Deviant",
+    "brand": "Schyster",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/born-free-deviant"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "bourbon-windsor",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Bourbon Windsor",
+    "brand": "Buckingham",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 9500,
+    "sell_value": 24000,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/bourbon-windsor"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "boxville",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Boxville",
+    "brand": "Brute",
+    "class": "Trucks",
+    "register_price": 7400,
+    "sell_value": 950,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/boxville"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "banshee",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Bravado Banshee",
+    "brand": "Bravado",
+    "class": "Sports & supercars",
+    "register_price": 24500,
+    "sell_value": null,
+    "specialist_shop_id": "euroform-automotive",
+    "base_stats": {
+      "speed": 6,
+      "acceleration": 6.3,
+      "handling": 5.8,
+      "offroad": 3.8,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/banshee",
+      "https://timesaver.gg/tools/gta-6/cars/data.json"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "bison",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Bravado Bison",
+    "brand": "Bravado",
+    "class": "Off-road & pickups",
+    "register_price": 9000,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/bison"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "gauntlet",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Bravado Gauntlet Hellfire",
+    "brand": "Bravado",
+    "class": "American muscle cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": 7.8,
+      "acceleration": 7.8,
+      "handling": null,
+      "offroad": 3.6,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/gauntlet",
+      "https://timesaver.gg/tools/gta-6/cars/data.json"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "brets-rebel",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Bret's Rebel",
+    "brand": "Karin",
+    "class": "Pickup trucks & off-road",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/brets-rebel"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "brigade",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Brigade",
+    "brand": "Hauners",
+    "class": "Emergency, rescue & government",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/brigade"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "broken-oak-bobcat",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Broken Oak Bobcat",
+    "brand": "Declasse",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 14750,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/broken-oak-bobcat"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "bubblegum-growler",
+    "base_model_id": "growler",
+    "is_standout": true,
+    "name": "Bubblegum Growler",
+    "brand": "Pfister",
+    "class": "Sports & supercars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/bubblegum-growler"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "buccaneer",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Buccaneer",
+    "brand": "Albany",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 9400,
+    "sell_value": 2805,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/buccaneer"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "buffalo-2007",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Buffalo (2007)",
+    "brand": "Bravado",
+    "class": "Sedans & station wagons",
+    "register_price": 8000,
+    "sell_value": 2365,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/buffalo-2007"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "buffalo-2019",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Buffalo (2019)",
+    "brand": "Bravado",
+    "class": "Sedans & station wagons",
+    "register_price": 11250,
+    "sell_value": 3355,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/buffalo-2019"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  }
+]

@@ -1,0 +1,1409 @@
+[
+  {
+    "id": "bugstars-burrito",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Bugstars Burrito",
+    "brand": "Declasse",
+    "class": "Vans",
+    "register_price": 2400,
+    "sell_value": 2260,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/bugstars-burrito"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "bulldozer",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Bulldozer",
+    "brand": "HVY",
+    "class": "Industrial, construction & public service",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/bulldozer"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "bullion-gauntlet",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Bullion Gauntlet",
+    "brand": "Bravado",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/bullion-gauntlet"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "burning-cypher",
+    "base_model_id": "cypher",
+    "is_standout": true,
+    "name": "Burning Cypher",
+    "brand": "Übermacht",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/burning-cypher"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "burnished-alvino",
+    "base_model_id": "alvino-v1",
+    "is_standout": true,
+    "name": "Burnished Alvino",
+    "brand": "Principe",
+    "class": "Motorcycles",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/burnished-alvino"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "burrito-1998",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Burrito",
+    "brand": "Declasse",
+    "class": "Vans",
+    "register_price": 8000,
+    "sell_value": 2365,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/burrito-1998"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "bus",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Bus",
+    "brand": null,
+    "class": "Industrial, construction & public service",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/bus"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "busted-cheater-rebel",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Busted Cheater Rebel",
+    "brand": "Karin",
+    "class": "Pickup trucks & off-road",
+    "register_price": 6750,
+    "sell_value": 2035,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/busted-cheater-rebel"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "buttermilk-comet-retro",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Buttermilk Comet Retro",
+    "brand": "Pfister",
+    "class": "Sports & supercars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/buttermilk-comet-retro"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "buzzard",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Buzzard",
+    "brand": null,
+    "class": "Helicopters",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/buzzard"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "buzzard-police",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Buzzard (police)",
+    "brand": "Bottcher",
+    "class": "Emergency, rescue & government",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/buzzard-police"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "caddy",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Caddy",
+    "brand": null,
+    "class": "Pickup trucks & off-road",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/caddy"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "caliente-picador",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Caliente Picador",
+    "brand": "Declasse",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 2950,
+    "sell_value": 7520,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/caliente-picador"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "camo-caddy",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Camo Caddy",
+    "brand": "Maibatsu",
+    "class": "Industrial, construction & public service",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/camo-caddy"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "candyman-scorcher",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Candyman Scorcher",
+    "brand": "Del Perro",
+    "class": "Bicycles & mobility devices",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/candyman-scorcher"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "car-trailer",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Car trailer",
+    "brand": null,
+    "class": "Trailers",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/car-trailer"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "caracara-4x4",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Caracara 4x4",
+    "brand": "Vapid",
+    "class": "Pickup trucks & off-road",
+    "register_price": 18500,
+    "sell_value": 2950,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/caracara-4x4"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "carbon-rs",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Carbon RS",
+    "brand": "Nagasaki",
+    "class": "Motorcycles",
+    "register_price": 8750,
+    "sell_value": 2640,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": 6.7,
+      "acceleration": 7.7,
+      "handling": 7.6,
+      "offroad": 2.3,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/carbon-rs",
+      "https://timesaver.gg/tools/gta-6/cars/data.json"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "cargobob",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Cargobob",
+    "brand": null,
+    "class": "Helicopters",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/cargobob"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "cavalcade-xl",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Cavalcade XL",
+    "brand": "Albany",
+    "class": "SUVs",
+    "register_price": 28250,
+    "sell_value": 8850,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/cavalcade-xl"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "cb69",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "CB69",
+    "brand": "Calder",
+    "class": "Boats",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/cb69"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "celebration-caddy",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Celebration Caddy",
+    "brand": "Maibatsu",
+    "class": "Industrial, construction & public service",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/celebration-caddy"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "cellerica-caddy",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Cellerica Caddy",
+    "brand": "Maibatsu",
+    "class": "Industrial, construction & public service",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/cellerica-caddy"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "cellerica-shamal",
+    "base_model_id": "shamal",
+    "is_standout": true,
+    "name": "Cellerica Shamal",
+    "brand": "Buckingham",
+    "class": "Airplanes & airships",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/cellerica-shamal"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "cereza-manana",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Cereza Manana",
+    "brand": "Albany",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/cereza-manana"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "chameleon-elegy",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Chameleon Elegy",
+    "brand": "Annis",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/chameleon-elegy"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "charred-toros",
+    "base_model_id": "toros",
+    "is_standout": true,
+    "name": "Charred Toros",
+    "brand": "Pegassi",
+    "class": "SUVs",
+    "register_price": 8950,
+    "sell_value": 22835,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/charred-toros"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "chavos-xs",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Chavos XS",
+    "brand": "Dinka",
+    "class": "Sedans & station wagons",
+    "register_price": 4000,
+    "sell_value": 550,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/chavos-xs"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "cheetah-1995",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Cheetah",
+    "brand": "Grotti",
+    "class": "Sports & supercars",
+    "register_price": 32750,
+    "sell_value": 16775,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/cheetah-1995"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "1010-cheetah",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Cheetah 1010",
+    "brand": "Grotti",
+    "class": "Sports & supercars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/1010-cheetah"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "cherry-bomb-chino",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Cherry Bomb Chino",
+    "brand": "Dundreary",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 5300,
+    "sell_value": 13695,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/cherry-bomb-chino"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "cherry-popper-boxville",
+    "base_model_id": "boxville",
+    "is_standout": true,
+    "name": "Cherry Popper Boxville",
+    "brand": "Brute",
+    "class": "Vans",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/cherry-popper-boxville"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "cheshire-rebel",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Cheshire Rebel",
+    "brand": "Karin",
+    "class": "Pickup trucks & off-road",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/cheshire-rebel"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "chino",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Chino",
+    "brand": "Vapid",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 17750,
+    "sell_value": 5335,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/chino"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "chrome-street-blazer",
+    "base_model_id": "blazer-2",
+    "is_standout": true,
+    "name": "Chrome Street Blazer",
+    "brand": "Nagasaki",
+    "class": "Motorcycles",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/chrome-street-blazer"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "circles-of-hell-youga",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Circles of Hell Youga",
+    "brand": "Bravado",
+    "class": "Vans",
+    "register_price": 3200,
+    "sell_value": 3190,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/circles-of-hell-youga"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "citrus-ganado",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Citrus Ganado",
+    "brand": "Vapid",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/citrus-ganado"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "clarion",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Clarion",
+    "brand": "Clarion",
+    "class": "Boats & watercraft",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/clarion"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "class-act-comet",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Class Act Comet",
+    "brand": "Pfister",
+    "class": "Sports & supercars",
+    "register_price": 34250,
+    "sell_value": 11050,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/class-act-comet"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "cliffhanger",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Cliffhanger",
+    "brand": "Western Motorcycle Company",
+    "class": "Motorcycles",
+    "register_price": 9400,
+    "sell_value": 2805,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/cliffhanger"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "cold-case-l35p",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Cold Case L35P",
+    "brand": "Lure Predator",
+    "class": "Boats",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/cold-case-l35p"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "comet-retro-custom",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Comet Retro Custom",
+    "brand": "Pfister",
+    "class": "Sports & supercars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/comet-retro-custom"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "comet-s2",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Comet S2",
+    "brand": "Pfister",
+    "class": "Sports & supercars",
+    "register_price": 31250,
+    "sell_value": 16500,
+    "specialist_shop_id": "euroform-automotive",
+    "base_stats": {
+      "speed": 7.7,
+      "acceleration": 8,
+      "handling": 7.6,
+      "offroad": 3.6,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/comet-s2",
+      "https://timesaver.gg/tools/gta-6/cars/data.json"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "dinghy",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Como",
+    "brand": null,
+    "class": "Boats",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/dinghy"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "contender",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Contender",
+    "brand": null,
+    "class": "Pickup trucks & off-road",
+    "register_price": 29150,
+    "sell_value": 12320,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/contender"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "copperheads-gauntlet",
+    "base_model_id": "gauntlet-hellfire",
+    "is_standout": true,
+    "name": "Copperheads Gauntlet",
+    "brand": "Bravado",
+    "class": "Muscle & personal luxury cars",
+    "register_price": 28400,
+    "sell_value": 10120,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/copperheads-gauntlet"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "coquette-1964",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Coquette (1964)",
+    "brand": "Invetero",
+    "class": "Sports & supercars",
+    "register_price": 29150,
+    "sell_value": 12320,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/coquette-1964"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "coquette-d10",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Coquette D10",
+    "brand": "Invetero",
+    "class": "Sports & supercars",
+    "register_price": 28150,
+    "sell_value": 9350,
+    "specialist_shop_id": "euroform-automotive",
+    "base_stats": {
+      "speed": 7,
+      "acceleration": 7.5,
+      "handling": 6.5,
+      "offroad": 3.6,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/coquette-d10",
+      "https://timesaver.gg/tools/gta-6/cars/data.json"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "coquette-d10-pursuit",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Coquette D10 Pursuit",
+    "brand": "Invetero",
+    "class": "Emergency, rescue & government",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/coquette-d10-pursuit"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "cotton-candy-devanity",
+    "base_model_id": null,
+    "is_standout": true,
+    "name": "Cotton Candy Devanity",
+    "brand": "Albany",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/cotton-candy-devanity"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "cousin-carlos-akane",
+    "base_model_id": "akane",
+    "is_standout": true,
+    "name": "Cousin Carlo's Akane",
+    "brand": "Declasse",
+    "class": "Muscle & personal luxury cars",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/oneoffs.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/cousin-carlos-akane"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  },
+  {
+    "id": "cr5013",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "CR5013",
+    "brand": "MTL",
+    "class": "Industrial, construction & public service",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://gta6gang.com/data/vehicles.json",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/cr5013"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "crake",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Crake",
+    "brand": "Decker",
+    "class": "Helicopters",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://github.com/NotHGM/gta6-hash-database/blob/main/data/save/vehicle_compendium.tsv",
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/crake"
+    ],
+    "confidence": "partial",
+    "needs_review": true
+  },
+  {
+    "id": "crake-police",
+    "base_model_id": null,
+    "is_standout": false,
+    "name": "Crake (police)",
+    "brand": "Decker",
+    "class": "Emergency, rescue & government",
+    "register_price": null,
+    "sell_value": null,
+    "specialist_shop_id": null,
+    "base_stats": {
+      "speed": null,
+      "acceleration": null,
+      "handling": null,
+      "offroad": null,
+      "strength": null
+    },
+    "image_url": null,
+    "sources": [
+      "https://leonidabay.com/datos/vehiculos.json",
+      "https://leonidabay.com/en/vehicles/crake-police"
+    ],
+    "confidence": "community",
+    "needs_review": true
+  }
+]
