@@ -32,3 +32,10 @@ Compilation : JS principal ~244 kB (~76 kB gzip), CSS ~11,3 kB (~3,5 kB gzip), p
 
 ## Prochaine étape (sur validation)
 Étape 3 : catalogue des véhicules, recherche et filtres, configurateur libre, compatibilité, statistiques, prix et tests métier. Ne démarrer aucune de ces fonctionnalités avant validation.
+
+## 30 décembre 2026 — Préparation 3A/3B
+- Socle v0.2.0 importé sur GitHub, branche main ; pipeline isolé dans data/vehicles-catalog.
+- Nouveau contrat Vehicle au schéma demandé ; JSON production vide ; ancienne fixture de démonstration archivée.
+- Pipeline hors ligne CSV/JSON, fusion prudente, rapports et intégration après approbation ; maximum 60 véhicules distincts par lot.
+- En attente du lot 001 (observation ou export autorisé). Aucun catalogue interactif, aucune publication.
+- Contrôles de cette branche : 10 tests Python réussis, 11 tests Vitest réussis, compilation TypeScript/Vite et ESLint réussis. Catalogue de production validé à 0 entrée. Les tests de fusion utilisent uniquement des exemples synthétiques temporaires.

@@ -47,3 +47,6 @@ Les dossiers et composants métier de l'étape 1 seront créés au moment de leu
 ## Limites
 
 Les statistiques et prix sont fictifs. L'état du garage ne valide pour le moment que sa structure vide ; les builds complets et migrations de versions seront ajoutés avec le garage. Les clés draft/version restent réservées, non utilisées. Aucun export/import du garage à cette étape. Pas de test sur un iPhone physique, ni de publication.
+
+## Branche data/vehicles-catalog
+Préparation de l'étape 3B : le catalogue des véhicules est initialement vide. Les autres données demeurent des fixtures de démonstration. Voir [data-pipeline/README.md](data-pipeline/README.md). Pour reconstruire dist, exécuter npm run build ; il n'est pas versionné.

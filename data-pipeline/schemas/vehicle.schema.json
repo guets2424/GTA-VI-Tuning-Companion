@@ -1,0 +1,176 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Vehicle",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "base_model_id",
+    "is_standout",
+    "name",
+    "brand",
+    "class",
+    "register_price",
+    "sell_value",
+    "specialist_shop_id",
+    "base_stats",
+    "image_url",
+    "sources",
+    "confidence",
+    "needs_review"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "base_model_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "is_standout": {
+      "type": "boolean"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "brand": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "class": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "register_price": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "sell_value": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "specialist_shop_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "base_stats": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "speed",
+        "acceleration",
+        "handling",
+        "offroad",
+        "strength"
+      ],
+      "properties": {
+        "speed": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 10
+        },
+        "acceleration": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 10
+        },
+        "handling": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 10
+        },
+        "offroad": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 10
+        },
+        "strength": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 10
+        }
+      }
+    },
+    "image_url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri",
+      "pattern": "^https?://"
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https?://"
+      }
+    },
+    "confidence": {
+      "enum": [
+        "verified",
+        "partial",
+        "community"
+      ]
+    },
+    "needs_review": {
+      "type": "boolean"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "is_standout": {
+            "const": false
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "base_model_id": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  ]
+}

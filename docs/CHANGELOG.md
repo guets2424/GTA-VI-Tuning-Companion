@@ -11,3 +11,8 @@
 
 ## 0.1.0 — conception
 - Architecture, types et données de démonstration validés.
+
+## Préparation de 0.3.0 (branche data/vehicles-catalog)
+- Contrat Vehicle exact, retrait des véhicules de simulation du catalogue de production.
+- Pipeline CSV/JSON sans réseau, lot de 60 véhicules maximum, conflits non résolus à null et rapports avant approbation.
+- Aucun véhicule réel importé et aucune interface métier réalisée.

@@ -13,9 +13,20 @@ export interface DataSource { name: string; url?: string; checkedAt?: string; no
 export interface DataProvenance { status: DataStatus; gameVersion: string | null; sources: DataSource[] }
 export interface Dataset<T> { schemaVersion: number; dataVersion: string; updatedAt: string; items: T[] }
 export interface Vehicle {
-  id: ID; name: string; manufacturer: string; class: VehicleClass; drivetrain: Drivetrain;
-  purchasePrice: number | null; image?: string; baseStats: VehicleStats | null;
-  recommendedShopIds: ID[]; supportedCategories: PartCategory[]; tags: string[]; provenance: DataProvenance
+  id: string;
+  base_model_id: string | null;
+  is_standout: boolean;
+  name: string;
+  brand: string | null;
+  class: string | null;
+  register_price: number | null;
+  sell_value: number | null;
+  specialist_shop_id: string | null;
+  base_stats: Record<StatKey, number | null>;
+  image_url: string | null;
+  sources: string[];
+  confidence: 'verified' | 'partial' | 'community';
+  needs_review: boolean;
 }
 export interface MapPosition { x: number; y: number; z?: number }
 export interface ModShop { id: ID; name: string; region: string; district?: string; specialties: ShopSpecialty[]; supportedCategories: PartCategory[]; position: MapPosition | null; image?: string; unlockCondition?: string; provenance: DataProvenance }

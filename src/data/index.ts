@@ -5,7 +5,7 @@ import presets from './build_presets.json';
 import type { Dataset, Vehicle, ModShop, Part, BuildPreset } from '../types';
 // JSON literals use inferred string types; runtime validation is covered by dataset integrity tests.
 export const datasets = {
- vehicles: vehicles as Dataset<Vehicle>,
+ vehicles: vehicles as Vehicle[],
  shops: shops as Dataset<ModShop>,
  parts: parts as Dataset<Part>,
  presets: presets as Dataset<BuildPreset>,

@@ -1,0 +1,56 @@
+# Catalogue GTA VI — pipeline hors ligne (étape 3B)
+
+Le JSON de production est un tableau de fiches au schéma exact `schemas/vehicle.schema.json` et `src/types.ts`. Il commence vide, sans les statistiques fictives du prototype. Le fichier historique de simulation est conservé dans raw/vehicles-v0.2.0-demo.json : **ne pas l'importer**.
+
+## Sources
+- GTA Base FR : https://www.gtabase.com/fr/gta-6/vehicules/
+- MeowDB : https://meowdb.com/gta6/vehicles
+- OP.GG FR : https://op.gg/fr/gta6/vehicles
+- Game8 : https://game8.co/games/GTA-6/archives/637023
+- Exports communautaires autorisés.
+
+Pas de collecte automatisée ni de téléchargement d'images. N'ajouter aux dossiers raw que des observations dont la réutilisation est autorisée. Le dépôt est public : ne pas y déposer de données privées ou d'exports non autorisés.
+
+## Entrée
+Python 3.10+ sans dépendance. Utiliser un tableau JSON ou CSV UTF-8 (virgule, tabulation ou point-virgule). Le modèle CSV est dans raw/template.csv. Les observations sont lues et fusionnées dans des lots de **60 véhicules distincts maximum** (plusieurs observations par véhicule sont possibles ; un dernier lot plus petit est accepté). Déterminer explicitement si une entrée est Standout. Donner un id explicite stable pour les variantes et un base_model_id seulement quand le lien est établi. Pour un modèle de base avec marque et nom, un slug déterministe est généré ; en cas d'alias, renseigner le même id et harmoniser le nom sur la base de preuves. Aucun rapprochement flou ni héritage des stats du parent.
+
+- source_kind = reference (source de référence) ou community (source communautaire).
+- source_url (une page réelle par observation) ou sources (tableau JSON).
+- register_price et sell_value : entiers, sans symbole de devise ni virgule ambiguë. Ne pas confondre prix d'achat et prix d'enregistrement.
+- stats de 0 à 10 ; pas de conversion d'une autre unité sans preuve.
+- image_url : URL réelle HTTP(S) provenant de l'observation, jamais devinée.
+- specialist_shop_id : identifiant canonique documenté ; si inconnu, laisser vide.
+- Les champs inconnus peuvent être omis ou vides. Les champs d'identité obligatoires doivent être établis avant import. Une ligne ambiguë est bloquée plutôt que complétée par supposition.
+- Les champs contradictoires deviennent null dans la fusion ; les candidats et sources sont conservés dans le rapport. Pas de priorité automatique entre sites.
+- confidence : partial par défaut pour les références, community si exclusivement communautaire. verified est réservé à une vérification humaine documentée. Toute valeur manquante déclenche needs_review (parent null normal pour un modèle de base). Le lien vers un parent futur est signalé.
+- Les duplications inter-lots bloquent l'intégration : consolider les observations et faire une correction explicitement revue plutôt que remplacer silencieusement.
+
+## Préparer puis appliquer
+Depuis la racine du dépôt :
+
+```bash
+python data-pipeline/scripts/catalog.py prepare 001 data-pipeline/raw/gtabase/lot_001.csv
+python data-pipeline/scripts/catalog.py validate
+```
+
+Le lot ne modifie pas le catalogue avant approbation. Il produit :
+- batches/lot_001.json — JSON conforme au catalogue.
+- reports/lot_001_report.md — volumes, doublons fusionnés, conflits, valeurs absentes et images absentes.
+- reports/lot_001_conflicts.json — valeurs contradictoires et sources.
+- reports/lot_001_evidence.json — observations normalisées et liens de provenance.
+
+Relire les rapports ; si le lot est accepté, exécuter :
+
+```bash
+python data-pipeline/scripts/catalog.py apply 001 --approved
+python data-pipeline/scripts/catalog.py validate
+npm test
+npm run build
+```
+
+Le pipeline refuse de remplacer un lot existant ou une fiche déjà présente. Committer un lot validé à la fois sur data/vehicles-catalog (sources autorisées uniquement). Le contrôle humain des URL, de la licence et de la sémantique des valeurs reste nécessaire ; la validation syntaxique ne prétend pas vérifier le contenu des sites.
+
+## Tests
+```bash
+python -m unittest discover -s data-pipeline/scripts -p "test_*.py"
+```
