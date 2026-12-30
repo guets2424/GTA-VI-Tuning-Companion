@@ -1,0 +1,98 @@
+[
+  {
+    "id": "stanier",
+    "name": "’55 Vapid Stanier",
+    "reason": "Classification Standout non établie dans les sources consultées ; booléen obligatoire.",
+    "source_url": "https://leonidabay.com/en/vehicles/stanier"
+  },
+  {
+    "id": "buggy67",
+    "name": "’67 Vapid Dominator Buggy",
+    "reason": "Classification Standout non établie dans les sources consultées ; booléen obligatoire.",
+    "source_url": "https://leonidabay.com/en/vehicles/buggy67"
+  },
+  {
+    "id": "cheetah95",
+    "name": "’95 Grotti Cheetah",
+    "reason": "Classification Standout non établie dans les sources consultées ; booléen obligatoire.",
+    "source_url": "https://leonidabay.com/en/vehicles/cheetah95"
+  },
+  {
+    "id": "airboat",
+    "name": "Airboat (Grassrivers)",
+    "reason": "Classification Standout non établie dans les sources consultées ; booléen obligatoire.",
+    "source_url": "https://leonidabay.com/en/vehicles/airboat"
+  },
+  {
+    "id": "airboat-09",
+    "name": "Airboat 09",
+    "reason": "Classification Standout non établie dans les sources consultées ; booléen obligatoire.",
+    "source_url": "https://leonidabay.com/en/vehicles/airboat-09"
+  },
+  {
+    "id": "airboat-09-police",
+    "name": "Airboat 09 (police)",
+    "reason": "Classification Standout non établie dans les sources consultées ; booléen obligatoire.",
+    "source_url": "https://leonidabay.com/en/vehicles/airboat-09-police"
+  },
+  {
+    "id": "airport-bus",
+    "name": "Airport Bus",
+    "reason": "Classification Standout non établie dans les sources consultées ; booléen obligatoire.",
+    "source_url": "https://leonidabay.com/en/vehicles/airport-bus"
+  },
+  {
+    "id": "allander-taxi",
+    "name": "Allander (taxi)",
+    "reason": "Classification Standout non établie dans les sources consultées ; booléen obligatoire.",
+    "source_url": "https://leonidabay.com/en/vehicles/allander-taxi"
+  },
+  {
+    "id": "ambergris-torlan",
+    "name": "Ambergris Torlan",
+    "reason": "Classification Standout non établie dans les sources consultées ; booléen obligatoire.",
+    "source_url": "https://leonidabay.com/en/vehicles/ambergris-torlan"
+  },
+  {
+    "id": "ambulance",
+    "name": "Ambulance",
+    "reason": "Classification Standout non établie dans les sources consultées ; booléen obligatoire.",
+    "source_url": "https://leonidabay.com/en/vehicles/ambulance"
+  },
+  {
+    "id": "ambulance-90s",
+    "name": "Ambulance '90s",
+    "reason": "Classification Standout non établie dans les sources consultées ; booléen obligatoire.",
+    "source_url": "https://leonidabay.com/en/vehicles/ambulance-90s"
+  },
+  {
+    "id": "aml-205",
+    "name": "AML 205",
+    "reason": "Classification Standout non établie dans les sources consultées ; booléen obligatoire.",
+    "source_url": "https://leonidabay.com/en/vehicles/aml-205"
+  },
+  {
+    "id": "aml-c2",
+    "name": "AML C2",
+    "reason": "Classification Standout non établie dans les sources consultées ; booléen obligatoire.",
+    "source_url": "https://leonidabay.com/en/vehicles/aml-c2"
+  },
+  {
+    "id": "ge-genesis",
+    "name": "Amloco",
+    "reason": "Classification Standout non établie dans les sources consultées ; booléen obligatoire.",
+    "source_url": "https://leonidabay.com/en/vehicles/ge-genesis"
+  },
+  {
+    "id": "axanthic-transgressor",
+    "name": "Axanthic Transgressor",
+    "reason": "Classification Standout non établie dans les sources consultées ; booléen obligatoire.",
+    "source_url": "https://leonidabay.com/en/vehicles/axanthic-transgressor"
+  },
+  {
+    "id": "beer-buggy-bandito",
+    "name": "Beer Buggy Bandito",
+    "reason": "Classification Standout non établie dans les sources consultées ; booléen obligatoire.",
+    "source_url": "https://leonidabay.com/en/vehicles/beer-buggy-bandito"
+  }
+]
