@@ -1,0 +1,417 @@
+[
+  {
+    "slug": "stanier",
+    "origin": null,
+    "brand": null,
+    "error": false
+  },
+  {
+    "slug": "buggy67",
+    "origin": null,
+    "brand": null,
+    "error": false
+  },
+  {
+    "slug": "cheetah95",
+    "origin": null,
+    "brand": null,
+    "error": false
+  },
+  {
+    "slug": "8f-drafter",
+    "origin": "Returns from earlier games",
+    "brand": "Obey",
+    "desc": "The Obey 8F Drafter is a sports car built by Obey in GTA 6. Its design takes after the real-world 2018 Audi RS5 Coupe. It shows up mostly around Bayside, Gellhorn International Raceway, Little Cuba. Registering it costs 18,650 dollars.",
+    "price": "Registration: 18,650 dollars · Resale: 5,555 dollars",
+    "error": false
+  },
+  {
+    "slug": "015a",
+    "origin": "New in GTA VI",
+    "brand": "Bottcher",
+    "desc": "The Bottcher 015A is a fixed-wing aircraft built by Bottcher in GTA 6. It shows up mostly around VC International Airport, Goose Key. It cannot be registered as your own.",
+    "error": false
+  },
+  {
+    "slug": "020",
+    "origin": "Returns from earlier games",
+    "brand": "Bottcher",
+    "desc": "The Bottcher 020 is a fixed-wing aircraft built by Bottcher in GTA 6. Its design takes after the real-world Boeing 747-400, 747-8I. It shows up mostly around VC International Airport. It cannot be registered as your own.",
+    "error": false
+  },
+  {
+    "slug": "300-h",
+    "origin": "Returns from earlier games",
+    "brand": "Western Company / Lapwing",
+    "desc": "The 300-H is a fixed-wing aircraft built by Lapwing in GTA 6. It shows up mostly around Mariana County. It cannot be registered as your own.",
+    "error": false
+  },
+  {
+    "slug": "500",
+    "origin": "New in GTA VI",
+    "brand": "Blade",
+    "desc": "The Blade 500 is a boat built by Blade in GTA 6. Its design takes after the real-world Skater 388. It shows up mostly around Port Vice City, Peacock Bay, Vice City. It cannot be registered as your own.",
+    "error": false
+  },
+  {
+    "slug": "700-gt",
+    "origin": "New in GTA VI",
+    "brand": "Speeder",
+    "desc": "The Speeder 700 GT is a boat built by Speeder in GTA 6. Its design takes after the real-world Frauscher 1017 GT. It shows up mostly around Peacock Bay. It cannot be registered as your own.",
+    "error": false
+  },
+  {
+    "slug": "acid-youga",
+    "origin": "One-off version",
+    "brand": "Bravado",
+    "desc": "The Acid Youga is a van built by Bravado in GTA 6. Its design takes after the real-world Dodge Ram Van (2nd Gen). It is a one-off version of the Youga XL '79 from the Fine Art set.",
+    "error": false
+  },
+  {
+    "slug": "aerobike",
+    "origin": "Returns from earlier games",
+    "brand": "Endurex",
+    "desc": "The Endurex Aerobike is a light mobility vehicle built by Endurex in GTA 6. Its design takes after the real-world Pinarello Dogma. It shows up mostly around Downtown, Vice Beach, Port Vice City. It cannot be registered as your own.",
+    "error": false
+  },
+  {
+    "slug": "ahol-blista",
+    "origin": "One-off version",
+    "brand": "Dinka",
+    "desc": "The Ahol Blista is a muscle car or coupe built by Dinka in GTA 6. Its design takes after the real-world Honda CRX 1st Gen. It is a one-off version of the Blista '85 from the Fine Art set.",
+    "error": false
+  },
+  {
+    "slug": "airboat",
+    "origin": null,
+    "brand": null,
+    "error": false
+  },
+  {
+    "slug": "airboat-09",
+    "origin": null,
+    "brand": null,
+    "error": true
+  },
+  {
+    "slug": "airboat-09-police",
+    "origin": null,
+    "brand": null,
+    "error": true
+  },
+  {
+    "slug": "airport-bus",
+    "origin": null,
+    "brand": null,
+    "error": true
+  },
+  {
+    "slug": "airtug",
+    "origin": "Returns from earlier games",
+    "brand": "HVY",
+    "desc": "The HVY Airtug is a work vehicle built by HVY in GTA 6. Its design takes after the real-world Clark CT30. It shows up mostly around VC International Airport. It cannot be registered as your own.",
+    "error": false
+  },
+  {
+    "slug": "akane",
+    "origin": "New in GTA VI",
+    "brand": "Declasse",
+    "desc": "The Declasse Akane is a compact built by Declasse in GTA 6. Its design takes after the real-world Chevrolet Sonic. It shows up mostly around Capri, Southside, Hamlet. Registering it costs 5,250 dollars.",
+    "price": "Registration: 5,250 dollars · Resale: 1,595 dollars",
+    "error": false
+  },
+  {
+    "slug": "aleutian",
+    "origin": "Returns from earlier games",
+    "brand": "Vapid",
+    "price": "Registration: 8,150 dollars · Resale: 2,420 dollars",
+    "error": false
+  },
+  {
+    "slug": "allander",
+    "origin": "New in GTA VI",
+    "brand": "Karin",
+    "price": "Registration: 2,650 dollars · Resale: 450 dollars",
+    "error": false
+  },
+  {
+    "slug": "allander-taxi",
+    "origin": null,
+    "brand": null,
+    "error": true
+  },
+  {
+    "slug": "allegiance-dorado",
+    "origin": "One-off version",
+    "brand": "Bravado",
+    "desc": "The Allegiance Dorado is an SUV built by Bravado in GTA 6. Its design takes after the real-world 1st generation Dodge Durango. It is a one-off version of the Dorado from the Patriot set.",
+    "error": false
+  },
+  {
+    "slug": "alpha-bison",
+    "origin": "One-off version",
+    "brand": "Bravado",
+    "desc": "The Alpha Bison is a pickup or off-roader built by Bravado in GTA 6. Its design takes after the real-world Ram 1500 (DT). It is a one-off version of the Bison 1800 from the Law & Order set.",
+    "error": false
+  },
+  {
+    "slug": "alvino-v1",
+    "origin": "New in GTA VI",
+    "brand": "Principe",
+    "desc": "The Principe Alvino V1 is a motorcycle built by Principe in GTA 6. Its design takes after the real-world Ducati Panigale V2 Sport Bike. It shows up mostly around Gellhorn International Raceway. Registering it costs 9,150 dollars.",
+    "price": "Registration: 9,150 dollars · Resale: 2,695 dollars",
+    "error": false
+  },
+  {
+    "slug": "ambergris-torlan",
+    "origin": null,
+    "brand": null,
+    "error": true
+  },
+  {
+    "slug": "ambulance",
+    "origin": null,
+    "brand": null,
+    "error": true
+  },
+  {
+    "slug": "ambulance-90s",
+    "origin": null,
+    "brand": null,
+    "error": true
+  },
+  {
+    "slug": "aml-205",
+    "origin": null,
+    "brand": null,
+    "error": true
+  },
+  {
+    "slug": "aml-c2",
+    "origin": null,
+    "brand": null,
+    "error": false
+  },
+  {
+    "slug": "ge-genesis",
+    "origin": null,
+    "brand": null,
+    "error": false
+  },
+  {
+    "slug": "anarchist-dominator",
+    "origin": "One-off version",
+    "brand": "Vapid",
+    "desc": "The Anarchist Dominator is a muscle car or coupe built by Vapid in GTA 6. Its design takes after the real-world Ford Mustang (1st Gen). It is a one-off version of the Dominator '65 from the Ripped & Shredded set.",
+    "error": false
+  },
+  {
+    "slug": "andrew-nodes-thrax",
+    "origin": "One-off version",
+    "brand": "Truffade",
+    "desc": "The Andrew Node's Thrax is a sports car built by Truffade in GTA 6. Its design takes after the real-world Bugatti Divo, Italdesign Zerouno. It is a one-off version of the Thrax from the Ultra-Luxe set. Registering it costs 70,000 dollars.",
+    "price": "Registration: 70,000 dollars · Resale: 23,375 dollars",
+    "error": false
+  },
+  {
+    "slug": "animus",
+    "origin": "New in GTA VI",
+    "brand": "Obey",
+    "desc": "The Obey Animus is a sedan or wagon built by Obey in GTA 6. Its design takes after the real-world Audi A7 RS7 (2nd Gen). It shows up mostly around Balsero, Peacock Bay. Registering it costs 8,650 dollars.",
+    "price": "Registration: 8,650 dollars · Resale: 2,585 dollars",
+    "error": false
+  },
+  {
+    "slug": "apc",
+    "origin": "Returns from earlier games",
+    "brand": "HVY",
+    "error": false
+  },
+  {
+    "slug": "aphid",
+    "origin": "New in GTA VI",
+    "brand": "Bravado",
+    "desc": "The Bravado Aphid is a motorcycle built by Bravado in GTA 6. It shows up mostly around Thrillbilly Mud Club. Registering it costs 900 dollars.",
+    "price": "Registration: 900 dollars · Resale: 250 dollars",
+    "error": false
+  },
+  {
+    "slug": "apoc",
+    "origin": "Returns from earlier games",
+    "brand": "Übermacht",
+    "desc": "The Übermacht APOC is a sports car built by Übermacht in GTA 6. Its design takes after the real-world BMW M6 E63. It shows up mostly around Southside, Lummox County, Key Lento. Registering it costs 6,000 dollars.",
+    "price": "Registration: 6,000 dollars · Resale: 1,760 dollars",
+    "error": false
+  },
+  {
+    "slug": "apocalypse-stallion",
+    "origin": "One-off version",
+    "brand": "Classique",
+    "desc": "The Apocalypse Stallion is a muscle car or coupe built by Classique in GTA 6. Its design takes after the real-world 68 - '69 & '70 - '71 Oldsmobile Cutlass, '70 Plymouth Hemi Barracuda. It is a one-off version of the Stallion '68 from the Demolition Derby set.",
+    "error": false
+  },
+  {
+    "slug": "applesauce-bobcat",
+    "origin": "One-off version",
+    "brand": "Declasse",
+    "desc": "The Applesauce Bobcat is a muscle car or coupe built by Declasse in GTA 6. It is a one-off version of the Bobcat 500 '55 from the Retro set.",
+    "error": false
+  },
+  {
+    "slug": "arcturus-1993",
+    "origin": "New in GTA VI",
+    "brand": "Dundreary",
+    "desc": "The Dundreary Arcturus is a muscle car or coupe built by Dundreary in GTA 6. Its design takes after the real-world Lincoln Mark VIII. It shows up mostly around Watson Bay, Port Vice City. Registering it costs 3,250 dollars.",
+    "price": "Registration: 3,250 dollars · Resale: 990 dollars",
+    "error": false
+  },
+  {
+    "slug": "asterope-gz",
+    "origin": "Returns from earlier games",
+    "brand": "Karin",
+    "desc": "The Karin Asterope GZ is a sedan or wagon built by Karin in GTA 6. Its design takes after the real-world Toyota Camry (XV30). It shows up mostly around Little Cuba, Southside, Ambrosia. Registering it costs 1,650 dollars.",
+    "price": "Registration: 1,650 dollars · Resale: 495 dollars",
+    "error": false
+  },
+  {
+    "slug": "astron",
+    "origin": "Returns from earlier games",
+    "brand": "Pfister",
+    "price": "Registration: 15,500 dollars · Resale: 4,620 dollars",
+    "error": false
+  },
+  {
+    "slug": "atlantic-volatus",
+    "origin": "One-off version",
+    "brand": "Buckingham",
+    "desc": "The Atlantic Volatus is a helicopter built by Buckingham in GTA 6. Its design takes after the real-world Airbus Helicopters H160. It is a one-off version of the Volatus from the Ultra-Luxe set. It cannot be registered as your own.",
+    "error": false
+  },
+  {
+    "slug": "audacity-sanchez",
+    "origin": "One-off version",
+    "brand": "Maibatsu",
+    "desc": "The AudaCity Sanchez is a motorcycle built by Maibatsu in GTA 6. Its design takes after the real-world 2006-2009 Yamaha YZ450F, 2007 Kawasaki KX450F, Honda CRF450X. It is a one-off version of the Sanchez from the Leonida Man set.",
+    "error": false
+  },
+  {
+    "slug": "audacity-sandking",
+    "origin": "One-off version",
+    "brand": "Vapid",
+    "desc": "The AudaCity Sandking is a pickup or off-roader built by Vapid in GTA 6. Its design takes after the real-world Ford Super Duty (3rd Gen). It is a one-off version of the Sandking XL from the Leonida Man set. Registering it costs 4,400 dollars.",
+    "price": "Registration: 4,400 dollars · Resale: 11,385 dollars",
+    "error": false
+  },
+  {
+    "slug": "avalanche-supervolito",
+    "origin": "One-off version",
+    "brand": "Buckingham",
+    "desc": "The Avalanche Supervolito is a helicopter built by Buckingham in GTA 6. Its design takes after the real-world Eurocopter EC145. It is a one-off version of the SuperVolito from the Ultra-Luxe set. It cannot be registered as your own.",
+    "error": false
+  },
+  {
+    "slug": "avarus",
+    "origin": "Returns from earlier games",
+    "brand": "Liberty City Cycles",
+    "desc": "The Liberty City Cycles Avarus is a motorcycle built by LCC in GTA 6. Its design takes after the real-world Generica mostly-naked chopper. It shows up mostly around Ambrosia. Registering it costs 7,000 dollars.",
+    "price": "Registration: 7,000 dollars · Resale: 2,090 dollars",
+    "error": false
+  },
+  {
+    "slug": "axanthic-transgressor",
+    "origin": null,
+    "brand": null,
+    "error": true
+  },
+  {
+    "slug": "azalea-street-blazer",
+    "origin": "One-off version",
+    "brand": "Nagasaki",
+    "desc": "The Azalea Street Blazer is a motorcycle built by Nagasaki in GTA 6. Its design takes after the real-world Yamaha YFZ450. It is a one-off version of the Street Blazer from the Girlypop set.",
+    "error": false
+  },
+  {
+    "slug": "azure",
+    "origin": "New in GTA VI",
+    "brand": "Seashark",
+    "desc": "The Seashark Azure is a boat built by Seashark in GTA 6. Its design takes after the real-world Sea-Doo Spark. It shows up mostly around Key Lento, Downtown. It cannot be registered as your own.",
+    "error": false
+  },
+  {
+    "slug": "b3000-excavator",
+    "origin": "New in GTA VI",
+    "brand": "Brute",
+    "desc": "The Brute B3000 Excavator is a work vehicle built by Brute in GTA 6. Its design takes after the real-world Liebherr R954B HD-S and Samsung SE280LC-2. It shows up mostly around Waning Sands, Hamlet, Mariana County. It cannot be registered as your own.",
+    "error": false
+  },
+  {
+    "slug": "baggage-trailer",
+    "origin": "New in GTA VI",
+    "brand": null,
+    "error": false
+  },
+  {
+    "slug": "baller-st-d",
+    "origin": "Returns from earlier games",
+    "brand": "Gallivanter",
+    "price": "Registration: 27,600 dollars · Resale: 7,050 dollars",
+    "error": false
+  },
+  {
+    "slug": "bandito-77",
+    "origin": null,
+    "brand": "BF",
+    "desc": "The BF Bandito '77 is a pickup or off-roader built by BF in GTA 6. It shows up mostly around Hamlet, Port Gellhorn, Millport. Registering it costs 4,750 dollars.",
+    "price": "Registration: 4,750 dollars · Resale: 3,460 dollars",
+    "error": false
+  },
+  {
+    "slug": "bareback-cypher",
+    "origin": "One-off version",
+    "brand": "Übermacht",
+    "desc": "The Bareback Cypher is a muscle car or coupe built by Übermacht in GTA 6. Its design takes after the real-world BMW M2 (F87) with some design cues from the BMW M6 (F13) and BMW M8 (F92). It is a one-off version of the Cypher from the Street Racer set.",
+    "error": false
+  },
+  {
+    "slug": "battler-picador",
+    "origin": "One-off version",
+    "brand": "Declasse",
+    "desc": "The Battler Picador is a muscle car or coupe built by Declasse in GTA 6. Its design takes after the real-world Chevrolet El Camino. It is a one-off version of the Picador '72 from the Stock Car set.",
+    "error": false
+  },
+  {
+    "slug": "beach-candy-bobcat",
+    "origin": "One-off version",
+    "brand": "Declasse",
+    "desc": "The Beach Candy Bobcat is a pickup or off-roader built by Declasse in GTA 6. Its design takes after the real-world Fourth generation Chevrolet C/K. It is a one-off version of the Bobcat XL '84 from the Girlypop set. Registering it costs 2,150 dollars.",
+    "price": "Registration: 2,150 dollars · Resale: 2,145 dollars",
+    "error": false
+  },
+  {
+    "slug": "beast-chino",
+    "origin": "One-off version",
+    "brand": "Dundreary",
+    "desc": "The Beast Chino is a muscle car or coupe built by Dundreary in GTA 6. Its design takes after the real-world 1965 Lincoln Continental, 1965 Chrysler Imperial, 1970s Ford Thunderbird(s). It is a one-off version of the Chino '65 from the Retro set.",
+    "error": false
+  },
+  {
+    "slug": "beer-buggy-bandito",
+    "origin": null,
+    "brand": null,
+    "error": true
+  },
+  {
+    "slug": "beer-monster-marshall",
+    "origin": "One-off version",
+    "brand": "Vapid",
+    "desc": "The Beer Monster Marshall is a pickup or off-roader built by Vapid in GTA 6. Its design takes after the real-world Ford Super Duty (4th Gen). It is a one-off version of the Marshall from the Patriot set. It cannot be registered as your own.",
+    "error": false
+  },
+  {
+    "slug": "beer-nuts-yosemite",
+    "origin": "One-off version",
+    "brand": "Declasse",
+    "desc": "The Beer Nuts Yosemite is a pickup or off-roader built by Declasse in GTA 6. Its design takes after the real-world Chevrolet Silverado (1st Gen). It is a one-off version of the Yosemite 1500 from the Leonida Man set.",
+    "error": false
+  }
+]
