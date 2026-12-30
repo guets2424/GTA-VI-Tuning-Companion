@@ -29,3 +29,8 @@ Aucune entrée de production n'a été importée. Lot 001 préparé à partir de
 - Six des 16 fiches en attente obtiennent une correspondance unique : Stanier, Dominator Buggy, Cheetah, Airport Bus, AML 205 et AML C2. Cheetah est un candidat solide au modèle de base ; la Stanier est listée mais le compendium la marque « held back » (pack). Rien ne prouve automatiquement le statut Standout des quatre autres.
 - Divergences de constructeur à contrôler : 300-H, APC, Avarus. Aucun remplacement automatique ; aucune nouvelle stat de performance, aucun prix ou atelier provenant des tables examinées.
 - Rapport : [lot_001_nothgm_crosscheck.json](lot_001_nothgm_crosscheck.json). Les 44 fiches précédemment préparées et les 16 en attente restent inchangées en attendant la revue. Aucun déploiement.
+
+## Open GTA 6 Map — ateliers (30 décembre 2026)
+
+- 14 ateliers extraits de fbritoferreira/gta6 (CC BY 4.0, données originales), tous avec spécialité et position dans le jeu. Deux localités manquantes ; deux restrictions Ultimate annoncées. Fiches communautaires à valider.
+- [Rapport ateliers et offres](shop_lot_001_report.md) et [lot ateliers](../batches/shop_lot_001.json). Les 14 ateliers et 17 pièces de démonstration de la PWA restent inchangés avant migration et validation. Pas de tarifs ni d'effets inventés. Aucun déploiement.
