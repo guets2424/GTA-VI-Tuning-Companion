@@ -1,0 +1,5 @@
+# Sources et fiabilité — v0.2.0
+
+Aucune donnée officielle du jeu n'a été importée. Les 5 véhicules, 14 ateliers et 17 pièces proviennent exclusivement du jeu de données de démonstration présenté à l'étape 1. Les noms de véhicules et de régions ne prouvent pas leur présence ou leurs attributs dans GTA VI. Les lieux, spécialités, coûts, statistiques, compatibilités et effets sont des exemples non vérifiés. Toutes les entrées concernées ont `provenance.status: "demo"`, une version de jeu inconnue, et aucune source.
+
+Les cinq presets sont des choix de conception internes, non des réglages officiels. Avant de distribuer une version utilisable pour le jeu, renseigner des sources pour chaque enregistrement, vérifier les ateliers, les prix et les compatibilités, puis mettre à jour le statut et la version des données. Les réglages initiaux désactivent l'utilisation d'estimations et de données de démonstration pour le futur moteur. 

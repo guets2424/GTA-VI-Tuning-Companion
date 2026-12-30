@@ -1,0 +1,526 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "0.1.0-demo",
+  "updatedAt": "2026-12-30",
+  "items": [
+    {
+      "id": "engine_stage_1",
+      "name": "Moteur Stage 1",
+      "description": "Optimisation moteur intermédiaire.",
+      "category": "engine",
+      "level": 1,
+      "price": 8000,
+      "statModifiers": {
+        "speed": 0.3,
+        "acceleration": 0.4
+      },
+      "availability": {
+        "shopIds": [
+          "shop_01",
+          "shop_02",
+          "shop_05"
+        ],
+        "specialties": [
+          "general",
+          "performance"
+        ]
+      },
+      "compatibility": {},
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "engine_stage_3",
+      "name": "Moteur Stage 3",
+      "description": "Préparation moteur haute performance.",
+      "category": "engine",
+      "level": 3,
+      "price": 24000,
+      "statModifiers": {
+        "speed": 0.8,
+        "acceleration": 1.1,
+        "strength": -0.2
+      },
+      "availability": {
+        "shopIds": [
+          "shop_02",
+          "shop_05",
+          "shop_12"
+        ],
+        "specialties": [
+          "performance",
+          "race",
+          "drag"
+        ]
+      },
+      "compatibility": {},
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "turbo_race",
+      "name": "Turbo compétition",
+      "description": "Augmentation de la puissance moteur.",
+      "category": "turbo",
+      "level": 3,
+      "price": 18000,
+      "statModifiers": {
+        "speed": 0.6,
+        "acceleration": 0.9
+      },
+      "availability": {
+        "shopIds": [
+          "shop_02",
+          "shop_05",
+          "shop_12"
+        ],
+        "specialties": [
+          "performance",
+          "drag"
+        ]
+      },
+      "compatibility": {
+        "requiredVehicleTags": [
+          "turbo_compatible"
+        ]
+      },
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "transmission_race",
+      "name": "Transmission compétition",
+      "description": "Rapports optimisés pour les performances.",
+      "category": "transmission",
+      "level": 3,
+      "price": 12000,
+      "statModifiers": {
+        "speed": 0.3,
+        "acceleration": 0.7
+      },
+      "availability": {
+        "shopIds": [
+          "shop_02",
+          "shop_05",
+          "shop_12"
+        ],
+        "specialties": [
+          "race",
+          "performance"
+        ]
+      },
+      "compatibility": {},
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "brakes_race",
+      "name": "Freins compétition",
+      "description": "Amélioration du freinage et du contrôle.",
+      "category": "brakes",
+      "level": 3,
+      "price": 9000,
+      "statModifiers": {
+        "handling": 0.7
+      },
+      "availability": {
+        "shopIds": [
+          "shop_02",
+          "shop_12"
+        ],
+        "specialties": [
+          "race"
+        ]
+      },
+      "compatibility": {},
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "suspension_race",
+      "name": "Suspension compétition",
+      "description": "Châssis abaissé pour les circuits.",
+      "category": "suspension",
+      "level": 3,
+      "price": 10000,
+      "statModifiers": {
+        "handling": 0.8,
+        "offroad": -0.7
+      },
+      "availability": {
+        "shopIds": [
+          "shop_02"
+        ],
+        "specialties": [
+          "race"
+        ]
+      },
+      "compatibility": {
+        "excludedVehicleTags": [
+          "heavy"
+        ]
+      },
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "suspension_offroad",
+      "name": "Suspension surélevée",
+      "description": "Débattement adapté aux terrains difficiles.",
+      "category": "suspension",
+      "level": 3,
+      "price": 11000,
+      "statModifiers": {
+        "offroad": 1.2,
+        "handling": -0.2,
+        "strength": 0.3
+      },
+      "availability": {
+        "shopIds": [
+          "shop_04",
+          "shop_10"
+        ],
+        "specialties": [
+          "offroad"
+        ]
+      },
+      "compatibility": {
+        "allowedClasses": [
+          "offroad",
+          "suv",
+          "utility"
+        ]
+      },
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "tires_race",
+      "name": "Pneus compétition",
+      "description": "Adhérence maximale sur asphalte.",
+      "category": "tires",
+      "level": 3,
+      "price": 7000,
+      "statModifiers": {
+        "handling": 0.9,
+        "acceleration": 0.2,
+        "offroad": -0.6
+      },
+      "availability": {
+        "shopIds": [
+          "shop_02",
+          "shop_12"
+        ],
+        "specialties": [
+          "race"
+        ]
+      },
+      "compatibility": {},
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "tires_drift",
+      "name": "Pneus drift",
+      "description": "Adhérence réduite pour faciliter la glisse.",
+      "category": "tires",
+      "level": 3,
+      "price": 6500,
+      "statModifiers": {
+        "handling": -0.3,
+        "offroad": -0.2
+      },
+      "availability": {
+        "shopIds": [
+          "shop_03",
+          "shop_13"
+        ],
+        "specialties": [
+          "drift"
+        ]
+      },
+      "compatibility": {
+        "allowedDrivetrains": [
+          "RWD"
+        ]
+      },
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      },
+      "objectiveBonuses": {
+        "drift": 2.5
+      }
+    },
+    {
+      "id": "tires_offroad",
+      "name": "Pneus tout-terrain",
+      "description": "Traction améliorée hors asphalte.",
+      "category": "tires",
+      "level": 3,
+      "price": 7500,
+      "statModifiers": {
+        "offroad": 1.1,
+        "speed": -0.2
+      },
+      "availability": {
+        "shopIds": [
+          "shop_04",
+          "shop_10"
+        ],
+        "specialties": [
+          "offroad"
+        ]
+      },
+      "compatibility": {},
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "differential_drift",
+      "name": "Différentiel drift",
+      "description": "Réglage dédié au maintien de la glisse.",
+      "category": "differential",
+      "level": 3,
+      "price": 8500,
+      "statModifiers": {
+        "handling": 0.2
+      },
+      "availability": {
+        "shopIds": [
+          "shop_03",
+          "shop_13"
+        ],
+        "specialties": [
+          "drift"
+        ]
+      },
+      "compatibility": {
+        "allowedDrivetrains": [
+          "RWD"
+        ]
+      },
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      },
+      "objectiveBonuses": {
+        "drift": 2
+      }
+    },
+    {
+      "id": "differential_offroad",
+      "name": "Différentiel tout-terrain",
+      "description": "Motricité optimisée sur terrain meuble.",
+      "category": "differential",
+      "level": 3,
+      "price": 9500,
+      "statModifiers": {
+        "offroad": 0.8,
+        "acceleration": 0.2
+      },
+      "availability": {
+        "shopIds": [
+          "shop_04",
+          "shop_10"
+        ],
+        "specialties": [
+          "offroad"
+        ]
+      },
+      "compatibility": {
+        "allowedDrivetrains": [
+          "AWD",
+          "4WD"
+        ]
+      },
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "armor_heavy",
+      "name": "Blindage renforcé",
+      "description": "Protection accrue au détriment du poids.",
+      "category": "armor",
+      "level": 3,
+      "price": 28000,
+      "statModifiers": {
+        "strength": 2.5,
+        "speed": -0.4,
+        "acceleration": -0.6,
+        "handling": -0.3
+      },
+      "availability": {
+        "shopIds": [
+          "shop_06",
+          "shop_14"
+        ],
+        "specialties": [
+          "armor"
+        ]
+      },
+      "compatibility": {
+        "requiredVehicleTags": [
+          "armor_compatible"
+        ],
+        "incompatiblePartIds": [
+          "weight_reduction_max"
+        ]
+      },
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "weight_reduction_max",
+      "name": "Allègement intégral",
+      "description": "Réduction du poids total du véhicule.",
+      "category": "weight_reduction",
+      "level": 3,
+      "price": 16000,
+      "statModifiers": {
+        "acceleration": 0.7,
+        "handling": 0.4,
+        "strength": -0.5
+      },
+      "availability": {
+        "shopIds": [
+          "shop_02",
+          "shop_05"
+        ],
+        "specialties": [
+          "race",
+          "drag"
+        ]
+      },
+      "compatibility": {
+        "incompatiblePartIds": [
+          "armor_heavy"
+        ],
+        "excludedVehicleTags": [
+          "heavy"
+        ]
+      },
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "aero_race",
+      "name": "Kit aérodynamique",
+      "description": "Appui aérodynamique renforcé.",
+      "category": "aerodynamics",
+      "level": 3,
+      "price": 12000,
+      "statModifiers": {
+        "handling": 0.6,
+        "speed": -0.1
+      },
+      "availability": {
+        "shopIds": [
+          "shop_02",
+          "shop_12"
+        ],
+        "specialties": [
+          "race"
+        ]
+      },
+      "compatibility": {},
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "exhaust_sport",
+      "name": "Échappement sport",
+      "description": "Ligne d’échappement optimisée.",
+      "category": "exhaust",
+      "level": 2,
+      "price": 4500,
+      "statModifiers": {
+        "speed": 0.1,
+        "acceleration": 0.2
+      },
+      "availability": {
+        "shopIds": [
+          "shop_01",
+          "shop_07",
+          "shop_08"
+        ],
+        "specialties": [
+          "general",
+          "cosmetic"
+        ]
+      },
+      "compatibility": {},
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    },
+    {
+      "id": "paint_custom",
+      "name": "Peinture personnalisée",
+      "description": "Personnalisation visuelle sans effet mécanique.",
+      "category": "cosmetic",
+      "level": 1,
+      "price": 2500,
+      "statModifiers": {},
+      "availability": {
+        "shopIds": [
+          "shop_01",
+          "shop_07",
+          "shop_13"
+        ],
+        "specialties": [
+          "cosmetic"
+        ]
+      },
+      "compatibility": {},
+      "provenance": {
+        "status": "demo",
+        "gameVersion": null,
+        "sources": []
+      }
+    }
+  ]
+}

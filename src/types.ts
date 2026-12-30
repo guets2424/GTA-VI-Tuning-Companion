@@ -1,0 +1,36 @@
+export type ID = string;
+export type StatKey = 'speed' | 'acceleration' | 'handling' | 'offroad' | 'strength';
+export type VehicleStats = Record<StatKey, number>;
+export type StatModifiers = Partial<VehicleStats>;
+export type VehicleClass = 'super' | 'sports' | 'sports_classic' | 'muscle' | 'coupe' | 'sedan' | 'compact' | 'suv' | 'offroad' | 'motorcycle' | 'van' | 'utility' | 'commercial' | 'industrial' | 'emergency' | 'special';
+export type Drivetrain = 'FWD' | 'RWD' | 'AWD' | '4WD' | 'OTHER';
+export type ShopSpecialty = 'general' | 'performance' | 'race' | 'drift' | 'offroad' | 'drag' | 'armor' | 'cosmetic' | 'classic' | 'motorcycle';
+export type PartCategory = 'engine' | 'turbo' | 'transmission' | 'brakes' | 'suspension' | 'tires' | 'differential' | 'armor' | 'weight_reduction' | 'aerodynamics' | 'exhaust' | 'cosmetic';
+export type BuildObjective = 'race' | 'drift' | 'offroad' | 'drag' | 'armored';
+export type BuildMode = 'free' | 'guided';
+export type DataStatus = 'verified' | 'estimated' | 'unverified' | 'demo';
+export interface DataSource { name: string; url?: string; checkedAt?: string; note?: string }
+export interface DataProvenance { status: DataStatus; gameVersion: string | null; sources: DataSource[] }
+export interface Dataset<T> { schemaVersion: number; dataVersion: string; updatedAt: string; items: T[] }
+export interface Vehicle {
+  id: ID; name: string; manufacturer: string; class: VehicleClass; drivetrain: Drivetrain;
+  purchasePrice: number | null; image?: string; baseStats: VehicleStats | null;
+  recommendedShopIds: ID[]; supportedCategories: PartCategory[]; tags: string[]; provenance: DataProvenance
+}
+export interface MapPosition { x: number; y: number; z?: number }
+export interface ModShop { id: ID; name: string; region: string; district?: string; specialties: ShopSpecialty[]; supportedCategories: PartCategory[]; position: MapPosition | null; image?: string; unlockCondition?: string; provenance: DataProvenance }
+export interface PartCompatibility { allowedVehicleIds?: ID[]; excludedVehicleIds?: ID[]; allowedClasses?: VehicleClass[]; allowedDrivetrains?: Drivetrain[]; requiredVehicleTags?: string[]; excludedVehicleTags?: string[]; requiredPartIds?: ID[]; incompatiblePartIds?: ID[] }
+export interface PartAvailability { shopIds: ID[]; specialties: ShopSpecialty[] }
+export interface Part { id: ID; name: string; description: string; category: PartCategory; level: number; price: number | null; statModifiers: StatModifiers | null; objectiveBonuses?: Partial<Record<BuildObjective, number>>; availability: PartAvailability; compatibility: PartCompatibility; unlockCondition?: string; image?: string; provenance: DataProvenance }
+export interface BuildPreset { id: ID; name: string; description: string; objective: BuildObjective; icon: string; statWeights: VehicleStats; objectiveBonusWeight: number; preferredCategories: PartCategory[]; requiredCategories: PartCategory[]; excludedCategories: PartCategory[]; minimumStats?: StatModifiers }
+export type PartSelection = Partial<Record<PartCategory, ID>>;
+export interface OptimizationOptions { budget: number | null; includePurchasePrice: boolean; availableShopIds?: ID[]; unlockedPartIds?: ID[]; allowEstimatedData: boolean; allowDemoData: boolean }
+export interface Build { id: ID; name: string; vehicleId: ID; mode: BuildMode; objective: BuildObjective | null; selectedParts: PartSelection; alreadyOwned: boolean; createdAt: string; updatedAt: string; dataVersion: string }
+export interface StatsComparison { base: VehicleStats; modified: VehicleStats; delta: VehicleStats }
+export interface BuildCost { purchase: number | null; preparation: number | null; total: number | null; remaining: number | null }
+export interface OptimizationResult { selectedParts: PartSelection; stats: StatsComparison; cost: BuildCost; score: number; optimality: 'exact' | 'approximate'; warnings: string[] }
+export interface RoadmapStep { id: ID; order: number; shopId: ID; partIds: ID[]; subtotal: number | null }
+export interface Roadmap { buildId: ID; steps: RoadmapStep[]; completedPartIds: ID[]; totalVisits: number; unassignedPartIds: ID[] }
+export interface GarageState { schemaVersion: number; builds: Build[]; activeBuildId: ID | null; roadmaps: Record<ID, Roadmap>; updatedAt: string }
+export interface AppSettings { language: 'fr' | 'en'; theme: 'dark' | 'oled'; allowEstimatedData: boolean; allowDemoData: boolean }
+export type AppTab = 'vehicles' | 'configurator' | 'shops' | 'garage';

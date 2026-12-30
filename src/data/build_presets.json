@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "0.1.0",
+  "updatedAt": "2026-12-30",
+  "items": [
+    {
+      "id": "preset_race",
+      "name": "Course",
+      "description": "Équilibre entre vitesse, accélération et tenue de route.",
+      "objective": "race",
+      "icon": "flag",
+      "statWeights": {
+        "speed": 30,
+        "acceleration": 30,
+        "handling": 35,
+        "offroad": 0,
+        "strength": 5
+      },
+      "objectiveBonusWeight": 10,
+      "preferredCategories": [
+        "engine",
+        "turbo",
+        "transmission",
+        "brakes",
+        "suspension",
+        "tires",
+        "weight_reduction",
+        "aerodynamics"
+      ],
+      "requiredCategories": [],
+      "excludedCategories": [
+        "cosmetic"
+      ]
+    },
+    {
+      "id": "preset_drift",
+      "name": "Drift",
+      "description": "Préparation orientée glisse et contrôle des dérapages.",
+      "objective": "drift",
+      "icon": "rotate-ccw",
+      "statWeights": {
+        "speed": 10,
+        "acceleration": 35,
+        "handling": 45,
+        "offroad": 0,
+        "strength": 10
+      },
+      "objectiveBonusWeight": 25,
+      "preferredCategories": [
+        "differential",
+        "tires",
+        "suspension",
+        "engine",
+        "transmission"
+      ],
+      "requiredCategories": [
+        "tires",
+        "differential"
+      ],
+      "excludedCategories": [
+        "cosmetic",
+        "armor"
+      ]
+    },
+    {
+      "id": "preset_offroad",
+      "name": "Tout-Terrain",
+      "description": "Motricité, franchissement et robustesse.",
+      "objective": "offroad",
+      "icon": "mountain",
+      "statWeights": {
+        "speed": 5,
+        "acceleration": 15,
+        "handling": 15,
+        "offroad": 50,
+        "strength": 15
+      },
+      "objectiveBonusWeight": 15,
+      "preferredCategories": [
+        "suspension",
+        "tires",
+        "differential",
+        "transmission",
+        "armor"
+      ],
+      "requiredCategories": [
+        "tires"
+      ],
+      "excludedCategories": [
+        "cosmetic"
+      ]
+    },
+    {
+      "id": "preset_drag",
+      "name": "Drag / Vitesse",
+      "description": "Accélération maximale et vitesse de pointe.",
+      "objective": "drag",
+      "icon": "gauge",
+      "statWeights": {
+        "speed": 50,
+        "acceleration": 45,
+        "handling": 5,
+        "offroad": 0,
+        "strength": 0
+      },
+      "objectiveBonusWeight": 15,
+      "preferredCategories": [
+        "engine",
+        "turbo",
+        "transmission",
+        "tires",
+        "weight_reduction",
+        "exhaust"
+      ],
+      "requiredCategories": [],
+      "excludedCategories": [
+        "cosmetic",
+        "armor"
+      ]
+    },
+    {
+      "id": "preset_armored",
+      "name": "Blindé / Braquage",
+      "description": "Protection maximale et capacité de fuite.",
+      "objective": "armored",
+      "icon": "shield",
+      "statWeights": {
+        "speed": 10,
+        "acceleration": 15,
+        "handling": 15,
+        "offroad": 10,
+        "strength": 50
+      },
+      "objectiveBonusWeight": 15,
+      "preferredCategories": [
+        "armor",
+        "brakes",
+        "tires",
+        "engine",
+        "transmission"
+      ],
+      "requiredCategories": [
+        "armor"
+      ],
+      "excludedCategories": [
+        "weight_reduction",
+        "cosmetic"
+      ]
+    }
+  ]
+}

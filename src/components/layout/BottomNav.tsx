@@ -1,0 +1,6 @@
+import {CarFront,Wrench,MapPin,Warehouse} from 'lucide-react';
+import type {AppTab} from '../../types';
+const tabs=[{id:'vehicles',label:'Véhicules',icon:CarFront},{id:'configurator',label:'Atelier',icon:Wrench},{id:'shops',label:'Ateliers',icon:MapPin},{id:'garage',label:'Garage',icon:Warehouse}] as const;
+export default function BottomNav({activeTab,onTabChange}:{activeTab:AppTab;onTabChange:(tab:AppTab)=>void}){
+ return <nav aria-label="Navigation principale" className="fixed inset-x-0 bottom-0 z-50 border-t border-app-border bg-app-bg safe-bottom safe-horizontal"><div className="mx-auto grid max-w-5xl grid-cols-4 h-[var(--nav-height)]">{tabs.map(({id,label,icon:Icon})=>{const active=activeTab===id;return <button key={id} type="button" onClick={()=>onTabChange(id)} aria-current={active?'page':undefined} className={`relative flex min-h-11 flex-col items-center justify-center gap-1 transition-colors ${active?'text-accent bg-app-surface':'text-app-muted hover:text-app-text'}`}>{active&&<span className="absolute top-0 h-0.5 w-7 rounded-full bg-accent" aria-hidden="true"/>}<Icon size={23} strokeWidth={active?2.2:1.7} aria-hidden="true"/><span className="text-xs font-medium">{label}</span></button>})}</div></nav>;
+}
