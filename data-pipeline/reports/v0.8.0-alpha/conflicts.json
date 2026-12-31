@@ -1,0 +1,44 @@
+[
+  {
+    "vehicle_id": "gauntlet-custom-1969",
+    "field": "speed",
+    "previous": 5.3,
+    "source_value": 5.4,
+    "source": "https://leonidaracing.com/cars/vehicles/bravado-gauntlet-classic/"
+  },
+  {
+    "vehicle_id": "gauntlet-custom-1969",
+    "field": "handling",
+    "previous": 3.5,
+    "source_value": 3.6,
+    "source": "https://leonidaracing.com/cars/vehicles/bravado-gauntlet-classic/"
+  },
+  {
+    "vehicle_id": "gauntlet-custom-1969",
+    "field": "offroad",
+    "previous": 4.5,
+    "source_value": 3.4,
+    "source": "https://leonidaracing.com/cars/vehicles/bravado-gauntlet-classic/"
+  },
+  {
+    "vehicle_id": "darkling-dominator",
+    "field": "base_model_id",
+    "previous": "dominator-asp",
+    "source_value": "dominator",
+    "source": "https://leonidaracing.com/cars/"
+  },
+  {
+    "vehicle_id": "kinetic-dominator",
+    "field": "base_model_id",
+    "previous": "dominator-asp",
+    "source_value": "dominator",
+    "source": "https://leonidaracing.com/cars/"
+  },
+  {
+    "vehicle_id": "peppermint-stanier",
+    "field": "base_model_id",
+    "previous": "stanier-g2",
+    "source_value": "stanier-1998",
+    "source": "https://leonidaracing.com/cars/"
+  }
+]

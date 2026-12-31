@@ -6,3 +6,7 @@ Les cinq presets sont des choix de conception internes, non des réglages offici
 
 ## Catalogue de production — étape 3B
 Sources annoncées à recouper : GTA Base FR, MeowDB, OP.GG FR, Game8 et exports communautaires. Aucun véhicule de production n'a encore été importé. Toute réutilisation doit être autorisée ; les anciens exemples ne sont pas des preuves. Voir data-pipeline/README.md pour les règles d'attribution.
+
+## v0.8.0-alpha
+- Leonida Racing, catalogue et fiches individuelles : https://leonidaracing.com/cars/ ; mesures stock et entièrement préparé explicitement en jeu, date/version par fiche inconnues. Relations Standout issues de la correspondance explicite du catalogue. Licence : https://leonidaracing.com/terms/ (CC BY 4.0).
+- Leonida Racing, étude : https://leonidaracing.com/labs/tuning-study/ ; PS5 Pro, mode histoire, 8–10 décembre 2026 ; versions 01.003.000 / 01.003.001, version par ligne inconnue. Prix et effets séparés, contextes distincts, atelier inconnu sauf Drift Setup. Ne pas extrapoler aux autres modèles.

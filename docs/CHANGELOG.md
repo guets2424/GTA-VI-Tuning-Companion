@@ -48,3 +48,9 @@
 - 54 références générales de menu, dont 53 prix minimaux indicatifs séparés des offres.
 - Kerosene : 245 modèles rapprochés, 1 939 liens entre noms déjà référencés et identifiants de préréglages sur 133 modèles (build 1.0.2.1).
 - Comparaison de trois budgets, filtrage des pistes indicatives abordables. Aucune estimation combinée.
+
+## 0.8.0-alpha — 2027-01-01
+- 594 fiches, 146 modèles rapprochés avec Leonida Racing, 98 nouveaux liens de parenté Standout et 3 conflits de parenté neutralisés.
+- 84 observations de tuning, 4 comparaisons kit/pièces, 11 mesures entièrement préparées ; données communautaires séparées des offres sélectionnables.
+- Comparateur de 3 modèles, classement indicatif par objectif et source de mesure, exclusion des doublons potentiels.
+- Aucun déploiement, aucune image réutilisée, aucun changement des clés de sauvegarde.

@@ -8,7 +8,9 @@ import market from './market_references.json';
 import technical from './technical_parts.json';
 import menu from './menu_references.json';
 import aliases from './identity_aliases.json';
-import type { Dataset, Vehicle, ModShop, Part, BuildPreset, ShopOffer, PerformanceEffect, TechnicalPart, MarketReference, MenuReference, IdentityAlias } from '../types';
+import racing from './racing_measurements.json';
+import study from './racing_study.json';
+import type { Dataset, Vehicle, ModShop, Part, BuildPreset, ShopOffer, PerformanceEffect, TechnicalPart, MarketReference, MenuReference, IdentityAlias, RacingMeasurement, RacingAttribution, RacingStudy } from '../types';
 // JSON literals use inferred string types; runtime validation is covered by dataset integrity tests.
 export const datasets = {
  vehicles: vehicles as Vehicle[],
@@ -21,4 +23,6 @@ export const datasets = {
  technical: technical as Dataset<TechnicalPart>,
  menu: menu as {schemaVersion:number;dataVersion:string;source:string;rights:string;items:MenuReference[]},
  aliases: aliases as IdentityAlias[],
+ racing: racing as RacingAttribution & {items:RacingMeasurement[]},
+ study: study as RacingStudy,
 };

@@ -3,7 +3,7 @@ import {datasets} from '../src/data';
 import {searchVehicles} from '../src/utils/catalogue';
 describe('Catalogue 0.3.0',()=>{
  it('validates identities and references',()=>{
-  expect(datasets.vehicles.length).toBe(593);
+  expect(datasets.vehicles.length).toBe(594);
   expect(new Set(datasets.vehicles.map(v=>v.id)).size).toBe(datasets.vehicles.length);
   expect(datasets.shops.items.length).toBe(14);
   for(const v of datasets.vehicles){
@@ -22,7 +22,7 @@ describe('Catalogue 0.3.0',()=>{
   expect(datasets.shops.items.every(x=>x.provenance.status!=='demo')).toBe(true);
  });
  it('searches and filters by class and variant',()=>{
-  const base=searchVehicles(datasets.vehicles,'','all','base');expect(base.length).toBe(311);
+  const base=searchVehicles(datasets.vehicles,'','all','base');expect(base.length).toBe(312);
   expect(searchVehicles(datasets.vehicles,'','all','standout').length).toBe(282);
   expect(searchVehicles(datasets.vehicles,'cheetah','all','all').length).toBeGreaterThan(0);
   expect(searchVehicles(datasets.vehicles,'zzzzzzzz','all','all')).toEqual([]);

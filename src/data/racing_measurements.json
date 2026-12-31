@@ -1,0 +1,3805 @@
+{
+  "attribution": "Data by Leonida Racing",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "terms_url": "https://leonidaracing.com/terms/",
+  "checked_at": "2027-01-01",
+  "items": [
+    {
+      "vehicle_id": "emerus",
+      "source_id": "progen-emerus",
+      "stock": {
+        "speed": 8.3,
+        "acceleration": 8.3,
+        "handling": 8.4,
+        "offroad": 3.4,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": 9.1,
+        "acceleration": 8.9,
+        "handling": 9.1,
+        "offroad": 1.8,
+        "strength": 3.0
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "euroform-automotive",
+      "source": "https://leonidaracing.com/cars/vehicles/progen-emerus/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "vitello",
+      "source_id": "pegassi-vitello",
+      "stock": {
+        "speed": 8.2,
+        "acceleration": 8.4,
+        "handling": 8.2,
+        "offroad": 3.8,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": 8.9,
+        "acceleration": 9.0,
+        "handling": 9.3,
+        "offroad": 2.0,
+        "strength": 3.0
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "euroform-automotive",
+      "source": "https://leonidaracing.com/cars/vehicles/pegassi-vitello/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "thrax",
+      "source_id": "truffade-thrax",
+      "stock": {
+        "speed": 8.7,
+        "acceleration": 8.6,
+        "handling": 7.5,
+        "offroad": 3.8,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": 9.3,
+        "acceleration": 9.1,
+        "handling": 8.2,
+        "offroad": 2.0,
+        "strength": 3.0
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "euroform-automotive",
+      "source": "https://leonidaracing.com/cars/vehicles/truffade-thrax/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "furia",
+      "source_id": "piccia-furia",
+      "stock": {
+        "speed": 7.8,
+        "acceleration": 8.2,
+        "handling": 7.3,
+        "offroad": 3.6,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "euroform-automotive",
+      "source": "https://leonidaracing.com/cars/vehicles/piccia-furia/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "comet-s2",
+      "source_id": "pfister-comet-s2-cabrio",
+      "stock": {
+        "speed": 7.7,
+        "acceleration": 8.0,
+        "handling": 7.6,
+        "offroad": 3.6,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": 8.9,
+        "acceleration": 8.8,
+        "handling": 8.3,
+        "offroad": 1.8,
+        "strength": 3.0
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "euroform-automotive",
+      "source": "https://leonidaracing.com/cars/vehicles/pfister-comet-s2-cabrio/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "itali-rsx",
+      "source_id": "grotti-itali-rsx",
+      "stock": {
+        "speed": 7.5,
+        "acceleration": 8.1,
+        "handling": 7.0,
+        "offroad": 3.8,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": 8.9,
+        "acceleration": 9.0,
+        "handling": 8.1,
+        "offroad": 1.9,
+        "strength": 3.0
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "euroform-automotive",
+      "source": "https://leonidaracing.com/cars/vehicles/grotti-itali-rsx/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "zorrusso",
+      "source_id": "granforma-zorrusso",
+      "stock": {
+        "speed": 7.5,
+        "acceleration": 7.8,
+        "handling": 7.1,
+        "offroad": 3.8,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "euroform-automotive",
+      "source": "https://leonidaracing.com/cars/vehicles/granforma-zorrusso/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "tempesta",
+      "source_id": "pegassi-tempesta",
+      "stock": {
+        "speed": 7.6,
+        "acceleration": 7.8,
+        "handling": 6.9,
+        "offroad": 3.8,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "euroform-automotive",
+      "source": "https://leonidaracing.com/cars/vehicles/pegassi-tempesta/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "coquette-d10",
+      "source_id": "invetero-coquette-d10",
+      "stock": {
+        "speed": 7.0,
+        "acceleration": 7.5,
+        "handling": 6.5,
+        "offroad": 3.6,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": 8.5,
+        "acceleration": 8.5,
+        "handling": 7.4,
+        "offroad": 1.8,
+        "strength": 3.0
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "euroform-automotive",
+      "source": "https://leonidaracing.com/cars/vehicles/invetero-coquette-d10/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "gauntlet-hellfire",
+      "source_id": "bravado-gauntlet-hellfire",
+      "stock": {
+        "speed": 7.8,
+        "acceleration": 7.8,
+        "handling": 5.7,
+        "offroad": 3.6,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "capri-classic",
+      "source": "https://leonidaracing.com/cars/vehicles/bravado-gauntlet-hellfire/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "infernus-1996",
+      "source_id": "pegassi-infernus-classic",
+      "stock": {
+        "speed": 7.1,
+        "acceleration": 7.3,
+        "handling": 6.5,
+        "offroad": 4.3,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "euroform-automotive",
+      "source": "https://leonidaracing.com/cars/vehicles/pegassi-infernus-classic/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "mamba-gt",
+      "source_id": "declasse-mamba-gt",
+      "stock": {
+        "speed": 6.9,
+        "acceleration": 7.2,
+        "handling": 6.3,
+        "offroad": 3.2,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "euroform-automotive",
+      "source": "https://leonidaracing.com/cars/vehicles/declasse-mamba-gt/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "neon",
+      "source_id": "pfister-neon",
+      "stock": {
+        "speed": 7.1,
+        "acceleration": 7.4,
+        "handling": 5.9,
+        "offroad": 3.9,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "euroform-automotive",
+      "source": "https://leonidaracing.com/cars/vehicles/pfister-neon/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "schutzen",
+      "source_id": "benefactor-schutzen",
+      "stock": {
+        "speed": 6.7,
+        "acceleration": 7.1,
+        "handling": 5.9,
+        "offroad": 3.6,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "euroform-automotive",
+      "source": "https://leonidaracing.com/cars/vehicles/benefactor-schutzen/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "jugular",
+      "source_id": "ocelot-jugular",
+      "stock": {
+        "speed": 6.5,
+        "acceleration": 7.3,
+        "handling": 5.8,
+        "offroad": 4.5,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "euroform-automotive",
+      "source": "https://leonidaracing.com/cars/vehicles/ocelot-jugular/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "carbonizzare",
+      "source_id": "grotti-carbonizzare",
+      "stock": {
+        "speed": 6.3,
+        "acceleration": 7.1,
+        "handling": 6.0,
+        "offroad": 3.6,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "euroform-automotive",
+      "source": "https://leonidaracing.com/cars/vehicles/grotti-carbonizzare/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "paragon-r-2",
+      "source_id": "ascot-paragon",
+      "stock": {
+        "speed": 6.2,
+        "acceleration": 7.2,
+        "handling": 5.8,
+        "offroad": 3.9,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "euroform-automotive",
+      "source": "https://leonidaracing.com/cars/vehicles/ascot-paragon/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "comet-1988",
+      "source_id": "pfister-comet-retro-custom",
+      "stock": {
+        "speed": 6.1,
+        "acceleration": 6.4,
+        "handling": 6.5,
+        "offroad": 4.0,
+        "strength": 3.7
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/pfister-comet-retro-custom/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "raiden",
+      "source_id": "coil-raiden",
+      "stock": {
+        "speed": 6.7,
+        "acceleration": 7.7,
+        "handling": 4.7,
+        "offroad": 4.5,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": null,
+      "source": "https://leonidaracing.com/cars/vehicles/coil-raiden/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "growler",
+      "source_id": "pfister-growler",
+      "stock": {
+        "speed": 5.5,
+        "acceleration": 6.3,
+        "handling": 6.8,
+        "offroad": 3.9,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": 7.1,
+        "acceleration": 8.8,
+        "handling": 7.2,
+        "offroad": 1.7,
+        "strength": 3.0
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "euroform-automotive",
+      "source": "https://leonidaracing.com/cars/vehicles/pfister-growler/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "cheetah95",
+      "source_id": "grotti-cheetah-95",
+      "stock": {
+        "speed": 6.6,
+        "acceleration": 5.9,
+        "handling": 6.5,
+        "offroad": 4.4,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": 9.2,
+        "acceleration": 8.3,
+        "handling": 8.3,
+        "offroad": 2.0,
+        "strength": 3.0
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "euroform-automotive",
+      "source": "https://leonidaracing.com/cars/vehicles/grotti-cheetah-95/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "dominator-gt",
+      "source_id": "vapid-dominator-gt",
+      "stock": {
+        "speed": 6.3,
+        "acceleration": 6.8,
+        "handling": 5.7,
+        "offroad": 3.9,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "capri-classic",
+      "source": "https://leonidaracing.com/cars/vehicles/vapid-dominator-gt/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "vigero-zx-convertible",
+      "source_id": "declasse-vigero-zx-convertible",
+      "stock": {
+        "speed": 6.6,
+        "acceleration": 6.8,
+        "handling": 5.4,
+        "offroad": 3.9,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "capri-classic",
+      "source": "https://leonidaracing.com/cars/vehicles/declasse-vigero-zx-convertible/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "cypher",
+      "source_id": "ubermacht-cypher",
+      "stock": {
+        "speed": 6.5,
+        "acceleration": 7.2,
+        "handling": 4.9,
+        "offroad": 4.5,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/ubermacht-cypher/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "coquette-standard",
+      "source_id": "invetero-coquette",
+      "stock": {
+        "speed": 6.1,
+        "acceleration": 6.8,
+        "handling": 5.5,
+        "offroad": 3.9,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "euroform-automotive",
+      "source": "https://leonidaracing.com/cars/vehicles/invetero-coquette/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "v-str",
+      "source_id": "albany-v-str",
+      "stock": {
+        "speed": 7.0,
+        "acceleration": 7.2,
+        "handling": 4.5,
+        "offroad": 4.5,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/albany-v-str/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "banshee",
+      "source_id": "bravado-banshee",
+      "stock": {
+        "speed": 6.0,
+        "acceleration": 6.3,
+        "handling": 5.8,
+        "offroad": 3.8,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "euroform-automotive",
+      "source": "https://leonidaracing.com/cars/vehicles/bravado-banshee/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "kit-car",
+      "source_id": "reynolds-kit-car",
+      "stock": {
+        "speed": 6.0,
+        "acceleration": 6.5,
+        "handling": 5.5,
+        "offroad": 3.5,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": null,
+      "source": "https://leonidaracing.com/cars/vehicles/reynolds-kit-car/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "toros",
+      "source_id": "pegassi-toros",
+      "stock": {
+        "speed": 6.0,
+        "acceleration": 7.0,
+        "handling": 4.6,
+        "offroad": 5.1,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "euroform-automotive",
+      "source": "https://leonidaracing.com/cars/vehicles/pegassi-toros/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "windsor-drop",
+      "source_id": "buckingham-windsor-drop",
+      "stock": {
+        "speed": 6.0,
+        "acceleration": 6.9,
+        "handling": 4.7,
+        "offroad": 4.3,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "euroform-automotive",
+      "source": "https://leonidaracing.com/cars/vehicles/buckingham-windsor-drop/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "vectre",
+      "source_id": "emperor-vectre",
+      "stock": {
+        "speed": 5.6,
+        "acceleration": 6.5,
+        "handling": 5.1,
+        "offroad": 4.5,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/emperor-vectre/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "8f-drafter",
+      "source_id": "obey-8f-drafter",
+      "stock": {
+        "speed": 5.3,
+        "acceleration": 6.6,
+        "handling": 5.0,
+        "offroad": 4.5,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/obey-8f-drafter/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "astron",
+      "source_id": "pfister-astron",
+      "stock": {
+        "speed": 5.3,
+        "acceleration": 6.5,
+        "handling": 5.1,
+        "offroad": 4.5,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "euroform-automotive",
+      "source": "https://leonidaracing.com/cars/vehicles/pfister-astron/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "schafter-v12",
+      "source_id": "benefactor-schafter-v12",
+      "stock": {
+        "speed": 6.0,
+        "acceleration": 6.6,
+        "handling": 4.5,
+        "offroad": 4.5,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/benefactor-schafter-v12/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "elegy-1990",
+      "source_id": "annis-elegy-retro-custom",
+      "stock": {
+        "speed": 5.5,
+        "acceleration": 6.4,
+        "handling": 4.9,
+        "offroad": 3.9,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": 7.6,
+        "acceleration": 8.7,
+        "handling": 7.4,
+        "offroad": 1.7,
+        "strength": 3.0
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/annis-elegy-retro-custom/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "buffalo-2019",
+      "source_id": "bravado-buffalo-stx",
+      "stock": {
+        "speed": 5.5,
+        "acceleration": 6.4,
+        "handling": 4.7,
+        "offroad": 4.4,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/bravado-buffalo-stx/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "dominator-asp",
+      "source_id": "vapid-dominator-asp",
+      "stock": {
+        "speed": 5.7,
+        "acceleration": 6.2,
+        "handling": 4.6,
+        "offroad": 4.4,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "capri-classic",
+      "source": "https://leonidaracing.com/cars/vehicles/vapid-dominator-asp/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "pmp-700",
+      "source_id": "schyster-pmp-700",
+      "stock": {
+        "speed": 5.8,
+        "acceleration": 6.4,
+        "handling": 4.3,
+        "offroad": 4.5,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "rideout-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/schyster-pmp-700/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "baller-st-d",
+      "source_id": "gallivanter-baller-st-d",
+      "stock": {
+        "speed": 5.3,
+        "acceleration": 6.4,
+        "handling": 4.2,
+        "offroad": 5.0,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "euroform-automotive",
+      "source": "https://leonidaracing.com/cars/vehicles/gallivanter-baller-st-d/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "jubilee",
+      "source_id": "buckingham-jubilee",
+      "stock": {
+        "speed": 5.4,
+        "acceleration": 6.1,
+        "handling": 4.4,
+        "offroad": 5.1,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "euroform-automotive",
+      "source": "https://leonidaracing.com/cars/vehicles/buckingham-jubilee/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "dominator",
+      "source_id": "vapid-dominator",
+      "stock": {
+        "speed": 5.6,
+        "acceleration": 6.0,
+        "handling": 4.4,
+        "offroad": 3.9,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "capri-classic",
+      "source": "https://leonidaracing.com/cars/vehicles/vapid-dominator/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "baller",
+      "source_id": "gallivanter-baller-ii",
+      "stock": {
+        "speed": 5.1,
+        "acceleration": 6.2,
+        "handling": 4.4,
+        "offroad": 5.0,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/gallivanter-baller-ii/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "sultan",
+      "source_id": "emperor-sultan",
+      "stock": {
+        "speed": 4.9,
+        "acceleration": 6.1,
+        "handling": 4.4,
+        "offroad": 4.5,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/emperor-sultan/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "tailgater-s",
+      "source_id": "obey-tailgater-s",
+      "stock": {
+        "speed": 4.8,
+        "acceleration": 5.9,
+        "handling": 4.4,
+        "offroad": 4.5,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/obey-tailgater-s/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "hermes",
+      "source_id": "albany-hermes-50",
+      "stock": {
+        "speed": 5.5,
+        "acceleration": 6.1,
+        "handling": 3.8,
+        "offroad": 4.5,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "stockyard-speedshop",
+      "source": "https://leonidaracing.com/cars/vehicles/albany-hermes-50/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "penumbra",
+      "source_id": "maibatsu-penumbra",
+      "stock": {
+        "speed": 5.3,
+        "acceleration": 5.7,
+        "handling": 4.2,
+        "offroad": 4.3,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/maibatsu-penumbra/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "sugoi",
+      "source_id": "dinka-sugoi",
+      "stock": {
+        "speed": 5.0,
+        "acceleration": 5.8,
+        "handling": 4.3,
+        "offroad": 4.3,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/dinka-sugoi/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "fr36",
+      "source_id": "fathom-fr36",
+      "stock": {
+        "speed": 5.3,
+        "acceleration": 5.8,
+        "handling": 4.2,
+        "offroad": 4.5,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/fathom-fr36/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "rebla-gts",
+      "source_id": "ubermacht-rebla-gts",
+      "stock": {
+        "speed": 4.7,
+        "acceleration": 5.8,
+        "handling": 4.5,
+        "offroad": 5.0,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/ubermacht-rebla-gts/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "lowline",
+      "source_id": "vapid-lowline",
+      "stock": {
+        "speed": 4.8,
+        "acceleration": 5.6,
+        "handling": 4.5,
+        "offroad": 4.4,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": 7.0,
+        "acceleration": 8.2,
+        "handling": 7.0,
+        "offroad": 1.7,
+        "strength": 3.0
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/vapid-lowline/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "schafter-s",
+      "source_id": "benefactor-schafter-s",
+      "stock": {
+        "speed": 4.8,
+        "acceleration": 5.7,
+        "handling": 4.4,
+        "offroad": 4.5,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/benefactor-schafter-s/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "injection-1973",
+      "source_id": "bf-injection-73",
+      "stock": {
+        "speed": 5.0,
+        "acceleration": 6.0,
+        "handling": 3.9,
+        "offroad": 7.3,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "wasteland-off-road",
+      "source": "https://leonidaracing.com/cars/vehicles/bf-injection-73/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "penumbra-ff",
+      "source_id": "maibatsu-penumbra-ff",
+      "stock": {
+        "speed": 5.1,
+        "acceleration": 5.5,
+        "handling": 4.4,
+        "offroad": 4.3,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/maibatsu-penumbra-ff/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "cavalcade-xl",
+      "source_id": "albany-cavalcade-xl",
+      "stock": {
+        "speed": 4.7,
+        "acceleration": 5.8,
+        "handling": 4.2,
+        "offroad": 5.0,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "euroform-automotive",
+      "source": "https://leonidaracing.com/cars/vehicles/albany-cavalcade-xl/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "intruder",
+      "source_id": "karin-intruder",
+      "stock": {
+        "speed": 5.5,
+        "acceleration": 5.8,
+        "handling": 3.8,
+        "offroad": 4.5,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/karin-intruder/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "animus",
+      "source_id": "obey-animus",
+      "stock": {
+        "speed": 4.6,
+        "acceleration": 5.6,
+        "handling": 4.4,
+        "offroad": 4.4,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/obey-animus/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "chavos-xs",
+      "source_id": "dinka-chavos-xs",
+      "stock": {
+        "speed": 5.2,
+        "acceleration": 5.7,
+        "handling": 3.9,
+        "offroad": 4.2,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "rideout-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/dinka-chavos-xs/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "buffalo-2007",
+      "source_id": "bravado-buffalo",
+      "stock": {
+        "speed": 5.2,
+        "acceleration": 5.4,
+        "handling": 4.3,
+        "offroad": 4.5,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/bravado-buffalo/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "dominator-buggy-1967",
+      "source_id": "vapid-dominator-67-buggy",
+      "stock": {
+        "speed": 5.0,
+        "acceleration": 6.1,
+        "handling": 3.5,
+        "offroad": 6.7,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "wasteland-off-road",
+      "source": "https://leonidaracing.com/cars/vehicles/vapid-dominator-67-buggy/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "stallion",
+      "source_id": "classique-stallion-68",
+      "stock": {
+        "speed": 5.5,
+        "acceleration": 5.7,
+        "handling": 3.7,
+        "offroad": 4.5,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "capri-classic",
+      "source": "https://leonidaracing.com/cars/vehicles/classique-stallion-68/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "apoc",
+      "source_id": "ubermacht-zion",
+      "stock": {
+        "speed": 4.8,
+        "acceleration": 5.4,
+        "handling": 4.3,
+        "offroad": 4.1,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/ubermacht-zion/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "coquette-1964",
+      "source_id": "invetero-coquette-64",
+      "stock": {
+        "speed": 5.9,
+        "acceleration": 5.7,
+        "handling": 3.3,
+        "offroad": 4.4,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "capri-classic",
+      "source": "https://leonidaracing.com/cars/vehicles/invetero-coquette-64/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "dominator-1965",
+      "source_id": "vapid-dominator-65",
+      "stock": {
+        "speed": 5.1,
+        "acceleration": 5.6,
+        "handling": 3.7,
+        "offroad": 4.5,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "capri-classic",
+      "source": "https://leonidaracing.com/cars/vehicles/vapid-dominator-65/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "dubsta",
+      "source_id": "benefactor-dubsta",
+      "stock": {
+        "speed": 4.7,
+        "acceleration": 5.5,
+        "handling": 3.9,
+        "offroad": 5.0,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/benefactor-dubsta/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "gresley-xt",
+      "source_id": "bravado-gresley-xt",
+      "stock": {
+        "speed": 4.3,
+        "acceleration": 5.6,
+        "handling": 4.0,
+        "offroad": 4.9,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": null,
+      "source": "https://leonidaracing.com/cars/vehicles/bravado-gresley-xt/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "xls",
+      "source_id": "benefactor-xls",
+      "stock": {
+        "speed": 4.4,
+        "acceleration": 5.3,
+        "handling": 4.2,
+        "offroad": 4.8,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "euroform-automotive",
+      "source": "https://leonidaracing.com/cars/vehicles/benefactor-xls/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "riata",
+      "source_id": "vapid-riata",
+      "stock": {
+        "speed": 4.4,
+        "acceleration": 5.7,
+        "handling": 3.8,
+        "offroad": 6.6,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "wasteland-off-road",
+      "source": "https://leonidaracing.com/cars/vehicles/vapid-riata/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "deviant",
+      "source_id": "schyster-deviant",
+      "stock": {
+        "speed": 5.1,
+        "acceleration": 5.2,
+        "handling": 3.7,
+        "offroad": 4.5,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "capri-classic",
+      "source": "https://leonidaracing.com/cars/vehicles/schyster-deviant/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "aleutian",
+      "source_id": "vapid-aleutian",
+      "stock": {
+        "speed": 4.3,
+        "acceleration": 5.1,
+        "handling": 4.3,
+        "offroad": 4.8,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": null,
+      "source": "https://leonidaracing.com/cars/vehicles/vapid-aleutian/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "impaler-2020",
+      "source_id": "declasse-impaler-20",
+      "stock": {
+        "speed": 4.6,
+        "acceleration": 5.3,
+        "handling": 3.9,
+        "offroad": 4.3,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "rideout-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/declasse-impaler-20/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "transient",
+      "source_id": "willard-transient",
+      "stock": {
+        "speed": 4.8,
+        "acceleration": 5.2,
+        "handling": 3.9,
+        "offroad": 4.3,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": 7.6,
+        "acceleration": 7.8,
+        "handling": 6.1,
+        "offroad": 1.6,
+        "strength": 3.0
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "rideout-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/willard-transient/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "gauntlet-custom-1969",
+      "source_id": "bravado-gauntlet-classic",
+      "stock": {
+        "speed": 5.4,
+        "acceleration": 5.0,
+        "handling": 3.6,
+        "offroad": 3.4,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "capri-classic",
+      "source": "https://leonidaracing.com/cars/vehicles/bravado-gauntlet-classic/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "sentinel-1985",
+      "source_id": "ubermacht-sentinel-classic",
+      "stock": {
+        "speed": 4.7,
+        "acceleration": 4.9,
+        "handling": 4.2,
+        "offroad": 3.7,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/ubermacht-sentinel-classic/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "bandito-77",
+      "source_id": "bf-bandito-77",
+      "stock": {
+        "speed": 3.6,
+        "acceleration": 6.0,
+        "handling": 3.5,
+        "offroad": 7.6,
+        "strength": 3.5
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "wasteland-off-road",
+      "source": "https://leonidaracing.com/cars/vehicles/bf-bandito-77/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "ganado-1970",
+      "source_id": "vapid-ganado-70",
+      "stock": {
+        "speed": 4.7,
+        "acceleration": 5.3,
+        "handling": 3.6,
+        "offroad": 4.5,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "capri-classic",
+      "source": "https://leonidaracing.com/cars/vehicles/vapid-ganado-70/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "landstalker-xl",
+      "source_id": "dundreary-landstalker-xl",
+      "stock": {
+        "speed": 4.4,
+        "acceleration": 5.2,
+        "handling": 3.9,
+        "offroad": 5.0,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/dundreary-landstalker-xl/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "contender",
+      "source_id": "karin-contender",
+      "stock": {
+        "speed": 4.5,
+        "acceleration": 5.5,
+        "handling": 3.4,
+        "offroad": 6.7,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "wasteland-off-road",
+      "source": "https://leonidaracing.com/cars/vehicles/karin-contender/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "stanier-g2",
+      "source_id": "vapid-stanier-g2",
+      "stock": {
+        "speed": 4.5,
+        "acceleration": 4.7,
+        "handling": 4.2,
+        "offroad": 4.3,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "capri-classic",
+      "source": "https://leonidaracing.com/cars/vehicles/vapid-stanier-g2/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "greta",
+      "source_id": "bf-greta",
+      "stock": {
+        "speed": 4.3,
+        "acceleration": 4.7,
+        "handling": 4.1,
+        "offroad": 4.3,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/bf-greta/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "lasso-1990",
+      "source_id": "willard-lasso-90",
+      "stock": {
+        "speed": 4.7,
+        "acceleration": 4.9,
+        "handling": 3.7,
+        "offroad": 4.2,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "rideout-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/willard-lasso-90/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "sojourn",
+      "source_id": "bravado-sojourn",
+      "stock": {
+        "speed": 4.5,
+        "acceleration": 4.8,
+        "handling": 3.9,
+        "offroad": 4.1,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": null,
+      "source": "https://leonidaracing.com/cars/vehicles/bravado-sojourn/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "arcturus-1993",
+      "source_id": "dundreary-arcturus-93",
+      "stock": {
+        "speed": 4.7,
+        "acceleration": 5.0,
+        "handling": 3.6,
+        "offroad": 4.4,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "rideout-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/dundreary-arcturus-93/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "impaler-sz-1995",
+      "source_id": "declasse-impaler-sz",
+      "stock": {
+        "speed": 4.5,
+        "acceleration": 4.8,
+        "handling": 3.8,
+        "offroad": 4.2,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "capri-classic",
+      "source": "https://leonidaracing.com/cars/vehicles/declasse-impaler-sz/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "mesa",
+      "source_id": "canis-mesa",
+      "stock": {
+        "speed": 4.4,
+        "acceleration": 5.4,
+        "handling": 3.2,
+        "offroad": 6.7,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "wasteland-off-road",
+      "source": "https://leonidaracing.com/cars/vehicles/canis-mesa/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "tulip-1972",
+      "source_id": "declasse-tulip",
+      "stock": {
+        "speed": 5.1,
+        "acceleration": 4.8,
+        "handling": 3.4,
+        "offroad": 3.9,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "capri-classic",
+      "source": "https://leonidaracing.com/cars/vehicles/declasse-tulip/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "stanier-1998",
+      "source_id": "vapid-stanier",
+      "stock": {
+        "speed": 4.5,
+        "acceleration": 4.6,
+        "handling": 4.0,
+        "offroad": 4.2,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": null,
+      "source": "https://leonidaracing.com/cars/vehicles/vapid-stanier/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "blista-1985",
+      "source_id": "dinka-blista-compact",
+      "stock": {
+        "speed": 4.5,
+        "acceleration": 4.7,
+        "handling": 3.8,
+        "offroad": 4.2,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/dinka-blista-compact/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "montagne",
+      "source_id": "vapid-montagne",
+      "stock": {
+        "speed": 4.0,
+        "acceleration": 4.6,
+        "handling": 4.0,
+        "offroad": 4.8,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/vapid-montagne/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "outlaw",
+      "source_id": "mer-can-outlaw",
+      "stock": {
+        "speed": 3.3,
+        "acceleration": 5.8,
+        "handling": 3.2,
+        "offroad": 8.4,
+        "strength": 3.5
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "wasteland-off-road",
+      "source": "https://leonidaracing.com/cars/vehicles/mer-can-outlaw/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "akane",
+      "source_id": "declasse-akane",
+      "stock": {
+        "speed": 4.3,
+        "acceleration": 5.0,
+        "handling": 3.5,
+        "offroad": 4.3,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/declasse-akane/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "ruiner",
+      "source_id": "imponte-ruiner",
+      "stock": {
+        "speed": 4.5,
+        "acceleration": 4.6,
+        "handling": 3.7,
+        "offroad": 4.1,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "capri-classic",
+      "source": "https://leonidaracing.com/cars/vehicles/imponte-ruiner/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "reclaimer",
+      "source_id": "vapid-reclaimer",
+      "stock": {
+        "speed": 4.0,
+        "acceleration": 5.3,
+        "handling": 3.2,
+        "offroad": 6.7,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "wasteland-off-road",
+      "source": "https://leonidaracing.com/cars/vehicles/vapid-reclaimer/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "transgressor-1967",
+      "source_id": "sirius-transgressor-67",
+      "stock": {
+        "speed": 4.5,
+        "acceleration": 5.1,
+        "handling": 3.3,
+        "offroad": 4.3,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "capri-classic",
+      "source": "https://leonidaracing.com/cars/vehicles/sirius-transgressor-67/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "caracara-4x4",
+      "source_id": "vapid-caracara-4x4",
+      "stock": {
+        "speed": 4.2,
+        "acceleration": 5.1,
+        "handling": 3.3,
+        "offroad": 6.7,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "wasteland-off-road",
+      "source": "https://leonidaracing.com/cars/vehicles/vapid-caracara-4x4/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "bison",
+      "source_id": "bravado-bison",
+      "stock": {
+        "speed": 4.2,
+        "acceleration": 4.6,
+        "handling": 3.8,
+        "offroad": 5.0,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "wasteland-off-road",
+      "source": "https://leonidaracing.com/cars/vehicles/bravado-bison/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "vivanite",
+      "source_id": "karin-vivanite",
+      "stock": {
+        "speed": 4.5,
+        "acceleration": 4.2,
+        "handling": 4.0,
+        "offroad": 3.7,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": null,
+      "source": "https://leonidaracing.com/cars/vehicles/karin-vivanite/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "yosemite-1500",
+      "source_id": "declasse-yosemite-1500",
+      "stock": {
+        "speed": 4.3,
+        "acceleration": 4.5,
+        "handling": 3.7,
+        "offroad": 4.7,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "wasteland-off-road",
+      "source": "https://leonidaracing.com/cars/vehicles/declasse-yosemite-1500/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "phoenix",
+      "source_id": "imponte-phoenix",
+      "stock": {
+        "speed": 4.3,
+        "acceleration": 4.7,
+        "handling": 3.4,
+        "offroad": 4.3,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "capri-classic",
+      "source": "https://leonidaracing.com/cars/vehicles/imponte-phoenix/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "granger-3600lx",
+      "source_id": "declasse-granger-3600lx",
+      "stock": {
+        "speed": 4.0,
+        "acceleration": 4.5,
+        "handling": 3.8,
+        "offroad": 4.4,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/declasse-granger-3600lx/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "futo",
+      "source_id": "karin-futo",
+      "stock": {
+        "speed": 4.3,
+        "acceleration": 4.5,
+        "handling": 3.5,
+        "offroad": 4.2,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/karin-futo/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "asterope-gz",
+      "source_id": "karin-asterope-gz",
+      "stock": {
+        "speed": 4.4,
+        "acceleration": 4.5,
+        "handling": 3.4,
+        "offroad": 4.2,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "rideout-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/karin-asterope-gz/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "allander",
+      "source_id": "karin-allander",
+      "stock": {
+        "speed": 3.6,
+        "acceleration": 4.4,
+        "handling": 3.9,
+        "offroad": 4.6,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/karin-allander/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "kamacho",
+      "source_id": "canis-kamacho",
+      "stock": {
+        "speed": 3.7,
+        "acceleration": 4.7,
+        "handling": 3.4,
+        "offroad": 6.7,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "wasteland-off-road",
+      "source": "https://leonidaracing.com/cars/vehicles/canis-kamacho/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "devanity-1959",
+      "source_id": "albany-devanity-59",
+      "stock": {
+        "speed": 4.4,
+        "acceleration": 4.5,
+        "handling": 3.2,
+        "offroad": 4.2,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "lowballers-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/albany-devanity-59/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "bison-1800",
+      "source_id": "bravado-bison-1800",
+      "stock": {
+        "speed": 4.0,
+        "acceleration": 4.7,
+        "handling": 3.2,
+        "offroad": 4.7,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "wasteland-off-road",
+      "source": "https://leonidaracing.com/cars/vehicles/bravado-bison-1800/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "montagne-pickup",
+      "source_id": "vapid-montagne-pickup",
+      "stock": {
+        "speed": 3.5,
+        "acceleration": 4.3,
+        "handling": 3.8,
+        "offroad": 4.4,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "wasteland-off-road",
+      "source": "https://leonidaracing.com/cars/vehicles/vapid-montagne-pickup/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "rebel",
+      "source_id": "karin-rebel",
+      "stock": {
+        "speed": 3.8,
+        "acceleration": 4.4,
+        "handling": 3.4,
+        "offroad": 6.5,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "wasteland-off-road",
+      "source": "https://leonidaracing.com/cars/vehicles/karin-rebel/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "shifter",
+      "source_id": "vapid-shifter",
+      "stock": {
+        "speed": 3.6,
+        "acceleration": 4.2,
+        "handling": 3.6,
+        "offroad": 3.3,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": null,
+      "source": "https://leonidaracing.com/cars/vehicles/vapid-shifter/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "granger-standard",
+      "source_id": "declasse-granger",
+      "stock": {
+        "speed": 3.6,
+        "acceleration": 4.0,
+        "handling": 3.7,
+        "offroad": 4.2,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "wasteland-off-road",
+      "source": "https://leonidaracing.com/cars/vehicles/declasse-granger/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "impaler-1980",
+      "source_id": "declasse-impaler-80",
+      "stock": {
+        "speed": 4.1,
+        "acceleration": 4.0,
+        "handling": 3.4,
+        "offroad": 3.6,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "lowballers-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/declasse-impaler-80/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "bison-900-1995",
+      "source_id": "bravado-bison-900",
+      "stock": {
+        "speed": 4.1,
+        "acceleration": 4.6,
+        "handling": 2.8,
+        "offroad": 6.7,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "wasteland-off-road",
+      "source": "https://leonidaracing.com/cars/vehicles/bravado-bison-900/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "sandking-xl",
+      "source_id": "vapid-sandking-xl",
+      "stock": {
+        "speed": 3.6,
+        "acceleration": 4.3,
+        "handling": 3.4,
+        "offroad": 4.6,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "wasteland-off-road",
+      "source": "https://leonidaracing.com/cars/vehicles/vapid-sandking-xl/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "bogan",
+      "source_id": "bravado-bogan",
+      "stock": {
+        "speed": 4.2,
+        "acceleration": 4.1,
+        "handling": 3.3,
+        "offroad": 4.0,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "vice-auto-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/bravado-bogan/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "vamos-1974",
+      "source_id": "declasse-vamos",
+      "stock": {
+        "speed": 4.4,
+        "acceleration": 3.9,
+        "handling": 3.3,
+        "offroad": 3.7,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "capri-classic",
+      "source": "https://leonidaracing.com/cars/vehicles/declasse-vamos/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "buccaneer",
+      "source_id": "albany-buccaneer",
+      "stock": {
+        "speed": 4.2,
+        "acceleration": 4.1,
+        "handling": 3.2,
+        "offroad": 3.9,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "capri-classic",
+      "source": "https://leonidaracing.com/cars/vehicles/albany-buccaneer/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "walton-1981",
+      "source_id": "declasse-walton-l35-stock",
+      "stock": {
+        "speed": 3.8,
+        "acceleration": 3.8,
+        "handling": 3.6,
+        "offroad": 4.2,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "wasteland-off-road",
+      "source": "https://leonidaracing.com/cars/vehicles/declasse-walton-l35-stock/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "bison-3800",
+      "source_id": "bravado-bison-3800",
+      "stock": {
+        "speed": 3.5,
+        "acceleration": 4.1,
+        "handling": 3.3,
+        "offroad": 4.5,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "wasteland-off-road",
+      "source": "https://leonidaracing.com/cars/vehicles/bravado-bison-3800/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "primo",
+      "source_id": "albany-primo",
+      "stock": {
+        "speed": 4.0,
+        "acceleration": 4.1,
+        "handling": 3.0,
+        "offroad": 4.1,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "rideout-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/albany-primo/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "montagne-xl",
+      "source_id": "vapid-montagne-xl",
+      "stock": {
+        "speed": 3.8,
+        "acceleration": 3.7,
+        "handling": 3.5,
+        "offroad": 4.2,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "wasteland-off-road",
+      "source": "https://leonidaracing.com/cars/vehicles/vapid-montagne-xl/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "sandking-xt",
+      "source_id": "vapid-sandking-xt",
+      "stock": {
+        "speed": 3.6,
+        "acceleration": 4.3,
+        "handling": 3.0,
+        "offroad": 4.6,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "wasteland-off-road",
+      "source": "https://leonidaracing.com/cars/vehicles/vapid-sandking-xt/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "grouse-1992",
+      "source_id": "willard-grouse-92",
+      "stock": {
+        "speed": 4.1,
+        "acceleration": 3.8,
+        "handling": 3.1,
+        "offroad": 3.6,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "rideout-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/willard-grouse-92/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "manana",
+      "source_id": "albany-manana",
+      "stock": {
+        "speed": 3.7,
+        "acceleration": 3.6,
+        "handling": 3.4,
+        "offroad": 3.2,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "lowballers-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/albany-manana/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "stanier",
+      "source_id": "vapid-stanier-55",
+      "stock": {
+        "speed": 3.9,
+        "acceleration": 3.7,
+        "handling": 3.2,
+        "offroad": 3.7,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "lowballers-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/vapid-stanier-55/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "burrito-1998",
+      "source_id": "declasse-burrito-98",
+      "stock": {
+        "speed": 3.4,
+        "acceleration": 3.8,
+        "handling": 3.4,
+        "offroad": 3.3,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": null,
+      "source": "https://leonidaracing.com/cars/vehicles/declasse-burrito-98/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "tulip-m-100",
+      "source_id": "declasse-tulip-m-100",
+      "stock": {
+        "speed": 3.7,
+        "acceleration": 3.7,
+        "handling": 3.2,
+        "offroad": 3.8,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "capri-classic",
+      "source": "https://leonidaracing.com/cars/vehicles/declasse-tulip-m-100/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "sungrazer-1961",
+      "source_id": "sirius-sungrazer-61",
+      "stock": {
+        "speed": 3.6,
+        "acceleration": 3.6,
+        "handling": 3.3,
+        "offroad": 3.4,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "lowballers-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/sirius-sungrazer-61/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "yosemite-1967",
+      "source_id": "declasse-yosemite-67",
+      "stock": {
+        "speed": 3.7,
+        "acceleration": 3.5,
+        "handling": 3.4,
+        "offroad": 4.2,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "capri-classic",
+      "source": "https://leonidaracing.com/cars/vehicles/declasse-yosemite-67/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "woodland-1985",
+      "source_id": "schyster-woodland-85",
+      "stock": {
+        "speed": 3.8,
+        "acceleration": 3.4,
+        "handling": 3.3,
+        "offroad": 3.4,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "rideout-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/schyster-woodland-85/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "dorado",
+      "source_id": "bravado-dorado",
+      "stock": {
+        "speed": 3.7,
+        "acceleration": 3.6,
+        "handling": 3.1,
+        "offroad": 6.7,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "wasteland-off-road",
+      "source": "https://leonidaracing.com/cars/vehicles/bravado-dorado/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "rumpo",
+      "source_id": "vapid-rumpo",
+      "stock": {
+        "speed": 3.2,
+        "acceleration": 3.7,
+        "handling": 3.1,
+        "offroad": 3.3,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": null,
+      "source": "https://leonidaracing.com/cars/vehicles/vapid-rumpo/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "marshall",
+      "source_id": "vapid-marshall",
+      "stock": {
+        "speed": 3.3,
+        "acceleration": 4.1,
+        "handling": 2.7,
+        "offroad": 7.1,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": null,
+      "source": "https://leonidaracing.com/cars/vehicles/vapid-marshall/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "speedo",
+      "source_id": "vapid-speedo",
+      "stock": {
+        "speed": 3.4,
+        "acceleration": 3.6,
+        "handling": 3.1,
+        "offroad": 3.6,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": null,
+      "source": "https://leonidaracing.com/cars/vehicles/vapid-speedo/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "parkland-1971",
+      "source_id": "declasse-parkland-71",
+      "stock": {
+        "speed": 3.5,
+        "acceleration": 3.3,
+        "handling": 3.2,
+        "offroad": 3.1,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "capri-classic",
+      "source": "https://leonidaracing.com/cars/vehicles/declasse-parkland-71/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "shuttle",
+      "source_id": "vapid-shuttle",
+      "stock": {
+        "speed": 2.9,
+        "acceleration": 3.1,
+        "handling": 3.6,
+        "offroad": 3.1,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": null,
+      "source": "https://leonidaracing.com/cars/vehicles/vapid-shuttle/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "wastelander",
+      "source_id": "hvy-wastelander",
+      "stock": {
+        "speed": 3.1,
+        "acceleration": 3.8,
+        "handling": 2.6,
+        "offroad": 7.0,
+        "strength": 3.5
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": null,
+      "source": "https://leonidaracing.com/cars/vehicles/hvy-wastelander/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "hellion",
+      "source_id": "annis-hellion",
+      "stock": {
+        "speed": 3.1,
+        "acceleration": 3.4,
+        "handling": 3.0,
+        "offroad": 6.7,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "wasteland-off-road",
+      "source": "https://leonidaracing.com/cars/vehicles/annis-hellion/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "slamvan",
+      "source_id": "vapid-slamvan",
+      "stock": {
+        "speed": 3.2,
+        "acceleration": 3.1,
+        "handling": 3.2,
+        "offroad": 3.4,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "capri-classic",
+      "source": "https://leonidaracing.com/cars/vehicles/vapid-slamvan/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "youga-xl-1979",
+      "source_id": "bravado-youga-xl-79",
+      "stock": {
+        "speed": 3.2,
+        "acceleration": 3.1,
+        "handling": 3.2,
+        "offroad": 3.3,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": null,
+      "source": "https://leonidaracing.com/cars/vehicles/bravado-youga-xl-79/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "rancher-1986",
+      "source_id": "declasse-rancher-86",
+      "stock": {
+        "speed": 3.1,
+        "acceleration": 3.1,
+        "handling": 3.1,
+        "offroad": 6.6,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "wasteland-off-road",
+      "source": "https://leonidaracing.com/cars/vehicles/declasse-rancher-86/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "crawler-1982",
+      "source_id": "canis-crawler-82",
+      "stock": {
+        "speed": 2.7,
+        "acceleration": 3.0,
+        "handling": 3.3,
+        "offroad": 6.6,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "wasteland-off-road",
+      "source": "https://leonidaracing.com/cars/vehicles/canis-crawler-82/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "hustler",
+      "source_id": "vapid-hustler-32",
+      "stock": {
+        "speed": 3.2,
+        "acceleration": 2.7,
+        "handling": 3.3,
+        "offroad": 3.0,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "stockyard-speedshop",
+      "source": "https://leonidaracing.com/cars/vehicles/vapid-hustler-32/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "emperor-1985",
+      "source_id": "albany-emperor",
+      "stock": {
+        "speed": 3.3,
+        "acceleration": 3.0,
+        "handling": 2.7,
+        "offroad": 3.3,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "lowballers-customs",
+      "source": "https://leonidaracing.com/cars/vehicles/albany-emperor/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "bobcat-500-1955",
+      "source_id": "declasse-bobcat-500-55",
+      "stock": {
+        "speed": 3.0,
+        "acceleration": 2.6,
+        "handling": 3.1,
+        "offroad": 2.8,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "capri-classic",
+      "source": "https://leonidaracing.com/cars/vehicles/declasse-bobcat-500-55/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "youga-1974",
+      "source_id": "bravado-youga-74",
+      "stock": {
+        "speed": 3.0,
+        "acceleration": 2.6,
+        "handling": 3.2,
+        "offroad": 3.1,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": null,
+      "source": "https://leonidaracing.com/cars/vehicles/bravado-youga-74/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "blast",
+      "source_id": "mer-can-blast",
+      "stock": {
+        "speed": 2.0,
+        "acceleration": 3.4,
+        "handling": 2.5,
+        "offroad": 6.5,
+        "strength": 3.5
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": null,
+      "source": "https://leonidaracing.com/cars/vehicles/mer-can-blast/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    },
+    {
+      "vehicle_id": "reclaimer-1970",
+      "source_id": "vapid-reclaimer-70",
+      "stock": {
+        "speed": 2.6,
+        "acceleration": 2.5,
+        "handling": 2.9,
+        "offroad": 3.6,
+        "strength": 3.0
+      },
+      "tuned": {
+        "speed": null,
+        "acceleration": null,
+        "handling": null,
+        "offroad": null,
+        "strength": null
+      },
+      "register_price": null,
+      "sell_value": null,
+      "specialist_shop_id": "wasteland-off-road",
+      "source": "https://leonidaracing.com/cars/vehicles/vapid-reclaimer-70/",
+      "game_version": null,
+      "confidence": "community",
+      "needs_review": true,
+      "image_url": null
+    }
+  ]
+}

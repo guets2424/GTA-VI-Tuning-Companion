@@ -1,6 +1,6 @@
-# GTA VI Tuning Companion — v0.7.0-alpha
+# GTA VI Tuning Companion — v0.8.0-alpha
 
-PWA indépendante mobile-first, React/Vite/TypeScript/Tailwind, sans backend. Catalogue 593 fiches véhicules, 14 ateliers, configurateur libre/guidé et index technique consultable hors ligne. Version alpha non déployée.
+PWA indépendante mobile-first, React/Vite/TypeScript/Tailwind, sans backend. Catalogue 594 fiches véhicules, 14 ateliers, configurateur libre/guidé et index technique consultable hors ligne. Version alpha non déployée.
 
 ## Démarrage (Windows PowerShell, macOS ou Linux)
 
@@ -46,3 +46,6 @@ Smoke test facultatif : installer Python Playwright (`python -m pip install play
 
 Les sources, règles et licences sont documentées dans [DATA_LICENSES](docs/DATA_LICENSES.md), [rapport v0.7.0](data-pipeline/reports/v0.7.0-alpha/REPORT.md), [rapport v0.6.0](data-pipeline/reports/v0.6.0-alpha/REPORT.md), [rapport étape 5](data-pipeline/reports/v0.5.0-alpha/REPORT.md), [rapport étape 3.2](data-pipeline/reports/v0.4.0-alpha/REPORT.md), [suivi](docs/SUIVI_PROJET.md) et [pipeline](data-pipeline/README.md).
 Les offres commerciales et effets vérifiés restent vides : aucune donnée de démonstration de tuning en production. L'optimisation est limitée aux chaînes documentées, et les pondérations sont des choix de conception. Aucune image du jeu n'est distribuée. Pas de compte, synchronisation cloud ou publication.
+
+### v0.8 : comparatif et essais documentés
+Dans Véhicules → Comparatif / META, jusqu'à trois modèles et trois jeux de mesures indépendants (catalogue croisé, Leonida Racing origine, Leonida Racing entièrement préparé). Les scores sont pondérés par objectif, sans imputation des statistiques inconnues. Dans Atelier → Essais en jeu, consulter les mesures, prix, gains partiels, contextes et comparaisons kit/pièces. Aucun prix ou gain de cette étude n'est automatiquement injecté dans un build.

@@ -1,0 +1,482 @@
+[
+  {
+    "source_id": "dragon-gate-furia",
+    "source_name": "Dragon Gate Furia",
+    "source_parent": "piccia-furia",
+    "vehicle_id": "dragon-gate-furia",
+    "base_model_id": "furia",
+    "status": "linked"
+  },
+  {
+    "source_id": "drifter-elegy",
+    "source_name": "Drifter Elegy",
+    "source_parent": "annis-elegy-retro-custom",
+    "vehicle_id": "drifter-elegy",
+    "base_model_id": "elegy-1990",
+    "status": "linked"
+  },
+  {
+    "source_id": "driveshaft-banshee",
+    "source_name": "DriveShaft Banshee",
+    "source_parent": "bravado-banshee",
+    "vehicle_id": "driveshaft-banshee",
+    "base_model_id": "banshee",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "driveshaft-devanity",
+    "source_name": "DriveShaft Devanity",
+    "source_parent": "albany-devanity-59",
+    "vehicle_id": "driveshaft-devanity",
+    "base_model_id": "devanity-1959",
+    "status": "linked"
+  },
+  {
+    "source_id": "driveshaft-gauntlet",
+    "source_name": "Driveshaft Gauntlet",
+    "source_parent": "bravado-gauntlet-classic",
+    "vehicle_id": "driveshaft-gauntlet",
+    "base_model_id": "gauntlet-custom-1969",
+    "status": "linked"
+  },
+  {
+    "source_id": "driveshaft-hustler",
+    "source_name": "DriveShaft Hustler",
+    "source_parent": "vapid-hustler-32",
+    "vehicle_id": "driveshaft-hustler",
+    "base_model_id": "hustler",
+    "status": "linked"
+  },
+  {
+    "source_id": "driveshaft-marshall",
+    "source_name": "DriveShaft Marshall",
+    "source_parent": "vapid-marshall",
+    "vehicle_id": "driveshaft-marshall",
+    "base_model_id": "marshall",
+    "status": "linked"
+  },
+  {
+    "source_id": "driveshaft-youga",
+    "source_name": "DriveShaft Youga",
+    "source_parent": "bravado-youga-xl-79",
+    "vehicle_id": "driveshaft-youga",
+    "base_model_id": "youga-xl-1979",
+    "status": "linked"
+  },
+  {
+    "source_id": "dwnplys-schutzen",
+    "source_name": "DWNPLY's Schutzen",
+    "source_parent": "benefactor-schutzen",
+    "vehicle_id": "dwnplys-schutzen",
+    "base_model_id": "schutzen",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "elven-queen-youga",
+    "source_name": "Elven Queen Youga",
+    "source_parent": "bravado-youga-xl-79",
+    "vehicle_id": "elven-queen-youga",
+    "base_model_id": "youga-xl-1979",
+    "status": "linked"
+  },
+  {
+    "source_id": "emancipator-stallion",
+    "source_name": "Emancipator Stallion",
+    "source_parent": "classique-stallion-68",
+    "vehicle_id": "emancipator-stallion",
+    "base_model_id": "stallion",
+    "status": "linked"
+  },
+  {
+    "source_id": "endurance-mamba-gt",
+    "source_name": "Endurance Mamba GT",
+    "source_parent": "declasse-mamba-gt",
+    "vehicle_id": "endurance-mamba-gt",
+    "base_model_id": "mamba-gt",
+    "status": "linked"
+  },
+  {
+    "source_id": "enforcer-coquette",
+    "source_name": "Enforcer Coquette",
+    "source_parent": "invetero-coquette-d10",
+    "vehicle_id": "enforcer-coquette",
+    "base_model_id": "coquette-d10",
+    "status": "linked"
+  },
+  {
+    "source_id": "fatstaks-dubsta",
+    "source_name": "Fatstaks Dubsta",
+    "source_parent": "benefactor-dubsta",
+    "vehicle_id": "fatstaks-dubsta",
+    "base_model_id": "dubsta",
+    "status": "linked"
+  },
+  {
+    "source_id": "finns-reclaimer",
+    "source_name": "Finns Reclaimer",
+    "source_parent": "vapid-reclaimer-70",
+    "vehicle_id": "finns-reclaimer",
+    "base_model_id": "reclaimer-1970",
+    "status": "linked"
+  },
+  {
+    "source_id": "firebug-dominator",
+    "source_name": "Firebug Dominator",
+    "source_parent": "vapid-dominator",
+    "vehicle_id": "firebug-dominator",
+    "base_model_id": "dominator",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "flamingo-bobcat",
+    "source_name": "Flamingo Bobcat",
+    "source_parent": "declasse-bobcat-xl-84",
+    "vehicle_id": "flamingo-bobcat",
+    "base_model_id": null,
+    "status": "parent_unmatched"
+  },
+  {
+    "source_id": "flower-child-woodland",
+    "source_name": "Flower Child Woodland",
+    "source_parent": "schyster-woodland-85",
+    "vehicle_id": "flower-child-woodland",
+    "base_model_id": "woodland-1985",
+    "status": "linked"
+  },
+  {
+    "source_id": "flower-powered-rancher",
+    "source_name": "Flower Powered Rancher",
+    "source_parent": "declasse-rancher-86",
+    "vehicle_id": "flower-powered-rancher",
+    "base_model_id": "rancher-1986",
+    "status": "linked"
+  },
+  {
+    "source_id": "freddies-dubsta",
+    "source_name": "Freddie's Dubsta",
+    "source_parent": "benefactor-dubsta",
+    "vehicle_id": "freddies-dubsta",
+    "base_model_id": "dubsta",
+    "status": "linked"
+  },
+  {
+    "source_id": "fruit-outlet-walton",
+    "source_name": "Fruit Outlet Walton",
+    "source_parent": "declasse-walton-l35-stock",
+    "vehicle_id": "fruit-outlet-walton",
+    "base_model_id": "walton-1981",
+    "status": "linked"
+  },
+  {
+    "source_id": "gator-shack-bison",
+    "source_name": "Gator Shack Bison",
+    "source_parent": "bravado-bison-900",
+    "vehicle_id": "gator-shack-bison",
+    "base_model_id": "bison-900-1995",
+    "status": "linked"
+  },
+  {
+    "source_id": "gentrifier-comet",
+    "source_name": "Gentrifier Comet",
+    "source_parent": "pfister-comet-s2-cabrio",
+    "vehicle_id": "gentrifier-comet",
+    "base_model_id": "comet-s2",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "getaway-grouse",
+    "source_name": "Getaway Grouse",
+    "source_parent": "willard-grouse-92",
+    "vehicle_id": "getaway-grouse",
+    "base_model_id": "grouse-1992",
+    "status": "linked"
+  },
+  {
+    "source_id": "ghosts-exposed-parkland",
+    "source_name": "Ghosts Exposed Parkland",
+    "source_parent": "declasse-parkland-71",
+    "vehicle_id": "ghosts-exposed-parkland",
+    "base_model_id": "parkland-1971",
+    "status": "linked"
+  },
+  {
+    "source_id": "gilded-dubsta",
+    "source_name": "Gilded Dubsta",
+    "source_parent": "benefactor-dubsta",
+    "vehicle_id": "gilded-dubsta",
+    "base_model_id": "dubsta",
+    "status": "linked"
+  },
+  {
+    "source_id": "gilf-windsor",
+    "source_name": "GILF Windsor",
+    "source_parent": "buckingham-windsor-drop",
+    "vehicle_id": "gilf-windsor",
+    "base_model_id": "windsor-drop",
+    "status": "linked"
+  },
+  {
+    "source_id": "glitterbomb-apoc",
+    "source_name": "Glitterbomb APOC",
+    "source_parent": "ubermacht-zion",
+    "vehicle_id": "glitterbomb-apoc",
+    "base_model_id": "apoc",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "gold-rope-infernus",
+    "source_name": "Gold Rope Infernus",
+    "source_parent": "pegassi-infernus-classic",
+    "vehicle_id": "gold-rope-infernus",
+    "base_model_id": "infernus-1996",
+    "status": "linked"
+  },
+  {
+    "source_id": "gold-rush-tempesta",
+    "source_name": "Gold Rush Tempesta",
+    "source_parent": "pegassi-tempesta",
+    "vehicle_id": "gold-rush-tempesta",
+    "base_model_id": "tempesta",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "gold-scarab-windsor",
+    "source_name": "Gold Scarab Windsor",
+    "source_parent": "buckingham-windsor-drop",
+    "vehicle_id": "gold-scarab-windsor",
+    "base_model_id": "windsor-drop",
+    "status": "linked"
+  },
+  {
+    "source_id": "gradys-slamvan",
+    "source_name": "Grady's Slamvan",
+    "source_parent": "vapid-slamvan",
+    "vehicle_id": "gradys-slamvan",
+    "base_model_id": "slamvan",
+    "status": "linked"
+  },
+  {
+    "source_id": "gravekeeper-walton",
+    "source_name": "Gravekeeper Walton",
+    "source_parent": "declasse-walton-l35-stock",
+    "vehicle_id": "gravekeeper-walton",
+    "base_model_id": "walton-1981",
+    "status": "linked"
+  },
+  {
+    "source_id": "gunrunner-kamacho",
+    "source_name": "Gunrunner Kamacho",
+    "source_parent": "canis-kamacho",
+    "vehicle_id": "gunrunner-kamacho",
+    "base_model_id": "kamacho",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "holdout-sungrazer",
+    "source_name": "Holdout Sungrazer",
+    "source_parent": "sirius-sungrazer-61",
+    "vehicle_id": "holdout-sungrazer",
+    "base_model_id": "sungrazer-1961",
+    "status": "linked"
+  },
+  {
+    "source_id": "honeycomb-emerus",
+    "source_name": "Honeycomb Emerus",
+    "source_parent": "progen-emerus",
+    "vehicle_id": "honeycomb-emerus",
+    "base_model_id": "emerus",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "hornet-growler",
+    "source_name": "Hornet Growler",
+    "source_parent": "pfister-growler",
+    "vehicle_id": "hornet-growler",
+    "base_model_id": "growler",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "interdimensional-youga",
+    "source_name": "Interdimensional Youga",
+    "source_parent": "bravado-youga-74",
+    "vehicle_id": "interdimensional-youga",
+    "base_model_id": "youga-1974",
+    "status": "linked"
+  },
+  {
+    "source_id": "jackals-caracara",
+    "source_name": "Jackals Caracara",
+    "source_parent": "vapid-caracara-4x4",
+    "vehicle_id": "jackals-caracara",
+    "base_model_id": "caracara-4x4",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "kinetic-dominator",
+    "source_name": "Kinetic Dominator",
+    "source_parent": "vapid-dominator",
+    "vehicle_id": "kinetic-dominator",
+    "base_model_id": "dominator",
+    "status": "conflict"
+  },
+  {
+    "source_id": "king-of-swing-youga",
+    "source_name": "King of Swing Youga",
+    "source_parent": "bravado-youga-74",
+    "vehicle_id": "king-of-swing-youga",
+    "base_model_id": "youga-1974",
+    "status": "linked"
+  },
+  {
+    "source_id": "lagoon-schafter",
+    "source_name": "Lagoon Schafter",
+    "source_parent": "benefactor-schafter-s",
+    "vehicle_id": "lagoon-schafter",
+    "base_model_id": "schafter-s",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "lipgloss-vitello",
+    "source_name": "Lipgloss Vitello",
+    "source_parent": "pegassi-vitello",
+    "vehicle_id": "lipgloss-vitello",
+    "base_model_id": "vitello",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "love-buggy-outlaw",
+    "source_name": "Love Buggy Outlaw",
+    "source_parent": "mer-can-outlaw",
+    "vehicle_id": "love-buggy-outlaw",
+    "base_model_id": "outlaw",
+    "status": "linked"
+  },
+  {
+    "source_id": "love-fist-youga",
+    "source_name": "Love Fist Youga",
+    "source_parent": "bravado-youga-74",
+    "vehicle_id": "love-fist-youga",
+    "base_model_id": "youga-1974",
+    "status": "linked"
+  },
+  {
+    "source_id": "lustrous-toros",
+    "source_name": "Lustrous Toros",
+    "source_parent": "pegassi-toros",
+    "vehicle_id": "lustrous-toros",
+    "base_model_id": "toros",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "marthas-vamos",
+    "source_name": "Martha's Vamos",
+    "source_parent": "declasse-vamos",
+    "vehicle_id": "marthas-vamos",
+    "base_model_id": "vamos-1974",
+    "status": "linked"
+  },
+  {
+    "source_id": "mojito-tempesta",
+    "source_name": "Mojito Tempesta",
+    "source_parent": "pegassi-tempesta",
+    "vehicle_id": "mojito-tempesta",
+    "base_model_id": "tempesta",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "monster-futo",
+    "source_name": "Monster Futo",
+    "source_parent": "karin-futo",
+    "vehicle_id": "monster-futo",
+    "base_model_id": "futo",
+    "status": "linked"
+  },
+  {
+    "source_id": "moses-sultan",
+    "source_name": "Moses' Sultan",
+    "source_parent": "emperor-sultan",
+    "vehicle_id": "moses-sultan",
+    "base_model_id": "sultan",
+    "status": "linked"
+  },
+  {
+    "source_id": "mountain-yosemite",
+    "source_name": "Mountain Yosemite",
+    "source_parent": "declasse-yosemite-67",
+    "vehicle_id": "mountain-yosemite",
+    "base_model_id": "yosemite-1967",
+    "status": "linked"
+  },
+  {
+    "source_id": "muckspreader-bandito",
+    "source_name": "Muckspreader Bandito",
+    "source_parent": "bf-bandito-77",
+    "vehicle_id": "muckspreader-bandito",
+    "base_model_id": "bandito-77",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "mud-crasher-rancher",
+    "source_name": "Mud Crasher Rancher",
+    "source_parent": "declasse-rancher-86",
+    "vehicle_id": "mud-crasher-rancher",
+    "base_model_id": "rancher-1986",
+    "status": "linked"
+  },
+  {
+    "source_id": "murica-dominator",
+    "source_name": "Murica Dominator",
+    "source_parent": "vapid-dominator-asp",
+    "vehicle_id": "murica-dominator",
+    "base_model_id": "dominator-asp",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "nancys-crawler",
+    "source_name": "Nancy's Crawler",
+    "source_parent": "canis-crawler-82",
+    "vehicle_id": "nancys-crawler",
+    "base_model_id": "crawler-1982",
+    "status": "linked"
+  },
+  {
+    "source_id": "narcos-cavalcade",
+    "source_name": "Narcos Cavalcade",
+    "source_parent": "albany-cavalcade-xl",
+    "vehicle_id": "narcos-cavalcade",
+    "base_model_id": "cavalcade-xl",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "nightlight-schafter",
+    "source_name": "Nightlight Schafter",
+    "source_parent": "benefactor-schafter-s",
+    "vehicle_id": "nightlight-schafter",
+    "base_model_id": "schafter-s",
+    "status": "linked"
+  },
+  {
+    "source_id": "old-glory-caracara",
+    "source_name": "Old Glory Caracara",
+    "source_parent": "vapid-caracara-4x4",
+    "vehicle_id": "old-glory-caracara",
+    "base_model_id": "caracara-4x4",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "oubliette-coquette",
+    "source_name": "Oubliette Coquette",
+    "source_parent": "invetero-coquette-64",
+    "vehicle_id": "oubliette-coquette",
+    "base_model_id": "coquette-1964",
+    "status": "linked"
+  },
+  {
+    "source_id": "party-girl-penumbra",
+    "source_name": "Party Girl Penumbra",
+    "source_parent": "maibatsu-penumbra",
+    "vehicle_id": "party-girl-penumbra",
+    "base_model_id": "penumbra",
+    "status": "confirmed"
+  }
+]

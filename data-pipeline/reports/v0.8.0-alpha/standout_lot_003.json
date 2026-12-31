@@ -1,0 +1,442 @@
+[
+  {
+    "source_id": "peppermint-stanier",
+    "source_name": "Peppermint Stanier",
+    "source_parent": "vapid-stanier",
+    "vehicle_id": "peppermint-stanier",
+    "base_model_id": "stanier-1998",
+    "status": "conflict"
+  },
+  {
+    "source_id": "pink-gin-tulip",
+    "source_name": "Pink Gin Tulip",
+    "source_parent": "declasse-tulip-m-100",
+    "vehicle_id": "pink-gin-tulip",
+    "base_model_id": "tulip-m-100",
+    "status": "linked"
+  },
+  {
+    "source_id": "pink-licorice-astron",
+    "source_name": "Pink Licorice Astron",
+    "source_parent": "pfister-astron",
+    "vehicle_id": "pink-licorice-astron",
+    "base_model_id": "astron",
+    "status": "linked"
+  },
+  {
+    "source_id": "pink-sunset-baller",
+    "source_name": "Pink Sunset Baller",
+    "source_parent": "gallivanter-baller-ii",
+    "vehicle_id": "pink-sunset-baller",
+    "base_model_id": "baller",
+    "status": "linked"
+  },
+  {
+    "source_id": "pixel-elegy",
+    "source_name": "Pixel Elegy",
+    "source_parent": "annis-elegy-retro-custom",
+    "vehicle_id": "pixel-elegy",
+    "base_model_id": "elegy-1990",
+    "status": "linked"
+  },
+  {
+    "source_id": "pop-art-cypher",
+    "source_name": "Pop Art Cypher",
+    "source_parent": "ubermacht-cypher",
+    "vehicle_id": "pop-art-cypher",
+    "base_model_id": "cypher",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "preziosa-cheetah",
+    "source_name": "Preziosa Cheetah",
+    "source_parent": "grotti-cheetah-95",
+    "vehicle_id": "preziosa-cheetah",
+    "base_model_id": "cheetah95",
+    "status": "linked"
+  },
+  {
+    "source_id": "princess-jubilee",
+    "source_name": "Princess Jubilee",
+    "source_parent": "buckingham-jubilee",
+    "vehicle_id": "princess-jubilee",
+    "base_model_id": "jubilee",
+    "status": "linked"
+  },
+  {
+    "source_id": "purple-drank-emerus",
+    "source_name": "Purple Drank Emerus",
+    "source_parent": "progen-emerus",
+    "vehicle_id": "purple-drank-emerus",
+    "base_model_id": "emerus",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "queen-bee-paragon",
+    "source_name": "Queen Bee Paragon",
+    "source_parent": "ascot-paragon",
+    "vehicle_id": "queen-bee-paragon",
+    "base_model_id": "paragon-r-2",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "rampant-stallion",
+    "source_name": "Rampant Stallion",
+    "source_parent": "classique-stallion-68",
+    "vehicle_id": "rampant-stallion",
+    "base_model_id": "stallion",
+    "status": "linked"
+  },
+  {
+    "source_id": "rauls-coquette-classic",
+    "source_name": "Raul's Coquette Classic",
+    "source_parent": "invetero-coquette-64",
+    "vehicle_id": "rauls-coquette-classic",
+    "base_model_id": "coquette-1964",
+    "status": "linked"
+  },
+  {
+    "source_id": "rauls-tempesta",
+    "source_name": "Raul's Tempesta",
+    "source_parent": "pegassi-tempesta",
+    "vehicle_id": "rauls-tempesta",
+    "base_model_id": "tempesta",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "red-apple-orchard-rancher",
+    "source_name": "Red Apple Orchard Rancher",
+    "source_parent": "declasse-rancher-86",
+    "vehicle_id": "red-apple-orchard-rancher",
+    "base_model_id": "rancher-1986",
+    "status": "linked"
+  },
+  {
+    "source_id": "red-hot-hustler",
+    "source_name": "Red Hot Hustler",
+    "source_parent": "vapid-hustler-32",
+    "vehicle_id": "red-hot-hustler",
+    "base_model_id": "hustler",
+    "status": "linked"
+  },
+  {
+    "source_id": "red-queen-dubsta",
+    "source_name": "Red Queen Dubsta",
+    "source_parent": "benefactor-dubsta",
+    "vehicle_id": "red-queen-dubsta",
+    "base_model_id": "dubsta",
+    "status": "linked"
+  },
+  {
+    "source_id": "revenant-gauntlet",
+    "source_name": "Revenant Gauntlet",
+    "source_parent": "bravado-gauntlet-classic",
+    "vehicle_id": "revenant-gauntlet",
+    "base_model_id": "gauntlet-custom-1969",
+    "status": "linked"
+  },
+  {
+    "source_id": "revival-kit-car",
+    "source_name": "Revival Kit Car",
+    "source_parent": "reynolds-kit-car",
+    "vehicle_id": "revival-kit-car",
+    "base_model_id": "kit-car",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "rocket-slamvan",
+    "source_name": "Rocket Slamvan",
+    "source_parent": "vapid-slamvan",
+    "vehicle_id": "rocket-slamvan",
+    "base_model_id": "slamvan",
+    "status": "linked"
+  },
+  {
+    "source_id": "royal-ruby-emerus",
+    "source_name": "Royal Ruby Emerus",
+    "source_parent": "progen-emerus",
+    "vehicle_id": "royal-ruby-emerus",
+    "base_model_id": "emerus",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "sals-chino",
+    "source_name": "Sal's Chino",
+    "source_parent": "dundreary-chino-65",
+    "vehicle_id": "sals-chino",
+    "base_model_id": null,
+    "status": "parent_unmatched"
+  },
+  {
+    "source_id": "seafoam-picador",
+    "source_name": "Seafoam Picador",
+    "source_parent": "declasse-picador-72",
+    "vehicle_id": "seafoam-picador",
+    "base_model_id": null,
+    "status": "parent_unmatched"
+  },
+  {
+    "source_id": "seaspray-emerus",
+    "source_name": "Seaspray Emerus",
+    "source_parent": "progen-emerus",
+    "vehicle_id": "seaspray-emerus",
+    "base_model_id": "emerus",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "shes-all-that-blista",
+    "source_name": "She's All That Blista",
+    "source_parent": "dinka-blista-compact",
+    "vehicle_id": "shes-all-that-blista",
+    "base_model_id": "blista-1985",
+    "status": "linked"
+  },
+  {
+    "source_id": "shrimp-and-save-shifter",
+    "source_name": "Shrimp and Save Shifter",
+    "source_parent": "vapid-shifter",
+    "vehicle_id": "shrimp-and-save-shifter",
+    "base_model_id": "shifter",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "sludge-wraith-injection",
+    "source_name": "Sludge Wraith Injection",
+    "source_parent": "bf-injection-73",
+    "vehicle_id": "sludge-wraith-injection",
+    "base_model_id": "injection-1973",
+    "status": "linked"
+  },
+  {
+    "source_id": "smuggler-caracara",
+    "source_name": "Smuggler Caracara",
+    "source_parent": "vapid-caracara-4x4",
+    "vehicle_id": "smuggler-caracara",
+    "base_model_id": "caracara-4x4",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "smush-ganado",
+    "source_name": "Smush! Ganado",
+    "source_parent": "vapid-ganado-70",
+    "vehicle_id": "smush-ganado",
+    "base_model_id": "ganado-1970",
+    "status": "linked"
+  },
+  {
+    "source_id": "soaring-phoenix",
+    "source_name": "Soaring Phoenix",
+    "source_parent": "imponte-phoenix",
+    "vehicle_id": "soaring-phoenix",
+    "base_model_id": "phoenix",
+    "status": "linked"
+  },
+  {
+    "source_id": "spiderweb-coquette",
+    "source_name": "Spiderweb Coquette",
+    "source_parent": "invetero-coquette-64",
+    "vehicle_id": "spiderweb-coquette",
+    "base_model_id": "coquette-1964",
+    "status": "linked"
+  },
+  {
+    "source_id": "splattered-vitello",
+    "source_name": "Splattered Vitello",
+    "source_parent": "pegassi-vitello",
+    "vehicle_id": "splattered-vitello",
+    "base_model_id": "vitello",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "springtime-sungrazer",
+    "source_name": "Springtime Sungrazer",
+    "source_parent": "sirius-sungrazer-61",
+    "vehicle_id": "springtime-sungrazer",
+    "base_model_id": "sungrazer-1961",
+    "status": "linked"
+  },
+  {
+    "source_id": "status-rsx",
+    "source_name": "Status RSX",
+    "source_parent": "grotti-itali-rsx",
+    "vehicle_id": "status-rsx",
+    "base_model_id": "itali-rsx",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "sunrise-emperor",
+    "source_name": "Sunrise Emperor",
+    "source_parent": "albany-emperor",
+    "vehicle_id": "sunrise-emperor",
+    "base_model_id": "emperor-1985",
+    "status": "linked"
+  },
+  {
+    "source_id": "survivor-riata",
+    "source_name": "Survivor Riata",
+    "source_parent": "vapid-riata-classic",
+    "vehicle_id": "survivor-riata",
+    "base_model_id": null,
+    "status": "parent_unmatched"
+  },
+  {
+    "source_id": "tap-tap-walton",
+    "source_name": "Tap-Tap Walton",
+    "source_parent": "declasse-walton-l35-stock",
+    "vehicle_id": "tap-tap-walton",
+    "base_model_id": "walton-1981",
+    "status": "linked"
+  },
+  {
+    "source_id": "teniente-manana",
+    "source_name": "Teniente Manana",
+    "source_parent": "albany-manana",
+    "vehicle_id": "teniente-manana",
+    "base_model_id": "manana",
+    "status": "linked"
+  },
+  {
+    "source_id": "third-eye-youga",
+    "source_name": "Third Eye Youga",
+    "source_parent": "bravado-youga-74",
+    "vehicle_id": "third-eye-youga",
+    "base_model_id": "youga-1974",
+    "status": "linked"
+  },
+  {
+    "source_id": "thirsty-grouse",
+    "source_name": "Thirsty Grouse",
+    "source_parent": "willard-grouse-92",
+    "vehicle_id": "thirsty-grouse",
+    "base_model_id": "grouse-1992",
+    "status": "linked"
+  },
+  {
+    "source_id": "trash-rebel",
+    "source_name": "Trash Rebel",
+    "source_parent": "karin-rebel",
+    "vehicle_id": "trash-rebel",
+    "base_model_id": "rebel",
+    "status": "linked"
+  },
+  {
+    "source_id": "trippin-picador",
+    "source_name": "Trippin' Picador",
+    "source_parent": "declasse-picador-72",
+    "vehicle_id": "trippin-picador",
+    "base_model_id": null,
+    "status": "parent_unmatched"
+  },
+  {
+    "source_id": "tropic-dawn-youga",
+    "source_name": "Tropic Dawn Youga",
+    "source_parent": "bravado-youga-xl-79",
+    "vehicle_id": "tropic-dawn-youga",
+    "base_model_id": "youga-xl-1979",
+    "status": "linked"
+  },
+  {
+    "source_id": "truth-justice-caracara",
+    "source_name": "Truth & Justice Caracara",
+    "source_parent": "vapid-caracara-4x4",
+    "vehicle_id": "truth-justice-caracara",
+    "base_model_id": "caracara-4x4",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "truther-burrito",
+    "source_name": "Truther Burrito",
+    "source_parent": "declasse-burrito-98",
+    "vehicle_id": "truther-burrito",
+    "base_model_id": "burrito-1998",
+    "status": "linked"
+  },
+  {
+    "source_id": "tsunami-zorrusso",
+    "source_name": "Tsunami Zorrusso",
+    "source_parent": "granforma-zorrusso",
+    "vehicle_id": "tsunami-zorrusso",
+    "base_model_id": "zorrusso",
+    "status": "linked"
+  },
+  {
+    "source_id": "turbo-ruiner",
+    "source_name": "Turbo Ruiner",
+    "source_parent": "imponte-ruiner",
+    "vehicle_id": "turbo-ruiner",
+    "base_model_id": "ruiner",
+    "status": "linked"
+  },
+  {
+    "source_id": "twinstripe-vigero",
+    "source_name": "Twinstripe Vigero",
+    "source_parent": "declasse-vigero-zx-convertible",
+    "vehicle_id": "twinstripe-vigero",
+    "base_model_id": "vigero-zx-convertible",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "valiant-tempesta",
+    "source_name": "Valiant Tempesta",
+    "source_parent": "pegassi-tempesta",
+    "vehicle_id": null,
+    "base_model_id": null,
+    "status": "unmatched"
+  },
+  {
+    "source_id": "vanessas-growler",
+    "source_name": "Vanessa's Growler",
+    "source_parent": "pfister-growler",
+    "vehicle_id": "vanessas-growler",
+    "base_model_id": "growler",
+    "status": "confirmed"
+  },
+  {
+    "source_id": "venomous-marshall",
+    "source_name": "Venomous Marshall",
+    "source_parent": "vapid-marshall",
+    "vehicle_id": "venomous-marshall",
+    "base_model_id": "marshall",
+    "status": "linked"
+  },
+  {
+    "source_id": "venturas-blvd-elegy",
+    "source_name": "Venturas BLVD Elegy",
+    "source_parent": "annis-elegy-retro-custom",
+    "vehicle_id": null,
+    "base_model_id": null,
+    "status": "unmatched"
+  },
+  {
+    "source_id": "verdant-buccaneer",
+    "source_name": "Verdant Buccaneer",
+    "source_parent": "albany-buccaneer",
+    "vehicle_id": "verdant-buccaneer",
+    "base_model_id": "buccaneer",
+    "status": "linked"
+  },
+  {
+    "source_id": "vice-vinyl-coquette",
+    "source_name": "Vice Vinyl Coquette",
+    "source_parent": "invetero-coquette-d10",
+    "vehicle_id": "vice-vinyl-coquette",
+    "base_model_id": "coquette-d10",
+    "status": "linked"
+  },
+  {
+    "source_id": "wymans-67-dominator-buggy",
+    "source_name": "Wyman's '67 Dominator Buggy",
+    "source_parent": "vapid-dominator-67-buggy",
+    "vehicle_id": null,
+    "base_model_id": null,
+    "status": "unmatched"
+  },
+  {
+    "source_id": "yagos-elegy",
+    "source_name": "Yago's Elegy",
+    "source_parent": "annis-elegy-retro-custom",
+    "vehicle_id": "yagos-elegy",
+    "base_model_id": "elegy-1990",
+    "status": "linked"
+  }
+]

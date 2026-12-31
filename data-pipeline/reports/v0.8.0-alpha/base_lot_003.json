@@ -1,0 +1,490 @@
+[
+  {
+    "source_id": "bravado-bison-3800",
+    "name": "Bravado Bison 3800",
+    "vehicle_id": "bison-3800",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/bravado-bison-3800/"
+  },
+  {
+    "source_id": "albany-primo",
+    "name": "Albany Primo",
+    "vehicle_id": "primo",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "filled"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/albany-primo/"
+  },
+  {
+    "source_id": "vapid-montagne-xl",
+    "name": "Vapid Montagne XL",
+    "vehicle_id": "montagne-xl",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/vapid-montagne-xl/"
+  },
+  {
+    "source_id": "vapid-sandking-xt",
+    "name": "Vapid Sandking XT",
+    "vehicle_id": "sandking-xt",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/vapid-sandking-xt/"
+  },
+  {
+    "source_id": "willard-grouse-92",
+    "name": "Willard Grouse '92",
+    "vehicle_id": "grouse-1992",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "filled"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/willard-grouse-92/"
+  },
+  {
+    "source_id": "albany-manana",
+    "name": "Albany Manana '77",
+    "vehicle_id": "manana",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/albany-manana/"
+  },
+  {
+    "source_id": "vapid-stanier-55",
+    "name": "Vapid Stanier '55",
+    "vehicle_id": "stanier",
+    "fields": {
+      "speed": "unknown_or_blocked",
+      "acceleration": "unknown_or_blocked",
+      "handling": "confirmed",
+      "offroad": "unknown_or_blocked",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/vapid-stanier-55/"
+  },
+  {
+    "source_id": "declasse-burrito-98",
+    "name": "Declasse Burrito '98",
+    "vehicle_id": "burrito-1998",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "unknown_or_blocked"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/declasse-burrito-98/"
+  },
+  {
+    "source_id": "declasse-tulip-m-100",
+    "name": "Declasse Tulip M-100 '78",
+    "vehicle_id": "tulip-m-100",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/declasse-tulip-m-100/"
+  },
+  {
+    "source_id": "sirius-sungrazer-61",
+    "name": "Sirius Sungrazer '61",
+    "vehicle_id": "sungrazer-1961",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/sirius-sungrazer-61/"
+  },
+  {
+    "source_id": "declasse-yosemite-67",
+    "name": "Declasse Yosemite '67",
+    "vehicle_id": "yosemite-1967",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "filled"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/declasse-yosemite-67/"
+  },
+  {
+    "source_id": "schyster-woodland-85",
+    "name": "Schyster Woodland '85",
+    "vehicle_id": "woodland-1985",
+    "fields": {
+      "speed": "filled",
+      "acceleration": "filled",
+      "handling": "filled",
+      "offroad": "filled",
+      "strength": "filled",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "filled"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/schyster-woodland-85/"
+  },
+  {
+    "source_id": "bravado-dorado",
+    "name": "Bravado Dorado",
+    "vehicle_id": "dorado",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/bravado-dorado/"
+  },
+  {
+    "source_id": "vapid-rumpo",
+    "name": "Vapid Rumpo",
+    "vehicle_id": "rumpo",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "unknown_or_blocked"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/vapid-rumpo/"
+  },
+  {
+    "source_id": "vapid-marshall",
+    "name": "Vapid Marshall",
+    "vehicle_id": "marshall",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "unknown_or_blocked"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/vapid-marshall/"
+  },
+  {
+    "source_id": "vapid-speedo",
+    "name": "Vapid Speedo",
+    "vehicle_id": "speedo",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "unknown_or_blocked"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/vapid-speedo/"
+  },
+  {
+    "source_id": "declasse-parkland-71",
+    "name": "Declasse Parkland '71",
+    "vehicle_id": "parkland-1971",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/declasse-parkland-71/"
+  },
+  {
+    "source_id": "vapid-shuttle",
+    "name": "Vapid Shuttle",
+    "vehicle_id": "shuttle",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "unknown_or_blocked"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/vapid-shuttle/"
+  },
+  {
+    "source_id": "hvy-wastelander",
+    "name": "HVY Wastelander",
+    "vehicle_id": "wastelander",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "unknown_or_blocked"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/hvy-wastelander/"
+  },
+  {
+    "source_id": "annis-hellion",
+    "name": "Annis Hellion '95",
+    "vehicle_id": "hellion",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/annis-hellion/"
+  },
+  {
+    "source_id": "vapid-slamvan",
+    "name": "Vapid Slamvan '56",
+    "vehicle_id": "slamvan",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "filled"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/vapid-slamvan/"
+  },
+  {
+    "source_id": "bravado-youga-xl-79",
+    "name": "Bravado Youga XL '79",
+    "vehicle_id": "youga-xl-1979",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "unknown_or_blocked"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/bravado-youga-xl-79/"
+  },
+  {
+    "source_id": "declasse-rancher-86",
+    "name": "Declasse Rancher '86",
+    "vehicle_id": "rancher-1986",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/declasse-rancher-86/"
+  },
+  {
+    "source_id": "canis-crawler-82",
+    "name": "Canis Crawler '82",
+    "vehicle_id": "crawler-1982",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/canis-crawler-82/"
+  },
+  {
+    "source_id": "vapid-hustler-32",
+    "name": "Vapid Hustler '32",
+    "vehicle_id": "hustler",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/vapid-hustler-32/"
+  },
+  {
+    "source_id": "albany-emperor",
+    "name": "Albany Emperor '85",
+    "vehicle_id": "emperor-1985",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/albany-emperor/"
+  },
+  {
+    "source_id": "declasse-bobcat-500-55",
+    "name": "Declasse Bobcat 500 '55",
+    "vehicle_id": "bobcat-500-1955",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/declasse-bobcat-500-55/"
+  },
+  {
+    "source_id": "bravado-youga-74",
+    "name": "Bravado Youga '74",
+    "vehicle_id": "youga-1974",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "unknown_or_blocked"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/bravado-youga-74/"
+  },
+  {
+    "source_id": "vapid-riata-classic",
+    "name": "Vapid Riata '70",
+    "vehicle_id": null,
+    "fields": {},
+    "source": "https://leonidaracing.com/cars/vehicles/vapid-riata-classic/",
+    "candidates": []
+  },
+  {
+    "source_id": "mer-can-blast",
+    "name": "Mer-Can Blast",
+    "vehicle_id": "blast",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "unknown_or_blocked"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/mer-can-blast/"
+  },
+  {
+    "source_id": "vapid-reclaimer-70",
+    "name": "Vapid Reclaimer '70",
+    "vehicle_id": "reclaimer-1970",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/vapid-reclaimer-70/"
+  }
+]

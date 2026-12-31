@@ -80,3 +80,9 @@ Branche data/vehicles-catalog ; pas de publication, ni fusion dans main.
 - Comparaison de budgets 50/75/100 % pour chaînes mesurées documentées. Les estimations restent séparées, une option de filtrage budgétaire les rend plus lisibles.
 - Reste : 25 fiches non rapprochées, 2 provisoires, 8 doublons à arbitrer ; obtenir des mesures par version, des prix/ateliers/conditions exacts, de véritables preuves de compatibilité et des images autorisées. Les offres et effets vérifiés restent vides.
 - [Rapport détaillé](../data-pipeline/reports/v0.7.0-alpha/REPORT.md).
+
+## v0.8.0-alpha — 1er janvier 2027
+- Données : 594 fiches, 202 Standout reliées ; 146 fiches sources rapprochées, 84 observations de tuning et 4 comparaisons de coûts kit/pièces. 6 conflits nouveaux conservés dans le rapport.
+- Interface : onglet Véhicules, comparatif META indicatif par objectif et source ; atelier, essais Leonida Racing non sélectionnables. Les pondérations sont des choix de conception, pas des performances mesurées.
+- 14 ateliers conservés, 142 véhicules avec spécialiste. Aucune offre vérifiée complète supplémentaire, aucune image autorisée supplémentaire.
+- Pas de fusion main, pas de publication. Les clés locales de sauvegarde restent stables. Voir data-pipeline/reports/v0.8.0-alpha/REPORT.md pour les lots et limites.

@@ -78,3 +78,19 @@ export interface MenuReference {
 export interface IdentityAlias {
  historical_id: ID; preferred_profile_id: ID; status: 'same_name_candidate'; source: string; note: string;
 }
+
+export type NullableStats = Record<StatKey, number|null>;
+export interface RacingMeasurement {
+ vehicle_id: ID; source_id: string; stock: NullableStats; tuned: NullableStats;
+ register_price:number|null; sell_value:number|null; specialist_shop_id:ID|null;
+ source:string; game_version:null; confidence:'community'; needs_review:true; image_url:null;
+}
+export interface RacingStudyObservation {
+ id:ID; vehicle_id:ID; name:string; category:PartCategory|null; context:string; price:number|null;
+ deltas:NullableStats; road_rating_delta:number|null; shop_id:ID|null; availability:boolean|null;
+ game_version:null; market_reference_ids:ID[]; technical_hashes:string[];
+ confidence:'community'; needs_review:true; image_url:null; source:string;
+}
+export interface RacingKitComparison {vehicle_id:ID;name:string;kit_price:number;separate_parts_price:number;source:string;game_version:null}
+export interface RacingAttribution {attribution:string;license:string;license_url:string;terms_url:string;checked_at:string}
+export interface RacingStudy extends RacingAttribution {source:string;platform:string;mode:string;tested_versions:string[];period:string;items:RacingStudyObservation[];kit_comparisons:RacingKitComparison[]}

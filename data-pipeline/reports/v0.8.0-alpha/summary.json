@@ -1,0 +1,33 @@
+{
+  "total": 594,
+  "base": 312,
+  "standout": 282,
+  "parents": 202,
+  "base_mapped": 146,
+  "base_total": 151,
+  "variant_status": {
+    "unmatched": 5,
+    "confirmed": 59,
+    "linked": 98,
+    "parent_unmatched": 10,
+    "conflict": 3
+  },
+  "fields": {
+    "confirmed": 810,
+    "unknown_or_blocked": 314,
+    "filled": 41,
+    "conflict": 3
+  },
+  "conflicts": 6,
+  "stats_any": 199,
+  "stats_all": 190,
+  "specialists": 142,
+  "register": 243,
+  "sell": 114,
+  "measure_stock": 146,
+  "measure_tuned": 11,
+  "study_rows": 84,
+  "kit_comparisons": 4,
+  "with_technical": 0,
+  "with_market": 4
+}

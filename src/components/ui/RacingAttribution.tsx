@@ -1,0 +1,2 @@
+import {datasets} from '../../data';
+export default function RacingAttribution(){const a=datasets.racing;return <p className="text-xs text-app-muted"><a href="https://leonidaracing.com/cars/" target="_blank" rel="noreferrer" className="underline text-accent">{a.attribution}</a> · <a href={a.license_url} target="_blank" rel="noreferrer" className="underline text-accent">{a.license}</a> · relevé le {a.checked_at}. Données rapprochées, libellés de contexte traduits, scores calculés par le Companion.</p>}

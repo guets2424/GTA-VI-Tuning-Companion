@@ -15,7 +15,7 @@ describe('Source profiles',()=>{
    for(const v of p){if(v.vehicle_id){expect(idx.vehicles[v.vehicle_id]).toBe(i+1);expect(datasets.vehicles.find(x=>x.id===v.vehicle_id)?.is_standout).toBe(false);}expect(v.game_version).toBeNull();expect(v.image_url).toBeNull();expect(v.needs_review).toBe(true);for(const n of Object.values(v.base_stats))expect(n===null||(n>=0&&n<=10)).toBe(true);for(const part of v.estimated_parts)expect(part[5]).toHaveLength(5);}
    all=all.concat(p);
   }
-  expect(all.length).toBe(281);expect(new Set(all.map(p=>p.source)).size).toBe(281);expect(Object.keys(idx.vehicles)).toHaveLength(256);
+  expect(all.length).toBe(281);expect(new Set(all.map(p=>p.source)).size).toBe(281);expect(Object.keys(idx.vehicles)).toHaveLength(257);
   expect(profileCandidates(all.find(p=>p.estimated_parts.length>0)!).every(x=>x.kind==='estimated')).toBe(true);
  });
  it('does not compare different evidence levels or different known stat masks',()=>{

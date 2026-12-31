@@ -1,0 +1,962 @@
+[
+  {
+    "source_id": "progen-emerus",
+    "name": "Progen Emerus",
+    "vehicle_id": "emerus",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/progen-emerus/"
+  },
+  {
+    "source_id": "pegassi-vitello",
+    "name": "Pegassi Vitello",
+    "vehicle_id": "vitello",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/pegassi-vitello/"
+  },
+  {
+    "source_id": "truffade-thrax",
+    "name": "Truffade Thrax",
+    "vehicle_id": "thrax",
+    "fields": {
+      "speed": "filled",
+      "acceleration": "filled",
+      "handling": "filled",
+      "offroad": "filled",
+      "strength": "filled",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "filled"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/truffade-thrax/"
+  },
+  {
+    "source_id": "piccia-furia",
+    "name": "Piccia Furia",
+    "vehicle_id": "furia",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/piccia-furia/"
+  },
+  {
+    "source_id": "pfister-comet-s2-cabrio",
+    "name": "Pfister Comet S2",
+    "vehicle_id": "comet-s2",
+    "fields": {
+      "speed": "unknown_or_blocked",
+      "acceleration": "confirmed",
+      "handling": "unknown_or_blocked",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/pfister-comet-s2-cabrio/"
+  },
+  {
+    "source_id": "grotti-itali-rsx",
+    "name": "Grotti Itali RSX",
+    "vehicle_id": "itali-rsx",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/grotti-itali-rsx/"
+  },
+  {
+    "source_id": "granforma-zorrusso",
+    "name": "GranForma Zorrusso",
+    "vehicle_id": "zorrusso",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/granforma-zorrusso/"
+  },
+  {
+    "source_id": "pegassi-tempesta",
+    "name": "Pegassi Tempesta",
+    "vehicle_id": "tempesta",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/pegassi-tempesta/"
+  },
+  {
+    "source_id": "invetero-coquette-d10",
+    "name": "Invetero Coquette D10",
+    "vehicle_id": "coquette-d10",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/invetero-coquette-d10/"
+  },
+  {
+    "source_id": "bravado-gauntlet-hellfire",
+    "name": "Bravado Gauntlet Hellfire",
+    "vehicle_id": "gauntlet-hellfire",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/bravado-gauntlet-hellfire/"
+  },
+  {
+    "source_id": "pegassi-infernus-classic",
+    "name": "Pegassi Infernus '96",
+    "vehicle_id": "infernus-1996",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/pegassi-infernus-classic/"
+  },
+  {
+    "source_id": "declasse-mamba-gt",
+    "name": "Declasse Mamba GT '64",
+    "vehicle_id": "mamba-gt",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/declasse-mamba-gt/"
+  },
+  {
+    "source_id": "pfister-neon",
+    "name": "Pfister Neon",
+    "vehicle_id": "neon",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/pfister-neon/"
+  },
+  {
+    "source_id": "benefactor-schutzen",
+    "name": "Benefactor Schutzen",
+    "vehicle_id": "schutzen",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/benefactor-schutzen/"
+  },
+  {
+    "source_id": "ocelot-jugular",
+    "name": "Ocelot Jugular",
+    "vehicle_id": "jugular",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/ocelot-jugular/"
+  },
+  {
+    "source_id": "grotti-carbonizzare",
+    "name": "Grotti Carbonizzare",
+    "vehicle_id": "carbonizzare",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/grotti-carbonizzare/"
+  },
+  {
+    "source_id": "ascot-paragon",
+    "name": "Ascot Paragon",
+    "vehicle_id": "paragon-r-2",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/ascot-paragon/"
+  },
+  {
+    "source_id": "pfister-comet-retro-custom",
+    "name": "Pfister Comet '88",
+    "vehicle_id": "comet-1988",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/pfister-comet-retro-custom/"
+  },
+  {
+    "source_id": "coil-raiden",
+    "name": "Coil Raiden",
+    "vehicle_id": "raiden",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "unknown_or_blocked"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/coil-raiden/"
+  },
+  {
+    "source_id": "pfister-growler",
+    "name": "Pfister Growler",
+    "vehicle_id": "growler",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/pfister-growler/"
+  },
+  {
+    "source_id": "grotti-cheetah-95",
+    "name": "Grotti Cheetah '95",
+    "vehicle_id": "cheetah95",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/grotti-cheetah-95/"
+  },
+  {
+    "source_id": "vapid-dominator-gt",
+    "name": "Vapid Dominator GT",
+    "vehicle_id": "dominator-gt",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/vapid-dominator-gt/"
+  },
+  {
+    "source_id": "declasse-vigero-zx-convertible",
+    "name": "Declasse Vigero ZX Convertible",
+    "vehicle_id": "vigero-zx-convertible",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/declasse-vigero-zx-convertible/"
+  },
+  {
+    "source_id": "ubermacht-cypher",
+    "name": "Übermacht Cypher",
+    "vehicle_id": "cypher",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/ubermacht-cypher/"
+  },
+  {
+    "source_id": "invetero-coquette",
+    "name": "Invetero Coquette",
+    "vehicle_id": "coquette-standard",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/invetero-coquette/"
+  },
+  {
+    "source_id": "albany-v-str",
+    "name": "Albany V-STR",
+    "vehicle_id": "v-str",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/albany-v-str/"
+  },
+  {
+    "source_id": "bravado-banshee",
+    "name": "Bravado Banshee",
+    "vehicle_id": "banshee",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/bravado-banshee/"
+  },
+  {
+    "source_id": "reynolds-kit-car",
+    "name": "Reynolds Kit Car",
+    "vehicle_id": "kit-car",
+    "fields": {
+      "speed": "filled",
+      "acceleration": "filled",
+      "handling": "filled",
+      "offroad": "filled",
+      "strength": "filled",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "unknown_or_blocked"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/reynolds-kit-car/"
+  },
+  {
+    "source_id": "pegassi-toros",
+    "name": "Pegassi Toros",
+    "vehicle_id": "toros",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/pegassi-toros/"
+  },
+  {
+    "source_id": "buckingham-windsor-drop",
+    "name": "Buckingham Windsor Drop",
+    "vehicle_id": "windsor-drop",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/buckingham-windsor-drop/"
+  },
+  {
+    "source_id": "emperor-vectre",
+    "name": "Emperor Vectre",
+    "vehicle_id": "vectre",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/emperor-vectre/"
+  },
+  {
+    "source_id": "obey-8f-drafter",
+    "name": "Obey 8F Drafter",
+    "vehicle_id": "8f-drafter",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/obey-8f-drafter/"
+  },
+  {
+    "source_id": "pfister-astron",
+    "name": "Pfister Astron",
+    "vehicle_id": "astron",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/pfister-astron/"
+  },
+  {
+    "source_id": "benefactor-schafter-v12",
+    "name": "Benefactor Schafter V12",
+    "vehicle_id": "schafter-v12",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/benefactor-schafter-v12/"
+  },
+  {
+    "source_id": "annis-elegy-retro-custom",
+    "name": "Annis Elegy '90",
+    "vehicle_id": "elegy-1990",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/annis-elegy-retro-custom/"
+  },
+  {
+    "source_id": "bravado-buffalo-stx",
+    "name": "Bravado Buffalo '19",
+    "vehicle_id": "buffalo-2019",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/bravado-buffalo-stx/"
+  },
+  {
+    "source_id": "vapid-dominator-asp",
+    "name": "Vapid Dominator ASP",
+    "vehicle_id": "dominator-asp",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "filled"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/vapid-dominator-asp/"
+  },
+  {
+    "source_id": "schyster-pmp-700",
+    "name": "Schyster PMP 700",
+    "vehicle_id": "pmp-700",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "filled"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/schyster-pmp-700/"
+  },
+  {
+    "source_id": "gallivanter-baller-st-d",
+    "name": "Gallivanter Baller ST-D",
+    "vehicle_id": "baller-st-d",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/gallivanter-baller-st-d/"
+  },
+  {
+    "source_id": "buckingham-jubilee",
+    "name": "Buckingham Jubilee",
+    "vehicle_id": "jubilee",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/buckingham-jubilee/"
+  },
+  {
+    "source_id": "vapid-dominator",
+    "name": "Vapid Dominator",
+    "vehicle_id": "dominator",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/vapid-dominator/"
+  },
+  {
+    "source_id": "gallivanter-baller-ii",
+    "name": "Gallivanter Baller",
+    "vehicle_id": "baller",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/gallivanter-baller-ii/"
+  },
+  {
+    "source_id": "emperor-sultan",
+    "name": "Emperor Sultan",
+    "vehicle_id": "sultan",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/emperor-sultan/"
+  },
+  {
+    "source_id": "obey-tailgater-s",
+    "name": "Obey Tailgater S",
+    "vehicle_id": "tailgater-s",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/obey-tailgater-s/"
+  },
+  {
+    "source_id": "albany-hermes-50",
+    "name": "Albany Hermes '50",
+    "vehicle_id": "hermes",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/albany-hermes-50/"
+  },
+  {
+    "source_id": "maibatsu-penumbra",
+    "name": "Maibatsu Penumbra",
+    "vehicle_id": "penumbra",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/maibatsu-penumbra/"
+  },
+  {
+    "source_id": "dinka-sugoi",
+    "name": "Dinka Sugoi",
+    "vehicle_id": "sugoi",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/dinka-sugoi/"
+  },
+  {
+    "source_id": "fathom-fr36",
+    "name": "Fathom FR36",
+    "vehicle_id": "fr36",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/fathom-fr36/"
+  },
+  {
+    "source_id": "ubermacht-rebla-gts",
+    "name": "Übermacht Rebla GTS",
+    "vehicle_id": "rebla-gts",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/ubermacht-rebla-gts/"
+  },
+  {
+    "source_id": "vapid-lowline",
+    "name": "Vapid Lowline",
+    "vehicle_id": "lowline",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/vapid-lowline/"
+  },
+  {
+    "source_id": "benefactor-schafter-s",
+    "name": "Benefactor Schafter S",
+    "vehicle_id": "schafter-s",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/benefactor-schafter-s/"
+  },
+  {
+    "source_id": "bf-injection-73",
+    "name": "BF Injection '73",
+    "vehicle_id": "injection-1973",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/bf-injection-73/"
+  },
+  {
+    "source_id": "maibatsu-penumbra-ff",
+    "name": "Maibatsu Penumbra FF '97",
+    "vehicle_id": "penumbra-ff",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/maibatsu-penumbra-ff/"
+  },
+  {
+    "source_id": "albany-cavalcade-xl",
+    "name": "Albany Cavalcade XL",
+    "vehicle_id": "cavalcade-xl",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/albany-cavalcade-xl/"
+  },
+  {
+    "source_id": "karin-intruder",
+    "name": "Karin Intruder",
+    "vehicle_id": "intruder",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/karin-intruder/"
+  },
+  {
+    "source_id": "obey-animus",
+    "name": "Obey Animus",
+    "vehicle_id": "animus",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/obey-animus/"
+  },
+  {
+    "source_id": "dinka-chavos-xs",
+    "name": "Dinka Chavos XS",
+    "vehicle_id": "chavos-xs",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "filled"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/dinka-chavos-xs/"
+  },
+  {
+    "source_id": "bravado-buffalo",
+    "name": "Bravado Buffalo '07",
+    "vehicle_id": "buffalo-2007",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "filled"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/bravado-buffalo/"
+  },
+  {
+    "source_id": "vapid-dominator-67-buggy",
+    "name": "Vapid Dominator '67 Buggy",
+    "vehicle_id": "dominator-buggy-1967",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/vapid-dominator-67-buggy/"
+  },
+  {
+    "source_id": "classique-stallion-68",
+    "name": "Classique Stallion '68",
+    "vehicle_id": "stallion",
+    "fields": {
+      "speed": "confirmed",
+      "acceleration": "confirmed",
+      "handling": "confirmed",
+      "offroad": "confirmed",
+      "strength": "confirmed",
+      "register_price": "unknown_or_blocked",
+      "sell_value": "unknown_or_blocked",
+      "specialist_shop_id": "confirmed"
+    },
+    "source": "https://leonidaracing.com/cars/vehicles/classique-stallion-68/"
+  }
+]
