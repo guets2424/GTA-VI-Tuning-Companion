@@ -1,0 +1,160 @@
+{
+  "lot": 5,
+  "attempted": 41,
+  "profiles": 41,
+  "linked": 20,
+  "exact": 17,
+  "provisional": 3,
+  "stock_fields": 170,
+  "estimated_part_rows": 945,
+  "specific_slots": 224,
+  "named_options": 445,
+  "unmatched": [
+    {
+      "name": "Vapid Caracara 4x4",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-caracara-4x4.html",
+      "candidates": [
+        "caracara",
+        "caracara-4x4"
+      ],
+      "match": "ambiguous"
+    },
+    {
+      "name": "'65 Dundreary Chino",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-chino.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Karin Contender",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-contender.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "'65 Vapid Dominator",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-dominator-67.html",
+      "candidates": [
+        "dominator",
+        "dominator-1965"
+      ],
+      "match": "ambiguous"
+    },
+    {
+      "name": "'67 Vapid Dominator Buggy",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-dominator-buggy.html",
+      "candidates": [
+        "buggy67",
+        "dominator-buggy-1967"
+      ],
+      "match": "ambiguous"
+    },
+    {
+      "name": "Vapid Dominator",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-dominator.html",
+      "candidates": [
+        "dominator",
+        "dominator-1965"
+      ],
+      "match": "ambiguous"
+    },
+    {
+      "name": "'69 Bravado Gauntlet Custom",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-gauntlet-classic-custom.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Vapid Marshall",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-marshall.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "'70 Vapid Reclaimer",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-reclaimer-1970.html",
+      "candidates": [
+        "reclaimer",
+        "reclaimer-1970"
+      ],
+      "match": "ambiguous"
+    },
+    {
+      "name": "Vapid Reclaimer",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-reclaimer.html",
+      "candidates": [
+        "reclaimer",
+        "reclaimer-1970"
+      ],
+      "match": "ambiguous"
+    },
+    {
+      "name": "Vapid Riata",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-riata.html",
+      "candidates": [
+        "riata"
+      ],
+      "match": "multiple_profiles"
+    },
+    {
+      "name": "'98 Vapid Stanier",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-stanier-moderne.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Taxi",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-taxi.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "'80 Interstate Yankee",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-tow-truck.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "VCMM Train",
+      "source": "https://www.leonidakit.com/en/vehicules/vcmm-train.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Walter Crusher",
+      "source": "https://www.leonidakit.com/en/vehicules/walter-crusher.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "'72 Western Cliffhanger",
+      "source": "https://www.leonidakit.com/en/vehicules/western-cliffhanger-1972.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Bottcher Duster",
+      "source": "https://www.leonidakit.com/en/vehicules/western-company-duster.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Western Nightblade",
+      "source": "https://www.leonidakit.com/en/vehicules/western-nightblade.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Western Sovereign 107",
+      "source": "https://www.leonidakit.com/en/vehicules/western-sovereign.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "'78 Osprey Journey",
+      "source": "https://www.leonidakit.com/en/vehicules/zirconium-journey.html",
+      "candidates": [],
+      "match": "unmatched"
+    }
+  ]
+}

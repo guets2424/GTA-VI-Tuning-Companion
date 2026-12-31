@@ -59,3 +59,10 @@ python -m unittest discover -s data-pipeline/scripts -p "test_*.py"
 Les lots révisés sont dans batches/v0.3.0 et reports/v0.3.0, les lots historiques restent intacts. Reconstituer le catalogue strict à partir de ces lots :
 `python data-pipeline/scripts/release_catalog.py`.
 Chaque rapport conserve les lignes exclues, les divergences et les rapprochements. Les identifiants de pièces techniques ne prouvent pas leur disponibilité en boutique : les fichiers offers et performance_effects restent vides tant que des observations fiables et réutilisables ne sont pas obtenues.
+
+## Profils individuels v0.6.0-alpha
+Avec Python et lxml, préparer un dossier de réponses HTML autorisées (index list.html, liste urls.json des liens individuels, pages nommées selon leur URL) et une copie du catalogue **antérieur** à l'enrichissement. L'importeur ne télécharge rien, ne stocke aucun visuel et peut être rejoué hors ligne :
+```bash
+python data-pipeline/scripts/import_vehicle_profiles.py /chemin/cache-source /chemin/vehicles-baseline.json
+```
+Le script produit les cinq lots sous public/data/profiles, le manifeste, les rapports et le catalogue enrichi ; ne pas relancer sur un catalogue déjà enrichi. Toujours vérifier diff et conflits avant commit. Les prix non documentés sont null, les estimations sont isolées ; les fichiers HTML ne sont pas versionnés.

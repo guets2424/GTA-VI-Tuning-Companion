@@ -1,0 +1,131 @@
+{
+  "lot": 1,
+  "attempted": 60,
+  "profiles": 60,
+  "linked": 41,
+  "exact": 35,
+  "provisional": 6,
+  "stock_fields": 210,
+  "estimated_part_rows": 1093,
+  "specific_slots": 226,
+  "named_options": 447,
+  "unmatched": [
+    {
+      "name": "Airgator Airboat 09",
+      "source": "https://www.leonidakit.com/en/vehicules/airboat-09.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Whiffler Airport Bus",
+      "source": "https://www.leonidakit.com/en/vehicules/airport-bus.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "'85 Albany Emperor",
+      "source": "https://www.leonidakit.com/en/vehicules/albany-emperor.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Amloco (GE Genesis)",
+      "source": "https://www.leonidakit.com/en/vehicules/amloco-ge-genesis.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "'73 BF Injection",
+      "source": "https://www.leonidakit.com/en/vehicules/bf-injection-1973.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Tuff BMX",
+      "source": "https://www.leonidakit.com/en/vehicules/bmx.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "'95 Bravado Bison 900",
+      "source": "https://www.leonidakit.com/en/vehicules/bravado-bison-900-95.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Bravado Gauntlet Hellfire",
+      "source": "https://www.leonidakit.com/en/vehicules/bravado-gauntlet-hellfire.html",
+      "candidates": [
+        "gauntlet",
+        "gauntlet-hellfire"
+      ],
+      "match": "ambiguous"
+    },
+    {
+      "name": "Vapid Rumpo",
+      "source": "https://www.leonidakit.com/en/vehicules/bravado-rumpo.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "'74 Bravado Youga",
+      "source": "https://www.leonidakit.com/en/vehicules/bravado-youga-classic.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Declasse Ambulance",
+      "source": "https://www.leonidakit.com/en/vehicules/brute-ambulance.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Whiffler Bus",
+      "source": "https://www.leonidakit.com/en/vehicules/brute-bus.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Brute Ripley",
+      "source": "https://www.leonidakit.com/en/vehicules/brute-ripley.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "'99 Interstate Stockade",
+      "source": "https://www.leonidakit.com/en/vehicules/brute-stockade.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Bottcher Buzzard",
+      "source": "https://www.leonidakit.com/en/vehicules/buckingham-buzzard.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Buckingham Maverick",
+      "source": "https://www.leonidakit.com/en/vehicules/buckingham-maverick.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Lapwing Nimbus",
+      "source": "https://www.leonidakit.com/en/vehicules/buckingham-nimbus.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Buckingham Swift",
+      "source": "https://www.leonidakit.com/en/vehicules/buckingham-swift.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "'92 Willard Grouse",
+      "source": "https://www.leonidakit.com/en/vehicules/buick-skylark-6.html",
+      "candidates": [],
+      "match": "unmatched"
+    }
+  ]
+}

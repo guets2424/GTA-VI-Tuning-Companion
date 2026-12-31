@@ -12,6 +12,8 @@ const panel='rounded-2xl border border-app-border bg-app-surface p-4';
 const action='min-h-11 rounded-xl border border-app-border px-3 py-2 font-semibold';
 import {publishedObservations as published} from '../utils/market';
 import MarketReferences from '../components/ui/MarketReferences';
+import VehicleProfilePanel from '../components/ui/VehicleProfilePanel';
+import {marketObservation} from '../utils/market';
 const shopName=(id:string)=>datasets.shops.items.find(s=>s.id===id)?.name??'Atelier inconnu';
 
 function ObservationForm({vehicle,draft,selected,onAdd}:{vehicle:Vehicle;draft:TuningDraft;selected:TuningObservation[];onAdd:(o:TuningObservation)=>void}){
@@ -91,6 +93,7 @@ export default function ConfiguratorPage({selected:vehicle,onBrowse,state,onChan
   </div>
   {selected.length>0&&<div className={panel}><h3 className="mb-2 font-bold">Ateliers à visiter</h3>{[...new Set(selected.map(o=>o.shopId))].map(id=><div key={id} className="border-t border-app-border py-2"><p className="font-semibold">{shopName(id)}</p>{selected.filter(o=>o.shopId===id).map(o=><p key={o.id} className="flex justify-between gap-2 text-sm"><span>{o.name}</span><PriceTag value={o.price}/></p>)}</div>)}<p className="text-xs text-app-muted">Regroupement par atelier, pas un itinéraire ni un ordre de montage garanti.</p></div>}
   <details className={panel}><summary className="cursor-pointer font-bold">Ajouter un relevé personnel</summary><div className="mt-3"><ObservationForm key={vehicle.id+draft.version} vehicle={vehicle} draft={draft} selected={selected} onAdd={o=>onChange(s=>({...s,observations:[...s.observations,o]}))}/></div></details>
+  <VehicleProfilePanel key={vehicle.id} vehicle={vehicle} preset={draft.mode==='guided'?preset:undefined} owned={draft.owned} budget={draft.budget} onQuote={r=>{const quote=marketObservation(r);if(quote)update({mode:'free',version:'',selected:[quote.id]});else setMessage('Atelier ou catégorie inconnus : consultez le relevé source.');}}/>
   <MarketReferences vehicleId={vehicle.id} onQuote={o=>{update({mode:'free',version:'',selected:[o.id]});}}/>
   <form className={panel+' space-y-2'} onSubmit={e=>{e.preventDefault();if(!stale&&buildName.trim()){try{onSave(buildName.trim(),vehicle.id,draft,selected);setBuildName('');setMessage('Build sauvegardé dans Mon Garage.');}catch(e){setMessage('Sauvegarde refusée : '+(e instanceof Error?e.message:'build invalide'));}}}}>
    <label className="block text-sm">Nom du build<input className={field} value={buildName} maxLength={100} required onChange={e=>setBuildName(e.target.value)} placeholder="Ma préparation"/></label>

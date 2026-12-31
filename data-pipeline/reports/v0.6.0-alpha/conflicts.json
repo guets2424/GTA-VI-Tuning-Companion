@@ -1,0 +1,646 @@
+[
+  {
+    "vehicle_id": "primo",
+    "field": "sell_value",
+    "previous": 660,
+    "source_value": 600,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "v-str",
+    "field": "sell_value",
+    "previous": 4400,
+    "source_value": 4000,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "elegy-1990",
+    "field": "sell_value",
+    "previous": 4235,
+    "source_value": 3850,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "growler",
+    "field": "sell_value",
+    "previous": 13310,
+    "source_value": 12100,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "animus",
+    "field": "sell_value",
+    "previous": 2585,
+    "source_value": 2350,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "schafter-s",
+    "field": "sell_value",
+    "previous": 3630,
+    "source_value": 3300,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "schafter-v12",
+    "field": "sell_value",
+    "previous": 1870,
+    "source_value": 2900,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "schutzen",
+    "field": "sell_value",
+    "previous": 16610,
+    "source_value": 15100,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "xls",
+    "field": "sell_value",
+    "previous": 4785,
+    "source_value": 4350,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "bandito-77",
+    "field": "sell_value",
+    "previous": 3460,
+    "source_value": 1300,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "bison-1800",
+    "field": "sell_value",
+    "previous": 2475,
+    "source_value": 2250,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "buffalo-2019",
+    "field": "sell_value",
+    "previous": 3355,
+    "source_value": 3050,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "buffalo-2007",
+    "field": "sell_value",
+    "previous": 2365,
+    "source_value": 2150,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "dorado",
+    "field": "sell_value",
+    "previous": 650,
+    "source_value": 1100,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "youga-xl-1979",
+    "field": "sell_value",
+    "previous": 3190,
+    "source_value": 2900,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "lasso-1990",
+    "field": "sell_value",
+    "previous": 2200,
+    "source_value": 3750,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "transient",
+    "field": "sell_value",
+    "previous": 2145,
+    "source_value": 1950,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "devanity-1959",
+    "field": "sell_value",
+    "previous": 6490,
+    "source_value": 5900,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "kamacho",
+    "field": "sell_value",
+    "previous": 6555,
+    "source_value": 6050,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "mesa",
+    "field": "sell_value",
+    "previous": 1300,
+    "source_value": 2150,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "vectre",
+    "field": "sell_value",
+    "previous": 4400,
+    "source_value": 4000,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "impaler-2020",
+    "field": "sell_value",
+    "previous": 1595,
+    "source_value": 1450,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "akane",
+    "field": "sell_value",
+    "previous": 1595,
+    "source_value": 1450,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "bogan",
+    "field": "sell_value",
+    "previous": 660,
+    "source_value": 600,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "sojourn",
+    "field": "sell_value",
+    "previous": 1980,
+    "source_value": 1800,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "raiden",
+    "field": "sell_value",
+    "previous": 8250,
+    "source_value": 7500,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "bobcat-500-1955",
+    "field": "sell_value",
+    "previous": 4400,
+    "source_value": 4000,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "burrito-1998",
+    "field": "sell_value",
+    "previous": 2365,
+    "source_value": 2150,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "vamos-1974",
+    "field": "sell_value",
+    "previous": 4620,
+    "source_value": 1600,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "vigero-zx-convertible",
+    "field": "sell_value",
+    "previous": 11110,
+    "source_value": 10100,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "yosemite-1500",
+    "field": "sell_value",
+    "previous": 2035,
+    "source_value": 1550,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "yosemite-1967",
+    "field": "sell_value",
+    "previous": 1870,
+    "source_value": 1700,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "blista-1985",
+    "field": "sell_value",
+    "previous": 825,
+    "source_value": 750,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "double-t",
+    "field": "sell_value",
+    "previous": 1870,
+    "source_value": 1700,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "sugoi",
+    "field": "sell_value",
+    "previous": 2810,
+    "source_value": 3150,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "verus",
+    "field": "sell_value",
+    "previous": 1045,
+    "source_value": 950,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "gresley-xt",
+    "field": "sell_value",
+    "previous": 4345,
+    "source_value": 3950,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "landstalker-xl",
+    "field": "sell_value",
+    "previous": 2500,
+    "source_value": 4200,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "paragon-r-2",
+    "field": "sell_value",
+    "previous": 16555,
+    "source_value": 15050,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "fr36",
+    "field": "sell_value",
+    "previous": 1100,
+    "source_value": 1000,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "montagne-xl",
+    "field": "sell_value",
+    "previous": 550,
+    "source_value": 950,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "lowline",
+    "field": "sell_value",
+    "previous": 750,
+    "source_value": 1300,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "shifter",
+    "field": "sell_value",
+    "previous": 2145,
+    "source_value": 1950,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "itali-rsx",
+    "field": "sell_value",
+    "previous": 18260,
+    "source_value": 16600,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "chavos-xs",
+    "field": "sell_value",
+    "previous": 550,
+    "source_value": 1100,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "asterope-gz",
+    "field": "sell_value",
+    "previous": 495,
+    "source_value": 450,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "intruder",
+    "field": "sell_value",
+    "previous": 825,
+    "source_value": 750,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "sultan",
+    "field": "sell_value",
+    "previous": 1460,
+    "source_value": 1450,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "vivanite",
+    "field": "sell_value",
+    "previous": 2970,
+    "source_value": 2700,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "vitello",
+    "field": "sell_value",
+    "previous": 18865,
+    "source_value": 17150,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "arcturus-1993",
+    "field": "sell_value",
+    "previous": 990,
+    "source_value": 900,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "manchez",
+    "field": "sell_value",
+    "previous": 770,
+    "source_value": 700,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "penumbra",
+    "field": "sell_value",
+    "previous": 1265,
+    "source_value": 1150,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "sanchez",
+    "field": "acceleration",
+    "previous": 5.4,
+    "source_value": 5.9,
+    "source": "https://www.leonidakit.com/en/vehicules/maibatsu-sanchez.html"
+  },
+  {
+    "vehicle_id": "blast",
+    "field": "sell_value",
+    "previous": 1430,
+    "source_value": 1300,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "carbon-rs",
+    "field": "sell_value",
+    "previous": 2640,
+    "source_value": 2400,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "sfb-1000",
+    "field": "sell_value",
+    "previous": 3135,
+    "source_value": 2850,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "8f-drafter",
+    "field": "sell_value",
+    "previous": 5555,
+    "source_value": 5050,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "tailgater-s",
+    "field": "sell_value",
+    "previous": 2310,
+    "source_value": 2100,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "jugular",
+    "field": "sell_value",
+    "previous": 5700,
+    "source_value": 9650,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "infernus-1996",
+    "field": "sell_value",
+    "previous": 17160,
+    "source_value": 15600,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "astron",
+    "field": "sell_value",
+    "previous": 4620,
+    "source_value": 4200,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "comet-s2",
+    "field": "speed",
+    "previous": 7.7,
+    "source_value": 7.8,
+    "source": "https://www.leonidakit.com/en/vehicules/pfister-comet-s2.html"
+  },
+  {
+    "vehicle_id": "comet-s2",
+    "field": "handling",
+    "previous": 7.6,
+    "source_value": 7.2,
+    "source": "https://www.leonidakit.com/en/vehicules/pfister-comet-s2.html"
+  },
+  {
+    "vehicle_id": "comet-s2",
+    "field": "sell_value",
+    "previous": 16500,
+    "source_value": 15000,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "neon",
+    "field": "sell_value",
+    "previous": 4290,
+    "source_value": 6600,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "lectro",
+    "field": "sell_value",
+    "previous": 1595,
+    "source_value": 1450,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "emerus",
+    "field": "sell_value",
+    "previous": 21890,
+    "source_value": 19900,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "bison-3800",
+    "field": "sell_value",
+    "previous": 4015,
+    "source_value": 3650,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "pmp-700",
+    "field": "sell_value",
+    "previous": 3200,
+    "source_value": 1450,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "sungrazer-1961",
+    "field": "sell_value",
+    "previous": 4620,
+    "source_value": 4200,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "transgressor-1967",
+    "field": "sell_value",
+    "previous": 6060,
+    "source_value": 5850,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "ragno",
+    "field": "sell_value",
+    "previous": 660,
+    "source_value": 600,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "cypher",
+    "field": "sell_value",
+    "previous": 6875,
+    "source_value": 6250,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "sentinel-1985",
+    "field": "sell_value",
+    "previous": 1760,
+    "source_value": 1600,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "apoc",
+    "field": "sell_value",
+    "previous": 1760,
+    "source_value": 1600,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "aleutian",
+    "field": "sell_value",
+    "previous": 2420,
+    "source_value": 2200,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "dominator-asp",
+    "field": "sell_value",
+    "previous": 3355,
+    "source_value": 3050,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "dominator-gt",
+    "field": "sell_value",
+    "previous": 3245,
+    "source_value": 2950,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "ganado-1970",
+    "field": "sell_value",
+    "previous": 1980,
+    "source_value": 1800,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "montagne",
+    "field": "sell_value",
+    "previous": 450,
+    "source_value": 700,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "sandking-xl",
+    "field": "sell_value",
+    "previous": 4400,
+    "source_value": 4000,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "sandking-xt",
+    "field": "sell_value",
+    "previous": 6270,
+    "source_value": 5700,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "speedo",
+    "field": "sell_value",
+    "previous": 2035,
+    "source_value": 1850,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "stanier-g2",
+    "field": "sell_value",
+    "previous": 1100,
+    "source_value": 1000,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "stanier",
+    "field": "speed",
+    "previous": 3.9,
+    "source_value": 4.2,
+    "source": "https://www.leonidakit.com/en/vehicules/vapid-stanier.html"
+  },
+  {
+    "vehicle_id": "stanier",
+    "field": "acceleration",
+    "previous": 3.7,
+    "source_value": 4.4,
+    "source": "https://www.leonidakit.com/en/vehicules/vapid-stanier.html"
+  },
+  {
+    "vehicle_id": "stanier",
+    "field": "offroad",
+    "previous": 3.7,
+    "source_value": 4.0,
+    "source": "https://www.leonidakit.com/en/vehicules/vapid-stanier.html"
+  },
+  {
+    "vehicle_id": "stanier",
+    "field": "register_price",
+    "previous": 3400,
+    "source_value": 14500,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "greta",
+    "field": "sell_value",
+    "previous": 450,
+    "source_value": 750,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "zombie-chopper-2",
+    "field": "sell_value",
+    "previous": 3740,
+    "source_value": 3400,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "nimbe",
+    "field": "sell_value",
+    "previous": 330,
+    "source_value": 450,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  }
+]

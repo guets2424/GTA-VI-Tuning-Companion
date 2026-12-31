@@ -1,0 +1,116 @@
+{
+  "lot": 2,
+  "attempted": 60,
+  "profiles": 60,
+  "linked": 44,
+  "exact": 41,
+  "provisional": 3,
+  "stock_fields": 238,
+  "estimated_part_rows": 1396,
+  "specific_slots": 260,
+  "named_options": 560,
+  "unmatched": [
+    {
+      "name": "'85 Schyster Woodland",
+      "source": "https://www.leonidakit.com/en/vehicules/chrysler-lebaron-town-country.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Crest Kayak",
+      "source": "https://www.leonidakit.com/en/vehicules/crest-kayak.html",
+      "candidates": [
+        "crest-kayak",
+        "kayak"
+      ],
+      "match": "ambiguous"
+    },
+    {
+      "name": "Walter Cruiser",
+      "source": "https://www.leonidakit.com/en/vehicules/cruiser.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Declasse Granger 3600LX",
+      "source": "https://www.leonidakit.com/en/vehicules/declasse-granger-3600lx.html",
+      "candidates": [
+        "granger",
+        "granger-3600lx"
+      ],
+      "match": "ambiguous"
+    },
+    {
+      "name": "Declasse Granger",
+      "source": "https://www.leonidakit.com/en/vehicules/declasse-granger.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "'80 Declasse Impaler",
+      "source": "https://www.leonidakit.com/en/vehicules/declasse-impaler-lx.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "'95 Declasse Impaler SZ",
+      "source": "https://www.leonidakit.com/en/vehicules/declasse-impaler-sz.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "'71 Declasse Parkland",
+      "source": "https://www.leonidakit.com/en/vehicules/declasse-parkland-1971.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "'72 Declasse Picador",
+      "source": "https://www.leonidakit.com/en/vehicules/declasse-picador.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "'86 Declasse Rancher",
+      "source": "https://www.leonidakit.com/en/vehicules/declasse-rancher.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "'72 Declasse Tulip",
+      "source": "https://www.leonidakit.com/en/vehicules/declasse-tulip.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "'81 Declasse Walton",
+      "source": "https://www.leonidakit.com/en/vehicules/declasse-walton-l35-stock.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "'72 Dinka Enduro",
+      "source": "https://www.leonidakit.com/en/vehicules/dinka-enduro.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Buckingham Jubilee",
+      "source": "https://www.leonidakit.com/en/vehicules/enus-jubilee.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Buckingham Windsor Drop",
+      "source": "https://www.leonidakit.com/en/vehicules/enus-windsor.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Gallivanter Baller",
+      "source": "https://www.leonidakit.com/en/vehicules/gallivanter-baller.html",
+      "candidates": [],
+      "match": "unmatched"
+    }
+  ]
+}

@@ -61,3 +61,12 @@ Compilation : JS principal ~244 kB (~76 kB gzip), CSS ~11,3 kB (~3,5 kB gzip), p
 - Garage local : sauvegarde de builds nommés, duplication, renommage, comparaison, réouverture, suppression confirmée et feuille de route cochable. Import/export JSON et CSV de relevés personnels, validation stricte et refus d'écrasement. Anciennes clés de brouillons et réglages préservées, nouvelle clé de builds alpha.
 - Routes et grands jeux de données séparés ; le plus gros chunk reste inférieur à 500 kB. Aucun déploiement ni fusion sur main.
 - Tests finaux : 28/28 Vitest, 10/10 Python, ESLint, TypeScript/Vite, Chromium mobile 320/393 px et desktop 1280 px réussis. Devis communautaire sans simulation, sauvegarde/duplication/comparaison, feuille de route, export et réimport JSON, restauration du build, persistance du thème, PWA hors ligne et index technique réussis. Aucun incident JS. Plus gros chunk 301,61 kB (20,21 kB gzip), entrée JS 233,94 kB (75,07 kB gzip), précache 42 ressources (1046,12 KiB). Safari/iPhone physique non testé.
+
+## Avancement v0.6.0-alpha — 01/01/2027
+Branche de travail : data/vehicles-catalog. Pas de publication ni fusion dans main.
+- Catalogue : 570 véhicules, 288 modèles de base et 282 Standout, 137 avec au moins une stat (123 avec cinq), 80 spécialistes, 224 prix d'enregistrement et 129 valeurs de revente non nulles.
+- 281 fiches Leonidakit : 171 correspondances exactes, 16 provisoires (année à confirmer), 94 non rapprochées. Aucun véhicule supprimé, aucune variante associée par approximation.
+- Les valeurs contradictoires deviennent null et les deux chiffres restent dans conflicts.json. Les 92 conflits comprennent des valeurs de revente incompatibles ; pas de présomption de remise ou bonus.
+- Mode guidé : recommandations indicatives par groupe de statistiques réellement renseignées, niveau de preuve et coût ; les estimations ne sont pas cumulées et les rapprochements provisoires sont exclus de ce classement. L'optimiseur strict reste réservé aux chaînes de mesures contextualisées.
+- Reste : corroborer les 94 fiches, notamment les identités Gauntlet, Bison 900, Crawler et Tulip non résolues dans l'import précédent ; obtenir prix/compatibilités/effets exacts par version et des images avec permission. Les offres et effets vérifiés restent vides.
+- Rapport et fichiers de contrôle : [v0.6.0-alpha](../data-pipeline/reports/v0.6.0-alpha/REPORT.md).

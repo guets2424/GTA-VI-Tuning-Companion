@@ -1,0 +1,21 @@
+{
+  "downloaded": 281,
+  "failed": [],
+  "linked": 187,
+  "exact": 171,
+  "provisional": 16,
+  "enriched_vehicles": 124,
+  "new_stock_fields": 491,
+  "new_register_prices": 0,
+  "new_sell_values": 10,
+  "register_prices": 224,
+  "sell_values": 129,
+  "new_specialists": 54,
+  "conflict_fields": 92,
+  "vehicles_any_stats": 137,
+  "vehicles_all_stats": 123,
+  "specialist_links": 80,
+  "estimated_part_rows": 5053,
+  "specific_slots": 1184,
+  "named_options": 1949
+}

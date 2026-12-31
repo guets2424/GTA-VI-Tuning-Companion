@@ -33,3 +33,10 @@
 - 220 relevés Leonidakit avec permission de reprise des chiffres et attribution : 214 prix, 92 deltas partiels, 191 liens de modèle, 148 liens atelier, 100 références sélectionnables comme devis unique (pas de combinaison).
 - Mon Garage : builds nommés, duplication, renommage, réouverture, comparaison, feuille de route et cases d'achat persistantes. Sauvegarde JSON, import fusion sans écrasement, CSV des relevés personnels.
 - Découpage des routes et des deux grands jeux de données ; service worker précache l'ensemble. Aucun déploiement.
+
+## 0.6.0-alpha — 1er janvier 2027
+- 281 fiches individuelles, cinq lots de 60 maximum, 171 liens exacts et 16 provisoires, 94 sans lien ; 124 véhicules enrichis.
+- 491 champs de statistiques ajoutés, 54 spécialistes ajoutés, 92 contradictions neutralisées et documentées.
+- 5 053 lignes de gains/prix estimés, 1 184 emplacements spécifiques et 1 949 options nommées (comptages sur les 281 fiches, pas des pièces uniques).
+- Catalogue détaillé par véhicule et classement guidé des pistes partielles, séparé selon les preuves et les champs connus. Aucun cumul d'estimations, aucune offre vérifiée créée.
+- Fichiers JSON précachés hors ligne, sauvegardes et IDs d'origine préservés.

@@ -1,0 +1,150 @@
+{
+  "lot": 3,
+  "attempted": 60,
+  "profiles": 60,
+  "linked": 39,
+  "exact": 35,
+  "provisional": 4,
+  "stock_fields": 210,
+  "estimated_part_rows": 650,
+  "specific_slots": 178,
+  "named_options": 209,
+  "unmatched": [
+    {
+      "name": "'95 Grotti Cheetah",
+      "source": "https://www.leonidakit.com/en/vehicules/grotti-cheetah-classic.html",
+      "candidates": [
+        "cheetah-1995",
+        "cheetah95"
+      ],
+      "match": "ambiguous"
+    },
+    {
+      "name": "Piccia Furia",
+      "source": "https://www.leonidakit.com/en/vehicules/grotti-furia.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Hauners APC",
+      "source": "https://www.leonidakit.com/en/vehicules/hauners-apc.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Hauners Cargobob",
+      "source": "https://www.leonidakit.com/en/vehicules/hauners-cargobob.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Hauners P-996 LAZER",
+      "source": "https://www.leonidakit.com/en/vehicules/hauners-p-996-lazer.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Cartright Biff",
+      "source": "https://www.leonidakit.com/en/vehicules/hvy-biff.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "HVY Wastelander",
+      "source": "https://www.leonidakit.com/en/vehicules/hvy-wastelander.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Interstate Ambulance",
+      "source": "https://www.leonidakit.com/en/vehicules/interstate-ambulance.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "'64 Invetero Coquette",
+      "source": "https://www.leonidakit.com/en/vehicules/invetero-coquette-1964.html",
+      "candidates": [
+        "coquette-1964"
+      ],
+      "match": "multiple_profiles"
+    },
+    {
+      "name": "Invetero Coquette D10",
+      "source": "https://www.leonidakit.com/en/vehicules/invetero-coquette-d10.html",
+      "candidates": [
+        "coquette",
+        "coquette-d10"
+      ],
+      "match": "ambiguous"
+    },
+    {
+      "name": "Invetero Coquette",
+      "source": "https://www.leonidakit.com/en/vehicules/invetero-coquette.html",
+      "candidates": [
+        "coquette-1964"
+      ],
+      "match": "multiple_profiles"
+    },
+    {
+      "name": "'99 Jack Sheepe Fieldmaster",
+      "source": "https://www.leonidakit.com/en/vehicules/jack-sheepe-fieldmaster-1999.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "'82 Canis Crawler",
+      "source": "https://www.leonidakit.com/en/vehicules/jeep-scrambler-cj8.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Cartright Hauler",
+      "source": "https://www.leonidakit.com/en/vehicules/jobuilt-hauler.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Lapwing Mammatus",
+      "source": "https://www.leonidakit.com/en/vehicules/jobuilt-mammatus.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "'98 Karin Feroci",
+      "source": "https://www.leonidakit.com/en/vehicules/lampadati-feroci.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Lapwing 300-H",
+      "source": "https://www.leonidakit.com/en/vehicules/lapwing-300-h.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Lapwing Mallard",
+      "source": "https://www.leonidakit.com/en/vehicules/lapwing-mallard.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "LCC Avarus",
+      "source": "https://www.leonidakit.com/en/vehicules/lcc-avarus.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Lure Predator L20S",
+      "source": "https://www.leonidakit.com/en/vehicules/lure-predator-l20s.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "'82 Maibatsu Caddy",
+      "source": "https://www.leonidakit.com/en/vehicules/maibatsu-caddy-1982.html",
+      "candidates": [],
+      "match": "unmatched"
+    }
+  ]
+}

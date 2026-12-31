@@ -1,0 +1,121 @@
+{
+  "lot": 4,
+  "attempted": 60,
+  "profiles": 60,
+  "linked": 43,
+  "exact": 43,
+  "provisional": 0,
+  "stock_fields": 210,
+  "estimated_part_rows": 969,
+  "specific_slots": 296,
+  "named_options": 288,
+  "unmatched": [
+    {
+      "name": "Vice City Monorail",
+      "source": "https://www.leonidakit.com/en/vehicules/monorail-de-vice-city.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Maibatsu Caddy",
+      "source": "https://www.leonidakit.com/en/vehicules/nagasaki-caddy.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Dingus Como",
+      "source": "https://www.leonidakit.com/en/vehicules/nagasaki-dinghy.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Calder Marquis",
+      "source": "https://www.leonidakit.com/en/vehicules/nagasaki-marquis.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Mer-Can Outlaw",
+      "source": "https://www.leonidakit.com/en/vehicules/nagasaki-outlaw.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Nagasaki Tao",
+      "source": "https://www.leonidakit.com/en/vehicules/nagasaki-tao.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Granforma Zorrusso",
+      "source": "https://www.leonidakit.com/en/vehicules/pegassi-zorrusso.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "'88 Pfister Comet",
+      "source": "https://www.leonidakit.com/en/vehicules/pfister-comet-retro-custom.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Principe Alvino V1",
+      "source": "https://www.leonidakit.com/en/vehicules/principe-alvino-v1.html",
+      "candidates": [
+        "alvino",
+        "alvino-v1"
+      ],
+      "match": "ambiguous"
+    },
+    {
+      "name": "Principe Esskey",
+      "source": "https://www.leonidakit.com/en/vehicules/principe-esskey.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "'70 Vapid Riata",
+      "source": "https://www.leonidakit.com/en/vehicules/riata.html",
+      "candidates": [
+        "riata"
+      ],
+      "match": "multiple_profiles"
+    },
+    {
+      "name": "Del Perro Scorcher",
+      "source": "https://www.leonidakit.com/en/vehicules/scorcher.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Seashark Hydroblast",
+      "source": "https://www.leonidakit.com/en/vehicules/seashark-hydroblast.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Truffade Thrax: where to find it",
+      "source": "https://www.leonidakit.com/en/vehicules/truffade-thrax.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "Übermacht FCR 1000",
+      "source": "https://www.leonidakit.com/en/vehicules/ubermacht-fcr-1000.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "'97 Interstate Benson",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-benson.html",
+      "candidates": [],
+      "match": "unmatched"
+    },
+    {
+      "name": "'84 Declasse Bobcat XL",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-bobcat-xl.html",
+      "candidates": [],
+      "match": "unmatched"
+    }
+  ]
+}
