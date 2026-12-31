@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "0.3.0-preview",
-  "updatedAt": "2026-12-30",
+  "dataVersion": "0.4.0-alpha",
+  "updatedAt": "2026-12-31",
   "items": [
     {
       "id": "rideout-customs",
       "name": "Rideout Customs",
       "region": "Vice City",
-      "district": "Vice City",
+      "district": "Crosstown",
       "specialties": [
         "Donks"
       ],
@@ -25,15 +25,33 @@
             "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
             "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
             "checkedAt": "2026-12-30"
+          },
+          {
+            "name": "GTA6Gang (CC BY 4.0, selection/grouping)",
+            "url": "https://gta6gang.com/data/stores.json",
+            "checkedAt": "2026-12-31",
+            "note": "Exact normalized name; district/county grouping. Original source: https://www.powerpyx.com/gta-6-all-mod-shops/"
+          },
+          {
+            "name": "gta6.gg map / GTAVIMap by Jean Ropke (CC BY 4.0)",
+            "url": "https://gta6.gg/wp-json/gta6gg-map/v1/open/markers",
+            "checkedAt": "2026-12-31",
+            "note": "native_mod_shops; exact normalized name and unique native coordinate. Existing map coordinate retained separately."
           }
         ]
+      },
+      "county": "Vice-Dale County",
+      "native_position": {
+        "x": -871.36,
+        "y": 973.78,
+        "z": 2.35
       }
     },
     {
       "id": "whisler-motorsport",
       "name": "Whisler Motorsport",
       "region": "Port Gellhorn",
-      "district": "Port Gellhorn",
+      "district": "Gellhorn Raceway",
       "specialties": [
         "Racing"
       ],
@@ -51,15 +69,33 @@
             "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
             "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
             "checkedAt": "2026-12-30"
+          },
+          {
+            "name": "GTA6Gang (CC BY 4.0, selection/grouping)",
+            "url": "https://gta6gang.com/data/stores.json",
+            "checkedAt": "2026-12-31",
+            "note": "Exact normalized name; district/county grouping. Original source: https://www.powerpyx.com/gta-6-all-mod-shops/"
+          },
+          {
+            "name": "gta6.gg map / GTAVIMap by Jean Ropke (CC BY 4.0)",
+            "url": "https://gta6.gg/wp-json/gta6gg-map/v1/open/markers",
+            "checkedAt": "2026-12-31",
+            "note": "native_mod_shops; exact normalized name and unique native coordinate. Existing map coordinate retained separately."
           }
         ]
+      },
+      "county": "Kelly County",
+      "native_position": {
+        "x": -6434.13,
+        "y": 2601.52,
+        "z": 16.67
       }
     },
     {
       "id": "euroform-automotive",
       "name": "Euroform Automotive",
       "region": "Vice City",
-      "district": "Vice City",
+      "district": "Little Cuba",
       "specialties": [
         "Luxury"
       ],
@@ -77,8 +113,26 @@
             "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
             "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
             "checkedAt": "2026-12-30"
+          },
+          {
+            "name": "GTA6Gang (CC BY 4.0, selection/grouping)",
+            "url": "https://gta6gang.com/data/stores.json",
+            "checkedAt": "2026-12-31",
+            "note": "Exact normalized name; district/county grouping. Original source: https://www.powerpyx.com/gta-6-all-mod-shops/"
+          },
+          {
+            "name": "gta6.gg map / GTAVIMap by Jean Ropke (CC BY 4.0)",
+            "url": "https://gta6.gg/wp-json/gta6gg-map/v1/open/markers",
+            "checkedAt": "2026-12-31",
+            "note": "native_mod_shops; exact normalized name and unique native coordinate. Existing map coordinate retained separately."
           }
         ]
+      },
+      "county": "Vice-Dale County",
+      "native_position": {
+        "x": -1155.32,
+        "y": -127.15,
+        "z": 1.35
       }
     },
     {
@@ -103,8 +157,26 @@
             "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
             "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
             "checkedAt": "2026-12-30"
+          },
+          {
+            "name": "GTA6Gang (CC BY 4.0, selection/grouping)",
+            "url": "https://gta6gang.com/data/stores.json",
+            "checkedAt": "2026-12-31",
+            "note": "Exact normalized name; district/county grouping. Original source: https://www.powerpyx.com/gta-6-all-mod-shops/"
+          },
+          {
+            "name": "gta6.gg map / GTAVIMap by Jean Ropke (CC BY 4.0)",
+            "url": "https://gta6.gg/wp-json/gta6gg-map/v1/open/markers",
+            "checkedAt": "2026-12-31",
+            "note": "native_mod_shops; exact normalized name and unique native coordinate. Existing map coordinate retained separately."
           }
         ]
+      },
+      "county": "Mariana County",
+      "native_position": {
+        "x": -3087.79,
+        "y": -6609.71,
+        "z": 3.32
       }
     },
     {
@@ -129,8 +201,26 @@
             "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
             "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
             "checkedAt": "2026-12-30"
+          },
+          {
+            "name": "GTA6Gang (CC BY 4.0, selection/grouping)",
+            "url": "https://gta6gang.com/data/stores.json",
+            "checkedAt": "2026-12-31",
+            "note": "Exact normalized name; district/county grouping. Original source: https://www.powerpyx.com/gta-6-all-mod-shops/"
+          },
+          {
+            "name": "gta6.gg map / GTAVIMap by Jean Ropke (CC BY 4.0)",
+            "url": "https://gta6.gg/wp-json/gta6gg-map/v1/open/markers",
+            "checkedAt": "2026-12-31",
+            "note": "native_mod_shops; exact normalized name and unique native coordinate. Existing map coordinate retained separately."
           }
         ]
+      },
+      "county": "Mariana County",
+      "native_position": {
+        "x": -6628.45,
+        "y": -126.28,
+        "z": 7.09
       }
     },
     {
@@ -155,15 +245,27 @@
             "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
             "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
             "checkedAt": "2026-12-30"
+          },
+          {
+            "name": "gta6.gg map / GTAVIMap by Jean Ropke (CC BY 4.0)",
+            "url": "https://gta6.gg/wp-json/gta6gg-map/v1/open/markers",
+            "checkedAt": "2026-12-31",
+            "note": "native_mod_shops; exact normalized name and unique native coordinate. Existing map coordinate retained separately."
           }
         ]
+      },
+      "county": null,
+      "native_position": {
+        "x": -2065.97,
+        "y": -2110.98,
+        "z": 4.43
       }
     },
     {
       "id": "vice-auto-customs",
       "name": "Vice Auto Customs",
       "region": "Vice City",
-      "district": "Vice City",
+      "district": "Salton",
       "specialties": [
         "Tuner"
       ],
@@ -181,15 +283,33 @@
             "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
             "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
             "checkedAt": "2026-12-30"
+          },
+          {
+            "name": "GTA6Gang (CC BY 4.0, selection/grouping)",
+            "url": "https://gta6gang.com/data/stores.json",
+            "checkedAt": "2026-12-31",
+            "note": "Exact normalized name; district/county grouping. Original source: https://www.powerpyx.com/gta-6-all-mod-shops/"
+          },
+          {
+            "name": "gta6.gg map / GTAVIMap by Jean Ropke (CC BY 4.0)",
+            "url": "https://gta6.gg/wp-json/gta6gg-map/v1/open/markers",
+            "checkedAt": "2026-12-31",
+            "note": "native_mod_shops; exact normalized name and unique native coordinate. Existing map coordinate retained separately."
           }
         ]
+      },
+      "county": "Vice-Dale County",
+      "native_position": {
+        "x": -1605.22,
+        "y": 388.23,
+        "z": 3.37
       }
     },
     {
       "id": "lowballers-customs",
       "name": "Lowballers Customs",
       "region": "Vice City",
-      "district": "Vice City",
+      "district": "Balsero",
       "specialties": [
         "Lowriders"
       ],
@@ -207,15 +327,33 @@
             "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
             "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
             "checkedAt": "2026-12-30"
+          },
+          {
+            "name": "GTA6Gang (CC BY 4.0, selection/grouping)",
+            "url": "https://gta6gang.com/data/stores.json",
+            "checkedAt": "2026-12-31",
+            "note": "Exact normalized name; district/county grouping. Original source: https://www.powerpyx.com/gta-6-all-mod-shops/"
+          },
+          {
+            "name": "gta6.gg map / GTAVIMap by Jean Ropke (CC BY 4.0)",
+            "url": "https://gta6.gg/wp-json/gta6gg-map/v1/open/markers",
+            "checkedAt": "2026-12-31",
+            "note": "native_mod_shops; exact normalized name and unique native coordinate. Existing map coordinate retained separately."
           }
         ]
+      },
+      "county": "Vice-Dale County",
+      "native_position": {
+        "x": -2248.21,
+        "y": 290.63,
+        "z": 3.36
       }
     },
     {
       "id": "vice-vinyl",
       "name": "Vice Vinyl",
       "region": "Vice City",
-      "district": "Vice City",
+      "district": "Stockyard",
       "specialties": [
         "Vinyl"
       ],
@@ -233,15 +371,33 @@
             "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
             "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
             "checkedAt": "2026-12-30"
+          },
+          {
+            "name": "GTA6Gang (CC BY 4.0, selection/grouping)",
+            "url": "https://gta6gang.com/data/stores.json",
+            "checkedAt": "2026-12-31",
+            "note": "Exact normalized name; district/county grouping. Original source: https://www.powerpyx.com/gta-6-all-mod-shops/"
+          },
+          {
+            "name": "gta6.gg map / GTAVIMap by Jean Ropke (CC BY 4.0)",
+            "url": "https://gta6.gg/wp-json/gta6gg-map/v1/open/markers",
+            "checkedAt": "2026-12-31",
+            "note": "native_mod_shops; exact normalized name and unique native coordinate. Existing map coordinate retained separately."
           }
         ]
+      },
+      "county": "Vice-Dale County",
+      "native_position": {
+        "x": -398.63,
+        "y": 1689.06,
+        "z": 2.59
       }
     },
     {
       "id": "stockyard-speedshop",
       "name": "Stockyard Speedshop",
       "region": "Vice City",
-      "district": "Vice City",
+      "district": "Stockyard",
       "specialties": [
         "Hot Rods"
       ],
@@ -259,15 +415,33 @@
             "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
             "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
             "checkedAt": "2026-12-30"
+          },
+          {
+            "name": "GTA6Gang (CC BY 4.0, selection/grouping)",
+            "url": "https://gta6gang.com/data/stores.json",
+            "checkedAt": "2026-12-31",
+            "note": "Exact normalized name; district/county grouping. Original source: https://www.powerpyx.com/gta-6-all-mod-shops/"
+          },
+          {
+            "name": "gta6.gg map / GTAVIMap by Jean Ropke (CC BY 4.0)",
+            "url": "https://gta6.gg/wp-json/gta6gg-map/v1/open/markers",
+            "checkedAt": "2026-12-31",
+            "note": "native_mod_shops; exact normalized name and unique native coordinate. Existing map coordinate retained separately."
           }
         ]
+      },
+      "county": "Vice-Dale County",
+      "native_position": {
+        "x": -251.78,
+        "y": 1956.49,
+        "z": 3.11
       }
     },
     {
       "id": "dirt-merchants",
       "name": "Dirt Merchants",
       "region": "Port Gellhorn",
-      "district": "Port Gellhorn",
+      "district": "Gellhorn Raceway",
       "specialties": [
         "Dirt Bikes"
       ],
@@ -285,8 +459,26 @@
             "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
             "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
             "checkedAt": "2026-12-30"
+          },
+          {
+            "name": "GTA6Gang (CC BY 4.0, selection/grouping)",
+            "url": "https://gta6gang.com/data/stores.json",
+            "checkedAt": "2026-12-31",
+            "note": "Exact normalized name; district/county grouping. Original source: https://www.powerpyx.com/gta-6-all-mod-shops/"
+          },
+          {
+            "name": "gta6.gg map / GTAVIMap by Jean Ropke (CC BY 4.0)",
+            "url": "https://gta6.gg/wp-json/gta6gg-map/v1/open/markers",
+            "checkedAt": "2026-12-31",
+            "note": "native_mod_shops; exact normalized name and unique native coordinate. Existing map coordinate retained separately."
           }
         ]
+      },
+      "county": "Kelly County",
+      "native_position": {
+        "x": -6406.7,
+        "y": 2783.92,
+        "z": 9.68
       }
     },
     {
@@ -311,8 +503,26 @@
             "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
             "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
             "checkedAt": "2026-12-30"
+          },
+          {
+            "name": "GTA6Gang (CC BY 4.0, selection/grouping)",
+            "url": "https://gta6gang.com/data/stores.json",
+            "checkedAt": "2026-12-31",
+            "note": "Exact normalized name; district/county grouping. Original source: https://www.powerpyx.com/gta-6-all-mod-shops/"
+          },
+          {
+            "name": "gta6.gg map / GTAVIMap by Jean Ropke (CC BY 4.0)",
+            "url": "https://gta6.gg/wp-json/gta6gg-map/v1/open/markers",
+            "checkedAt": "2026-12-31",
+            "note": "native_mod_shops; exact normalized name and unique native coordinate. Existing map coordinate retained separately."
           }
         ]
+      },
+      "county": "Kelly County",
+      "native_position": {
+        "x": -6301.02,
+        "y": 4232.35,
+        "z": 22.79
       }
     },
     {
@@ -337,15 +547,23 @@
             "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
             "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
             "checkedAt": "2026-12-30"
+          },
+          {
+            "name": "GTA6Gang (CC BY 4.0, selection/grouping)",
+            "url": "https://gta6gang.com/data/stores.json",
+            "checkedAt": "2026-12-31",
+            "note": "Exact normalized name; district/county grouping. Original source: https://www.powerpyx.com/gta-6-all-mod-shops/"
           }
         ]
-      }
+      },
+      "county": "Leonard County",
+      "native_position": null
     },
     {
       "id": "ledford-motorcycle-workshop",
       "name": "Ledford Motorcycle Workshop",
       "region": "hamlet",
-      "district": null,
+      "district": "Grayson",
       "specialties": [
         "Chopper"
       ],
@@ -363,9 +581,17 @@
             "name": "Open GTA 6 Map (fbritoferreira), CC BY 4.0",
             "url": "https://github.com/fbritoferreira/gta6/blob/main/public/data/locations.json",
             "checkedAt": "2026-12-30"
+          },
+          {
+            "name": "GTA6Gang (CC BY 4.0, selection/grouping)",
+            "url": "https://gta6gang.com/data/stores.json",
+            "checkedAt": "2026-12-31",
+            "note": "Exact normalized name; district/county grouping. Original source: https://www.powerpyx.com/gta-6-all-mod-shops/"
           }
         ]
-      }
+      },
+      "county": "Lummox County",
+      "native_position": null
     }
   ]
 }

@@ -30,3 +30,8 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+## v0.4.0-alpha — compléments
+- NotHGM, https://github.com/NotHGM/gta6-hash-database/tree/35ce734666acf316bfef1e82190b55a6ce314ad4/data/community : MIT pour la recherche propre. Import limité aux lignes dont la provenance est exactement `game-files`, noms d'identifiants techniques seuls et hash joaat recalculé. Aucun fichier du jeu, texte, image ni autre asset. 18 entrées multiorigines exclues du nouvel index ; les 18 entrées historiques distinctes sont conservées. Notice MIT complète dans `public/data/technical/LICENSE.txt`. Les droits éventuels de Rockstar ne sont pas transférés par la licence de l'index.
+- GTA6Gang (https://gta6gang.com/pages/gta6-open-data.html), CC BY 4.0 pour leur sélection/groupement : quartiers/comtés via https://gta6gang.com/data/stores.json, rapprochement exact de noms normalisés, références aux sources initiales conservées.
+- gta6.gg map (https://gta6.gg/map), upstream GTAVIMap par Jean Ropke (https://jeanropke.github.io/GTAVIMap/), CC BY 4.0 sous réserve des droits des propriétaires du jeu : https://gta6.gg/wp-json/gta6gg-map/v1/open/markers, version 20261229-220308. Coordonnées natives de magasins uniquement, séparées des coordonnées historiques ; aucune carte ni image redistribuée.

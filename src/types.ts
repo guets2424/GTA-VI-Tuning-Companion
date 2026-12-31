@@ -29,7 +29,7 @@ export interface Vehicle {
   needs_review: boolean;
 }
 export interface MapPosition { x: number; y: number; z?: number }
-export interface ModShop { id: ID; name: string; region: string; district?: string | null; edition?: string | null; specialties: ShopSpecialty[]; supportedCategories: PartCategory[]; position: MapPosition | null; image?: string; unlockCondition?: string; provenance: DataProvenance }
+export interface ModShop { id: ID; name: string; region: string; district?: string | null; county?: string | null; native_position?: MapPosition | null; edition?: string | null; specialties: ShopSpecialty[]; supportedCategories: PartCategory[]; position: MapPosition | null; image?: string; unlockCondition?: string; provenance: DataProvenance }
 export interface PartCompatibility { allowedVehicleIds?: ID[]; excludedVehicleIds?: ID[]; allowedClasses?: VehicleClass[]; allowedDrivetrains?: Drivetrain[]; requiredVehicleTags?: string[]; excludedVehicleTags?: string[]; requiredPartIds?: ID[]; incompatiblePartIds?: ID[] }
 export interface PartAvailability { shopIds: ID[]; specialties: ShopSpecialty[] }
 export interface Part { id: ID; name: string; description: string; category: PartCategory; level: number; price: number | null; statModifiers: StatModifiers | null; objectiveBonuses?: Partial<Record<BuildObjective, number>>; availability: PartAvailability; compatibility: PartCompatibility; unlockCondition?: string; image?: string; provenance: DataProvenance }
@@ -49,3 +49,13 @@ export type AppTab = 'vehicles' | 'configurator' | 'shops' | 'garage';
 export interface TechnicalPart { id: string; internal_name: string; label: string | null; vehicle_model: string | null; price: null; shop_id: null; availability: null; effects: null; confidence: 'partial' | 'community'; needs_review: true; sources: string[] }
 export interface ShopOffer { id: ID; part_id: ID; shop_id: ID; vehicle_id: ID; base_price: number | null; observed_price: number | null; discount_percent: number | null; currency: 'GTA$'; game_version: string | null; date_observed: string | null; unlock_condition: string | null; exclusive: boolean | null; sources: string[]; confidence: 'verified' | 'partial' | 'community'; needs_review: boolean }
 export interface PerformanceEffect { id: ID; part_id: ID; vehicle_id: ID; installed_part_ids: ID[] | null; deltas: Record<StatKey, number | null>; game_version: string | null; date_observed: string | null; sources: string[]; confidence: 'verified' | 'partial' | 'community'; needs_review: boolean }
+
+// An observation records an exact vehicle, part, shop and prior configuration.
+// Local records are never promoted to the shared verified catalogue.
+export interface TuningObservation {
+ id: ID; partId: ID; vehicleId: ID; shopId: ID; name: string; category: PartCategory;
+ price: number|null; deltas: Record<StatKey,number|null>; context: ID[]|null;
+ gameVersion: string|null; date: string|null; note: string; source: 'verified'|'personal';
+}
+export interface TuningDraft { selected: ID[]; mode: BuildMode; objective: BuildObjective; owned: boolean; budget: number|null; version: string }
+export interface TuningState { schemaVersion: 1; observations: TuningObservation[]; drafts: Record<ID,TuningDraft> }

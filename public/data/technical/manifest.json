@@ -1,0 +1,13 @@
+{
+  "items": 5024,
+  "slots": 1395,
+  "skipped_candidates": 18,
+  "source": "https://github.com/NotHGM/gta6-hash-database/tree/35ce734666acf316bfef1e82190b55a6ce314ad4/data/community",
+  "license": "MIT (own research only)",
+  "game_version": "Xbox Series 1.0.2.1",
+  "commercial_compatibility": null,
+  "price": null,
+  "effects": null,
+  "image_url": null,
+  "needs_review": true
+}

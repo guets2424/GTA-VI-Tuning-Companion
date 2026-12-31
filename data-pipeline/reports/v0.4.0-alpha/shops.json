@@ -1,0 +1,162 @@
+[
+  {
+    "id": "rideout-customs",
+    "district": "Crosstown",
+    "county": "Vice-Dale County",
+    "native_position": {
+      "x": -871.36,
+      "y": 973.78,
+      "z": 2.35
+    },
+    "store_matches": 1,
+    "map_matches": 1
+  },
+  {
+    "id": "whisler-motorsport",
+    "district": "Gellhorn Raceway",
+    "county": "Kelly County",
+    "native_position": {
+      "x": -6434.13,
+      "y": 2601.52,
+      "z": 16.67
+    },
+    "store_matches": 1,
+    "map_matches": 1
+  },
+  {
+    "id": "euroform-automotive",
+    "district": "Little Cuba",
+    "county": "Vice-Dale County",
+    "native_position": {
+      "x": -1155.32,
+      "y": -127.15,
+      "z": 1.35
+    },
+    "store_matches": 1,
+    "map_matches": 2
+  },
+  {
+    "id": "coastal-auto-care",
+    "district": "Key Lento",
+    "county": "Mariana County",
+    "native_position": {
+      "x": -3087.79,
+      "y": -6609.71,
+      "z": 3.32
+    },
+    "store_matches": 1,
+    "map_matches": 2
+  },
+  {
+    "id": "capri-classic",
+    "district": "Capri",
+    "county": "Mariana County",
+    "native_position": {
+      "x": -6628.45,
+      "y": -126.28,
+      "z": 7.09
+    },
+    "store_matches": 1,
+    "map_matches": 1
+  },
+  {
+    "id": "two-wheel-fury-motorsports",
+    "district": "Vice City",
+    "county": null,
+    "native_position": {
+      "x": -2065.97,
+      "y": -2110.98,
+      "z": 4.43
+    },
+    "store_matches": 0,
+    "map_matches": 1
+  },
+  {
+    "id": "vice-auto-customs",
+    "district": "Salton",
+    "county": "Vice-Dale County",
+    "native_position": {
+      "x": -1605.22,
+      "y": 388.23,
+      "z": 3.37
+    },
+    "store_matches": 1,
+    "map_matches": 1
+  },
+  {
+    "id": "lowballers-customs",
+    "district": "Balsero",
+    "county": "Vice-Dale County",
+    "native_position": {
+      "x": -2248.21,
+      "y": 290.63,
+      "z": 3.36
+    },
+    "store_matches": 1,
+    "map_matches": 1
+  },
+  {
+    "id": "vice-vinyl",
+    "district": "Stockyard",
+    "county": "Vice-Dale County",
+    "native_position": {
+      "x": -398.63,
+      "y": 1689.06,
+      "z": 2.59
+    },
+    "store_matches": 1,
+    "map_matches": 1
+  },
+  {
+    "id": "stockyard-speedshop",
+    "district": "Stockyard",
+    "county": "Vice-Dale County",
+    "native_position": {
+      "x": -251.78,
+      "y": 1956.49,
+      "z": 3.11
+    },
+    "store_matches": 1,
+    "map_matches": 1
+  },
+  {
+    "id": "dirt-merchants",
+    "district": "Gellhorn Raceway",
+    "county": "Kelly County",
+    "native_position": {
+      "x": -6406.7,
+      "y": 2783.92,
+      "z": 9.68
+    },
+    "store_matches": 1,
+    "map_matches": 1
+  },
+  {
+    "id": "wasteland-off-road",
+    "district": "Port Gellhorn",
+    "county": "Kelly County",
+    "native_position": {
+      "x": -6301.02,
+      "y": 4232.35,
+      "z": 22.79
+    },
+    "store_matches": 1,
+    "map_matches": 1
+  },
+  {
+    "id": "one-eyed-willies-auto-shop",
+    "district": null,
+    "county": "Leonard County",
+    "native_position": null,
+    "store_matches": 1,
+    "map_matches": 0
+  },
+  {
+    "id": "ledford-motorcycle-workshop",
+    "district": "Grayson",
+    "county": "Lummox County",
+    "native_position": null,
+    "store_matches": 1,
+    "map_matches": 0
+  }
+]

@@ -21,3 +21,10 @@
 - Catalogue sourcé, recherche et filtres base/Standout/classe, 14 ateliers filtrables et sélection persistante dans l'atelier.
 - 11 lots de véhicules, rapports de qualité et provenance ; suppression des pièces fictives.
 - Aucun calcul de tuning sans prix, compatibilité et effets établis. Données provisoires et non déployées.
+
+## 0.4.0-alpha — 2026-12-31
+- Index technique : 5 024 identifiants de pièces et 1 395 emplacements, provenance stricte et recherche locale ; aucun tarif ou gain inféré.
+- Ateliers : 13 comtés corroborés par GTA6Gang, 12 coordonnées natives corroborées par gta6.gg. 14 ateliers conservés ; rapprochements ambigus laissés à null.
+- Configurateur libre, prix partiels et budget, état par véhicule, comparaisons conditionnelles, relevés personnels et regroupement par atelier.
+- Mode guidé sur chaînes de mesures compatibles avec la version et la configuration installée, recherche bornée, sans promesse de meilleur build en jeu.
+- Pas de nouveaux prix/effets commerciaux ou images à droits établis. Garage de builds nommés étape 5 non réalisé. Aucun déploiement.

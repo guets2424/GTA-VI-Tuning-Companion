@@ -21,7 +21,7 @@ export default defineConfig({
     },
     workbox: {
       cleanupOutdatedCaches: true, clientsClaim: true, skipWaiting: true,
-      globPatterns: ['**/*.{js,css,html,json,svg,png,jpg,jpeg,webp,woff2,ico}'],
+      globPatterns: ['**/*.{js,css,html,json,svg,png,jpg,jpeg,webp,woff2,ico,txt}'],
       navigateFallback: 'index.html', maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
     },
   })],

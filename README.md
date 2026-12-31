@@ -1,24 +1,31 @@
-# GTA VI Tuning Companion — v0.2.0
+# GTA VI Tuning Companion — v0.4.0-alpha
 
-Prototype indépendant, sans backend. Étape 2 terminée. Aucun service externe ni publication.
+PWA indépendante mobile-first, React/Vite/TypeScript/Tailwind, sans backend. Catalogue 570 véhicules, 14 ateliers, configurateur libre/guidé et index technique consultable hors ligne. Version alpha non déployée.
 
 ## Démarrage (Windows PowerShell, macOS ou Linux)
 
-Node.js 22.12+ (branche 22) ou 24+ et npm. Node 24 recommandé, version testée : 24.24.0.
+Node.js 22.12+ (branche 22) ou 24+ et npm.
 
 ```bash
 npm ci
 npm run dev
 ```
 
-Ouvrir http://localhost:5173. Pour tester le service worker de production :
+Ouvrir http://localhost:5173. Pour tester la PWA de production :
 
 ```bash
 npm run build
 npm run preview
 ```
 
-Ouvrir http://localhost:4173. Attendre la prise de contrôle du service worker avant de couper le réseau. Pour iPhone physique, utiliser une origine HTTPS autorisée. Un simple serveur LAN HTTP ne suffit pas au service worker sur iOS. Le dossier dist inclus correspond à la build testée ; ne pas ouvrir index.html via file://, servir le dossier via HTTP local ou HTTPS.
+Ouvrir http://localhost:4173. Attendre la prise de contrôle du service worker avant de couper le réseau. Pour iPhone physique, utiliser une origine HTTPS autorisée ; HTTP LAN ne suffit pas au service worker iOS. Le dossier dist n'est pas versionné.
+
+## Fonctionnement
+- Catalogue de véhicules : filtres, modèle/variante, prix d'enregistrement et stats documentées. Les inconnues sont nulles.
+- Atelier : choix libre ou guidé, budget, coûts et gains si connus. Le moteur refuse les effets incompatibles avec la version ou le contexte de mesure.
+- Relevé personnel : renseigner la version du jeu, sélectionner un véhicule et saisir une pièce réellement observée, atelier, prix, delta(s) et note. Laisser vide ce qui manque. Enregistrement dans LocalStorage, pas de transmission ni promotion en données vérifiées.
+- Index technique : identifiants recherchables, pas des offres commerciales. La PWA précache les 16 fichiers de données.
+- Garage : gestion des builds nommés et migration complète prévues à l'étape 5. Brouillon par véhicule conservé dans l'atelier.
 
 ## Tests
 
@@ -26,27 +33,12 @@ Ouvrir http://localhost:4173. Attendre la prise de contrôle du service worker a
 npm run lint
 npm test
 npm run build
+python -m unittest discover -s data-pipeline/scripts -p "test_*.py"
 ```
 
-Smoke test facultatif : installer Python Playwright (`python -m pip install playwright`) et disposer de Chromium (`python -m playwright install chromium`). Dans un terminal, exécuter `npm run preview`; dans un autre, exécuter `python tests/smoke_browser.py`. Le script utilise le navigateur Playwright par défaut. Les variables CHROMIUM_PATH (binaire local) et PWA_TEST_URL (URL de preview) sont facultatives.
+Smoke test facultatif : installer Python Playwright (`python -m pip install playwright`) et Chromium (`python -m playwright install chromium`). Exécuter `npm run preview`, puis `python tests/smoke_browser.py` dans un autre terminal. Variables facultatives CHROMIUM_PATH et PWA_TEST_URL.
 
-## Structure
+## Données et limites
 
-- src/data : 4 JSON de démonstration, contrat TypeScript et agrégateur.
-- src/components/layout : en-tête, navigation fixe et structure globale.
-- src/components/ui : boutons, recherche, filtres, barres statistiques, prix, état vide et statut hors ligne.
-- src/pages : quatre écrans d'attente (aucune fonctionnalité métier).
-- src/context, src/hooks, src/utils : réglages, état initial du garage, lecture/écriture locale protégée.
-- public/icons : quatre icônes originales, dont une maskable.
-- tests : Vitest et smoke test navigateur.
-- docs : suivi, sources et journal des versions.
-- dist : version compilée prête à être servie localement.
-
-Les dossiers et composants métier de l'étape 1 seront créés au moment de leur implémentation. Aucune fausse implémentation.
-
-## Limites
-
-Les statistiques et prix sont fictifs. L'état du garage ne valide pour le moment que sa structure vide ; les builds complets et migrations de versions seront ajoutés avec le garage. Les clés draft/version restent réservées, non utilisées. Aucun export/import du garage à cette étape. Pas de test sur un iPhone physique, ni de publication.
-
-## Branche data/vehicles-catalog
-Préparation de l'étape 3B : le catalogue des véhicules est initialement vide. Les autres données demeurent des fixtures de démonstration. Voir [data-pipeline/README.md](data-pipeline/README.md). Pour reconstruire dist, exécuter npm run build ; il n'est pas versionné.
+Les sources, règles et licences sont documentées dans [DATA_LICENSES](docs/DATA_LICENSES.md), [rapport étape 3.2](data-pipeline/reports/v0.4.0-alpha/REPORT.md), [suivi](docs/SUIVI_PROJET.md) et [pipeline](data-pipeline/README.md).
+Les offres commerciales et effets vérifiés restent vides : aucune donnée de démonstration de tuning en production. L'optimisation est limitée aux chaînes documentées, et les pondérations sont des choix de conception. Aucune image du jeu n'est distribuée. Pas de compte, synchronisation cloud ou publication.

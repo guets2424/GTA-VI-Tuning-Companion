@@ -48,3 +48,10 @@ Compilation : JS principal ~244 kB (~76 kB gzip), CSS ~11,3 kB (~3,5 kB gzip), p
 - Tests : 10 Python et 10 Vitest, ESLint et compilation Vite/TypeScript réussis ; service worker généré (564,45 KiB). Un avertissement de taille du bundle Vite est présent. Aucun déploiement, aucune fusion sur main.
 
 - Chromium headless : navigation mobile, recherche Cheetah, sélection atelier, refus de simulation guidée sans offres, recherche Euroform, persistance du thème, service worker et rechargement hors ligne, tailles 320/393/1280 px : réussis. Safari/iPhone physique non testé.
+
+## 31 décembre 2026 — v0.4.0-alpha (3.2 + 4)
+- Index technique propre à NotHGM : +5 024 identifiants de pièces, +1 395 emplacements ; 18 références distinctes de la version précédente conservées. Aucune offre commerciale déduite. Importateur reproductible et licences.
+- 13 comtés, 12 coordonnées natives d'ateliers ajoutés avec provenance et unités séparées. 570 véhicules inchangés ; rapports de lots précédents conservés. Prix, effets et images de tuning : aucun nouveau jeu de données redistribuable vérifié.
+- Configurateur libre et guidé avec versions, mesures contextualisées, sélection unique par catégorie, budget, calcul des coûts, inconnu propagé, recherche bornée et regroupement par atelier. Brouillons/relevés personnels par véhicule stockés localement. Gestion de builds nommés non réalisée (étape 5).
+- Pas de publication ni fusion sur main. Voir rapport étape 3.2 et changelog.
+- Vérifications de l'alpha : 21/21 Vitest, 10/10 Python, ESLint, TypeScript/Vite réussis. Chromium headless : navigation mobile, recherche véhicule/atelier, refus guidé en l'absence de données, saisie et persistance d'un relevé, index technique, thème, service worker, rechargement et index hors ligne, brouillon hors ligne, tailles 320/393/1280 px, aucune exception non interceptée : réussis. Précache 31 ressources (909,19 KiB), JS 578,63 kB (104,20 kB gzip). Avertissement de taille du bundle Vite ; aucun test sur iPhone/Safari physique.
