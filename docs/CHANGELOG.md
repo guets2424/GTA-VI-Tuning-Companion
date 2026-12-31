@@ -40,3 +40,11 @@
 - 5 053 lignes de gains/prix estimés, 1 184 emplacements spécifiques et 1 949 options nommées (comptages sur les 281 fiches, pas des pièces uniques).
 - Catalogue détaillé par véhicule et classement guidé des pistes partielles, séparé selon les preuves et les champs connus. Aucun cumul d'estimations, aucune offre vérifiée créée.
 - Fichiers JSON précachés hors ligne, sauvegardes et IDs d'origine préservés.
+
+## 0.7.0-alpha — 1er janvier 2027
+- Revue de 110 fiches non confirmées : 60 ID existants rapprochés, 23 modèles de base ajoutés, 25 sans lien et 2 provisoires. 593 IDs, aucun supprimé.
+- 8 doublons potentiels identifiés, bascule de masquage facultative, aucun transfert de prix ni de sauvegarde. 36 contradictions supplémentaires neutralisées.
+- 26 relevés de tuning auparavant non rattachés désormais associés à un véhicule ; 115 devis communautaires unitaires possibles.
+- 54 références générales de menu, dont 53 prix minimaux indicatifs séparés des offres.
+- Kerosene : 245 modèles rapprochés, 1 939 liens entre noms déjà référencés et identifiants de préréglages sur 133 modèles (build 1.0.2.1).
+- Comparaison de trois budgets, filtrage des pistes indicatives abordables. Aucune estimation combinée.

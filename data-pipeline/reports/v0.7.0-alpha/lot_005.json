@@ -1,0 +1,407 @@
+{
+  "lot": 5,
+  "profiles": 41,
+  "actions": {
+    "existing": 14,
+    "unresolved": 7,
+    "new_base": 3
+  },
+  "missing_stock_fields": 35,
+  "missing_images": 41,
+  "missing_register_prices": 12,
+  "missing_sell_values": 10,
+  "review": [
+    {
+      "source_name": "Vapid Caracara 4x4",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-caracara-4x4.html",
+      "previous_match": "ambiguous",
+      "action": "existing",
+      "vehicle_id": "caracara-4x4",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "vapid-caracara-4x4",
+        "name": "Vapid Caracara 4x4",
+        "model": "Caracara 4x4",
+        "make": "Vapid",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/caracara-4x4.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/vapid-caracara-4x4/"
+      }
+    },
+    {
+      "source_name": "'65 Dundreary Chino",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-chino.html",
+      "previous_match": "unmatched",
+      "action": "unresolved",
+      "vehicle_id": null,
+      "reason": "legacy identity ambiguous or brand/variant conflict",
+      "cross_reference": {
+        "id": "65-dundreary-chino",
+        "name": "'65 Dundreary Chino",
+        "model": "Chino",
+        "make": "Dundreary",
+        "year": "1965",
+        "page": "https://gta6gang.com/wiki/dundreary-chino-65.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/65-dundreary-chino/"
+      }
+    },
+    {
+      "source_name": "Karin Contender",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-contender.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "contender",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "karin-contender",
+        "name": "Karin Contender",
+        "model": "Contender",
+        "make": "Karin",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/contender.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/karin-contender/"
+      }
+    },
+    {
+      "source_name": "'65 Vapid Dominator",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-dominator-67.html",
+      "previous_match": "ambiguous",
+      "action": "existing",
+      "vehicle_id": "dominator-1965",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "65-vapid-dominator",
+        "name": "'65 Vapid Dominator",
+        "model": "Dominator",
+        "make": "Vapid",
+        "year": "1965",
+        "page": "https://gta6gang.com/wiki/dominator.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/65-vapid-dominator/"
+      }
+    },
+    {
+      "source_name": "'67 Vapid Dominator Buggy",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-dominator-buggy.html",
+      "previous_match": "ambiguous",
+      "action": "existing",
+      "vehicle_id": "dominator-buggy-1967",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "67-vapid-dominator-buggy",
+        "name": "'67 Vapid Dominator Buggy",
+        "model": "Dominator Buggy",
+        "make": "Vapid",
+        "year": "1967",
+        "page": "https://gta6gang.com/wiki/vapid-dominator-buggy-67.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/off-road-vehicles/67-vapid-dominator-buggy/"
+      }
+    },
+    {
+      "source_name": "Vapid Dominator",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-dominator.html",
+      "previous_match": "ambiguous",
+      "action": "existing",
+      "vehicle_id": "dominator",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "vapid-dominator",
+        "name": "Vapid Dominator",
+        "model": "Dominator",
+        "make": "Vapid",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/dominator.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/vapid-dominator/"
+      }
+    },
+    {
+      "source_name": "'69 Bravado Gauntlet Custom",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-gauntlet-classic-custom.html",
+      "previous_match": "unmatched",
+      "action": "new_base",
+      "vehicle_id": "gauntlet-custom-1969",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "69-bravado-gauntlet-custom",
+        "name": "'69 Bravado Gauntlet Custom",
+        "model": "Gauntlet Custom",
+        "make": "Bravado",
+        "year": "1969",
+        "page": "https://gta6gang.com/wiki/bravado-gauntlet-custom-69.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/69-bravado-gauntlet-custom/"
+      }
+    },
+    {
+      "source_name": "'32 Vapid Hustler",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-hustler-1932.html",
+      "previous_match": "year_unconfirmed",
+      "action": "existing",
+      "vehicle_id": "hustler",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "32-vapid-hustler",
+        "name": "'32 Vapid Hustler",
+        "model": "Hustler",
+        "make": "Vapid",
+        "year": "1932",
+        "page": "https://gta6gang.com/wiki/vapid-hustler-32.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/32-vapid-hustler/"
+      }
+    },
+    {
+      "source_name": "Vapid Marshall",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-marshall.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "marshall",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "vapid-marshall",
+        "name": "Vapid Marshall",
+        "model": "Marshall",
+        "make": "Vapid",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/vapid-marshall.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/off-road-vehicles/vapid-marshall/"
+      }
+    },
+    {
+      "source_name": "'70 Vapid Reclaimer",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-reclaimer-1970.html",
+      "previous_match": "ambiguous",
+      "action": "existing",
+      "vehicle_id": "reclaimer-1970",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "70-vapid-reclaimer",
+        "name": "'70 Vapid Reclaimer",
+        "model": "Reclaimer",
+        "make": "Vapid",
+        "year": "1970",
+        "page": "https://gta6gang.com/wiki/vapid-reclaimer-70.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/70-vapid-reclaimer/"
+      }
+    },
+    {
+      "source_name": "Vapid Reclaimer",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-reclaimer.html",
+      "previous_match": "ambiguous",
+      "action": "existing",
+      "vehicle_id": "reclaimer",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "vapid-reclaimer",
+        "name": "Vapid Reclaimer",
+        "model": "Reclaimer",
+        "make": "Vapid",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/vapid-reclaimer.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/vapid-reclaimer/"
+      }
+    },
+    {
+      "source_name": "Vapid Riata",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-riata.html",
+      "previous_match": "multiple_profiles",
+      "action": "existing",
+      "vehicle_id": "riata",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "vapid-riata",
+        "name": "Vapid Riata",
+        "model": "Riata",
+        "make": "Vapid",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/riata.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/vapid-riata/"
+      }
+    },
+    {
+      "source_name": "'56 Vapid Slamvan",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-slamvan.html",
+      "previous_match": "year_unconfirmed",
+      "action": "existing",
+      "vehicle_id": "slamvan",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "56-vapid-slamvan",
+        "name": "'56 Vapid Slamvan",
+        "model": "Slamvan",
+        "make": "Vapid",
+        "year": "1956",
+        "page": "https://gta6gang.com/wiki/vapid-slamvan-56.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/56-vapid-slamvan/"
+      }
+    },
+    {
+      "source_name": "'98 Vapid Stanier",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-stanier-moderne.html",
+      "previous_match": "unmatched",
+      "action": "new_base",
+      "vehicle_id": "stanier-1998",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "98-vapid-stanier",
+        "name": "'98 Vapid Stanier",
+        "model": "Stanier",
+        "make": "Vapid",
+        "year": "1998",
+        "page": "https://gta6gang.com/wiki/stanier.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/98-vapid-stanier/"
+      }
+    },
+    {
+      "source_name": "Taxi",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-taxi.html",
+      "previous_match": "unmatched",
+      "action": "unresolved",
+      "vehicle_id": null,
+      "reason": "legacy identity ambiguous or brand/variant conflict",
+      "cross_reference": {
+        "id": "taxi",
+        "name": "Taxi",
+        "model": "Taxi",
+        "make": "",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/taxi.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/service/transport-vehicles/taxi/"
+      }
+    },
+    {
+      "source_name": "'80 Interstate Yankee",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-tow-truck.html",
+      "previous_match": "unmatched",
+      "action": "unresolved",
+      "vehicle_id": null,
+      "reason": "legacy identity ambiguous or brand/variant conflict",
+      "cross_reference": {
+        "id": "80-interstate-yankee",
+        "name": "'80 Interstate Yankee",
+        "model": "Yankee",
+        "make": "Interstate",
+        "year": "1980",
+        "page": "https://gta6gang.com/wiki/vehicles.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/service/utility-vehicles/80-interstate-yankee/"
+      }
+    },
+    {
+      "source_name": "VCMM Train",
+      "source": "https://www.leonidakit.com/en/vehicules/vcmm-train.html",
+      "previous_match": "unmatched",
+      "action": "unresolved",
+      "vehicle_id": null,
+      "reason": "no exact corroborating row",
+      "cross_reference": null
+    },
+    {
+      "source_name": "'64 Declasse Mamba GT",
+      "source": "https://www.leonidakit.com/en/vehicules/voiture-course-36.html",
+      "previous_match": "year_unconfirmed",
+      "action": "existing",
+      "vehicle_id": "mamba-gt",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "64-declasse-mamba-gt",
+        "name": "'64 Declasse Mamba GT",
+        "model": "Mamba GT",
+        "make": "Declasse",
+        "year": "1964",
+        "page": "https://gta6gang.com/wiki/declasse-mamba-gt-64.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sports-cars/64-declasse-mamba-gt/"
+      }
+    },
+    {
+      "source_name": "Walter Crusher",
+      "source": "https://www.leonidakit.com/en/vehicules/walter-crusher.html",
+      "previous_match": "unmatched",
+      "action": "unresolved",
+      "vehicle_id": null,
+      "reason": "no exact corroborating row",
+      "cross_reference": null
+    },
+    {
+      "source_name": "'72 Western Cliffhanger",
+      "source": "https://www.leonidakit.com/en/vehicules/western-cliffhanger-1972.html",
+      "previous_match": "unmatched",
+      "action": "unresolved",
+      "vehicle_id": null,
+      "reason": "legacy identity ambiguous or brand/variant conflict",
+      "cross_reference": {
+        "id": "72-western-cliffhanger",
+        "name": "'72 Western Cliffhanger",
+        "model": "Cliffhanger",
+        "make": "Western",
+        "year": "1972",
+        "page": "https://gta6gang.com/wiki/western-cliffhanger-72.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/72-western-cliffhanger/"
+      }
+    },
+    {
+      "source_name": "Bottcher Duster",
+      "source": "https://www.leonidakit.com/en/vehicules/western-company-duster.html",
+      "previous_match": "unmatched",
+      "action": "new_base",
+      "vehicle_id": "duster",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "bottcher-duster",
+        "name": "Bottcher Duster",
+        "model": "Duster",
+        "make": "Bottcher",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/crop-duster.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/aircraft/bottcher-duster/"
+      }
+    },
+    {
+      "source_name": "Western Nightblade",
+      "source": "https://www.leonidakit.com/en/vehicules/western-nightblade.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "nightblade",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "western-nightblade",
+        "name": "Western Nightblade",
+        "model": "Nightblade",
+        "make": "Western",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/nightblade.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/western-nightblade/"
+      }
+    },
+    {
+      "source_name": "Western Sovereign 107",
+      "source": "https://www.leonidakit.com/en/vehicules/western-sovereign.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "sovereign-107",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "western-sovereign-107",
+        "name": "Western Sovereign 107",
+        "model": "Sovereign 107",
+        "make": "Western",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/sovereign.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/western-sovereign-107/"
+      }
+    },
+    {
+      "source_name": "'78 Osprey Journey",
+      "source": "https://www.leonidakit.com/en/vehicules/zirconium-journey.html",
+      "previous_match": "unmatched",
+      "action": "unresolved",
+      "vehicle_id": null,
+      "reason": "legacy identity ambiguous or brand/variant conflict",
+      "cross_reference": {
+        "id": "78-osprey-journey",
+        "name": "'78 Osprey Journey",
+        "model": "Journey",
+        "make": "Osprey",
+        "year": "1978",
+        "page": "https://gta6gang.com/wiki/vans.html#list",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/vans/78-osprey-journey/"
+      }
+    }
+  ]
+}

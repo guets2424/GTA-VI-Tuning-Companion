@@ -1,6 +1,6 @@
 {
   "name": "gta-vi-tuning-companion",
-  "version": "0.6.0-alpha",
+  "version": "0.7.0-alpha",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",

@@ -1,0 +1,323 @@
+{
+  "lot": 2,
+  "profiles": 60,
+  "actions": {
+    "unresolved": 2,
+    "existing": 7,
+    "new_base": 9,
+    "provisional": 1
+  },
+  "missing_stock_fields": 62,
+  "missing_images": 60,
+  "missing_register_prices": 15,
+  "missing_sell_values": 15,
+  "review": [
+    {
+      "source_name": "'85 Schyster Woodland",
+      "source": "https://www.leonidakit.com/en/vehicules/chrysler-lebaron-town-country.html",
+      "previous_match": "unmatched",
+      "action": "unresolved",
+      "vehicle_id": null,
+      "reason": "no exact corroborating row",
+      "cross_reference": null
+    },
+    {
+      "source_name": "'68 Classique Stallion",
+      "source": "https://www.leonidakit.com/en/vehicules/classique-stallion-1968.html",
+      "previous_match": "year_unconfirmed",
+      "action": "existing",
+      "vehicle_id": "stallion",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "68-classique-stallion",
+        "name": "'68 Classique Stallion",
+        "model": "Stallion",
+        "make": "Classique",
+        "year": "1968",
+        "page": "https://gta6gang.com/wiki/stallion.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/68-classique-stallion/"
+      }
+    },
+    {
+      "source_name": "Crest Kayak",
+      "source": "https://www.leonidakit.com/en/vehicules/crest-kayak.html",
+      "previous_match": "ambiguous",
+      "action": "existing",
+      "vehicle_id": "kayak",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "crest-kayak",
+        "name": "Crest Kayak",
+        "model": "Kayak",
+        "make": "Crest",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/vehicles.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/watercraft/crest-kayak/"
+      }
+    },
+    {
+      "source_name": "Walter Cruiser",
+      "source": "https://www.leonidakit.com/en/vehicules/cruiser.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "cruiser",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "walter-cruiser",
+        "name": "Walter Cruiser",
+        "model": "Cruiser",
+        "make": "Walter",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/bicycles.html#ghost",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/walter-cruiser/"
+      }
+    },
+    {
+      "source_name": "Declasse Granger 3600LX",
+      "source": "https://www.leonidakit.com/en/vehicules/declasse-granger-3600lx.html",
+      "previous_match": "ambiguous",
+      "action": "existing",
+      "vehicle_id": "granger-3600lx",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "declasse-granger-3600lx",
+        "name": "Declasse Granger 3600LX",
+        "model": "Granger 3600LX",
+        "make": "Declasse",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/granger.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/declasse-granger-3600lx/"
+      }
+    },
+    {
+      "source_name": "Declasse Granger",
+      "source": "https://www.leonidakit.com/en/vehicules/declasse-granger.html",
+      "previous_match": "unmatched",
+      "action": "new_base",
+      "vehicle_id": "granger-standard",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "declasse-granger",
+        "name": "Declasse Granger",
+        "model": "Granger",
+        "make": "Declasse",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/granger.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/declasse-granger/"
+      }
+    },
+    {
+      "source_name": "'80 Declasse Impaler",
+      "source": "https://www.leonidakit.com/en/vehicules/declasse-impaler-lx.html",
+      "previous_match": "unmatched",
+      "action": "new_base",
+      "vehicle_id": "impaler-1980",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "80-declasse-impaler",
+        "name": "'80 Declasse Impaler",
+        "model": "Impaler",
+        "make": "Declasse",
+        "year": "1980",
+        "page": "https://gta6gang.com/wiki/impaler.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/80-declasse-impaler/"
+      }
+    },
+    {
+      "source_name": "'95 Declasse Impaler SZ",
+      "source": "https://www.leonidakit.com/en/vehicules/declasse-impaler-sz.html",
+      "previous_match": "unmatched",
+      "action": "new_base",
+      "vehicle_id": "impaler-sz-1995",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "95-declasse-impaler-sz",
+        "name": "'95 Declasse Impaler SZ",
+        "model": "Impaler SZ",
+        "make": "Declasse",
+        "year": "1995",
+        "page": "https://gta6gang.com/wiki/impaler.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/95-declasse-impaler-sz/"
+      }
+    },
+    {
+      "source_name": "'71 Declasse Parkland",
+      "source": "https://www.leonidakit.com/en/vehicules/declasse-parkland-1971.html",
+      "previous_match": "unmatched",
+      "action": "new_base",
+      "vehicle_id": "parkland-1971",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "71-declasse-parkland",
+        "name": "'71 Declasse Parkland",
+        "model": "Parkland",
+        "make": "Declasse",
+        "year": "1971",
+        "page": "https://gta6gang.com/wiki/declasse-parkland-71.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/71-declasse-parkland/"
+      }
+    },
+    {
+      "source_name": "'72 Declasse Picador",
+      "source": "https://www.leonidakit.com/en/vehicules/declasse-picador.html",
+      "previous_match": "unmatched",
+      "action": "unresolved",
+      "vehicle_id": null,
+      "reason": "legacy identity ambiguous or brand/variant conflict",
+      "cross_reference": {
+        "id": "72-declasse-picador",
+        "name": "'72 Declasse Picador",
+        "model": "Picador",
+        "make": "Declasse",
+        "year": "1972",
+        "page": "https://gta6gang.com/wiki/declasse-picador-72.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/72-declasse-picador/"
+      }
+    },
+    {
+      "source_name": "'86 Declasse Rancher",
+      "source": "https://www.leonidakit.com/en/vehicules/declasse-rancher.html",
+      "previous_match": "unmatched",
+      "action": "new_base",
+      "vehicle_id": "rancher-1986",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "86-declasse-rancher",
+        "name": "'86 Declasse Rancher",
+        "model": "Rancher",
+        "make": "Declasse",
+        "year": "1986",
+        "page": "https://gta6gang.com/wiki/declasse-rancher-86.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/86-declasse-rancher/"
+      }
+    },
+    {
+      "source_name": "'78 Declasse Tulip M-100",
+      "source": "https://www.leonidakit.com/en/vehicules/declasse-tulip-m100.html",
+      "previous_match": "year_unconfirmed",
+      "action": "existing",
+      "vehicle_id": "tulip-m-100",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "78-declasse-tulip-m-100",
+        "name": "'78 Declasse Tulip M-100",
+        "model": "Tulip M-100",
+        "make": "Declasse",
+        "year": "1978",
+        "page": "https://gta6gang.com/wiki/tulip-m-100.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/78-declasse-tulip-m-100/"
+      }
+    },
+    {
+      "source_name": "'72 Declasse Tulip",
+      "source": "https://www.leonidakit.com/en/vehicules/declasse-tulip.html",
+      "previous_match": "unmatched",
+      "action": "new_base",
+      "vehicle_id": "tulip-1972",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "72-declasse-tulip",
+        "name": "'72 Declasse Tulip",
+        "model": "Tulip",
+        "make": "Declasse",
+        "year": "1972",
+        "page": "https://gta6gang.com/wiki/tulip.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/72-declasse-tulip/"
+      }
+    },
+    {
+      "source_name": "'81 Declasse Walton",
+      "source": "https://www.leonidakit.com/en/vehicules/declasse-walton-l35-stock.html",
+      "previous_match": "unmatched",
+      "action": "new_base",
+      "vehicle_id": "walton-1981",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "81-declasse-walton",
+        "name": "'81 Declasse Walton",
+        "model": "Walton",
+        "make": "Declasse",
+        "year": "1981",
+        "page": "https://gta6gang.com/wiki/declasse-walton-81.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/81-declasse-walton/"
+      }
+    },
+    {
+      "source_name": "'72 Schyster Deviant",
+      "source": "https://www.leonidakit.com/en/vehicules/deviant.html",
+      "previous_match": "year_unconfirmed",
+      "action": "provisional",
+      "vehicle_id": "deviant",
+      "reason": "no exact corroborating row",
+      "cross_reference": null
+    },
+    {
+      "source_name": "'72 Dinka Enduro",
+      "source": "https://www.leonidakit.com/en/vehicules/dinka-enduro.html",
+      "previous_match": "unmatched",
+      "action": "new_base",
+      "vehicle_id": "enduro-1972",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "72-dinka-enduro",
+        "name": "'72 Dinka Enduro",
+        "model": "Enduro",
+        "make": "Dinka",
+        "year": "1972",
+        "page": "https://gta6gang.com/wiki/dinka-enduro-72.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/72-dinka-enduro/"
+      }
+    },
+    {
+      "source_name": "Buckingham Jubilee",
+      "source": "https://www.leonidakit.com/en/vehicules/enus-jubilee.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "jubilee",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "buckingham-jubilee",
+        "name": "Buckingham Jubilee",
+        "model": "Jubilee",
+        "make": "Buckingham",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/jubilee.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/buckingham-jubilee/"
+      }
+    },
+    {
+      "source_name": "Buckingham Windsor Drop",
+      "source": "https://www.leonidakit.com/en/vehicules/enus-windsor.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "windsor-drop",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "buckingham-windsor-drop",
+        "name": "Buckingham Windsor Drop",
+        "model": "Windsor Drop",
+        "make": "Buckingham",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/windsor-drop.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/buckingham-windsor-drop/"
+      }
+    },
+    {
+      "source_name": "Gallivanter Baller",
+      "source": "https://www.leonidakit.com/en/vehicules/gallivanter-baller.html",
+      "previous_match": "unmatched",
+      "action": "new_base",
+      "vehicle_id": "baller",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "gallivanter-baller",
+        "name": "Gallivanter Baller",
+        "model": "Baller",
+        "make": "Gallivanter",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/gallivanter-baller.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/gallivanter-baller/"
+      }
+    }
+  ]
+}

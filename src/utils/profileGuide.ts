@@ -3,7 +3,8 @@ import {STAT_KEYS} from '../constants';
 export type PriceKind='unknown'|'listed'|'range'|'other_vehicle';
 export type ProfilePart=[slot:string,name:string,min:number|null,max:number|null,kind:PriceKind,deltas:(number|null)[]];
 export type ProfileSlot=[slot:string,count:number|null,min:number|null,max:number|null,kind:PriceKind,options:[name:string,min:number|null,max:number|null,kind:PriceKind][]];
-export interface VehicleProfile {vehicle_id:string|null;source_name:string;match:string;candidates:string[];source:string;base_stats:Record<StatKey,number|null>;index_prices:{register_price:number|null;sell_value:number|null};specialist_label:string|null;specialist_shop_id:string|null;estimated_parts:ProfilePart[];specific_slots:ProfileSlot[];game_version:null;image_url:null;needs_review:true}
+export interface TechnicalPresetEvidence {model_code:string;model_title:string;game_build:string;source:string;licence:string;preset_item_count:number;links:[name:string,itemHash:string][];price:null;shop_id:null;effects:null;availability:null;needs_review:true}
+export interface VehicleProfile {vehicle_id:string|null;source_name:string;match:string;candidates:string[];source:string;identity_sources?:string[];technical_evidence?:TechnicalPresetEvidence|null;base_stats:Record<StatKey,number|null>;index_prices:{register_price:number|null;sell_value:number|null};specialist_label:string|null;specialist_shop_id:string|null;estimated_parts:ProfilePart[];specific_slots:ProfileSlot[];game_version:null;image_url:null;needs_review:true}
 interface ProfileIndex {vehicles:Record<string,number>;lots:{file:string;profiles:number}[];total_profiles:number}
 let indexPromise:Promise<ProfileIndex>|undefined;
 const cache=new Map<number,Promise<VehicleProfile[]>>();

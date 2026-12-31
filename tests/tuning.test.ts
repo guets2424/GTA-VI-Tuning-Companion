@@ -1,5 +1,6 @@
 import {describe,it,expect} from 'vitest';
 import {availableObservations,calculateBuild,defaultDraft,isTuningState,optimize,unknownStats,catalogueObservations} from '../src/utils/tuning';
+import {compareBudgets} from '../src/utils/budgetScenarios';
 import type {Vehicle,TuningObservation} from '../src/types';
 import {datasets} from '../src/data';
 const vehicle:Vehicle={...datasets.vehicles[0],id:'fixture',register_price:1000,base_stats:{speed:5,acceleration:5,handling:5,offroad:5,strength:5}};
@@ -47,4 +48,20 @@ describe('Evidence-first tuning',()=>{
   expect(isTuningState({schemaVersion:1,observations:[obs({source:'verified'})],drafts:{}})).toBe(false);
  });
  it('production does not report any offers from technical IDs',()=>expect(catalogueObservations(datasets.parts.items,datasets.offers.items,datasets.effects.items)).toEqual([]));
+});
+
+describe('Budget comparison',()=>{
+ it('compares three total budget levels without exceeding them',()=>{
+  const scenarios=compareBudgets(vehicle,[obs(),second],preset,{...draft,budget:1600});
+  expect(scenarios.map(s=>s.budget)).toEqual([800,1200,1600]);
+  expect(scenarios.map(s=>s.selected)).toEqual([[],['a'],['a','b']]);
+  expect(scenarios.map(s=>s.total)).toEqual([null,1100,1300]);
+  expect(scenarios[2].gain).toBeGreaterThan(scenarios[1].gain!);
+ });
+ it('deduplicates small budgets and rejects unknown purchase and community-only effects',()=>{
+  expect(compareBudgets(vehicle,[obs()],preset,{...draft,budget:null})).toEqual([]);
+  expect(compareBudgets(vehicle,[obs()],preset,{...draft,budget:0})).toHaveLength(1);
+  expect(compareBudgets({...vehicle,register_price:null},[obs()],preset,{...draft,budget:1000}).every(s=>!s.selected.length)).toBe(true);
+  expect(compareBudgets(vehicle,[obs({source:'community',context:null})],preset,{...draft,budget:1000,owned:true}).every(s=>!s.selected.length)).toBe(true);
+ });
 });

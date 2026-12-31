@@ -1,0 +1,58 @@
+[
+  {
+    "historical_id": "alvino",
+    "preferred_profile_id": "alvino-v1",
+    "status": "same_name_candidate",
+    "source": "https://gta6gang.com/data/vehicles.json",
+    "note": "IDs retained; no transfer of disputed prices or workshop observations"
+  },
+  {
+    "historical_id": "caracara",
+    "preferred_profile_id": "caracara-4x4",
+    "status": "same_name_candidate",
+    "source": "https://gta6gang.com/data/vehicles.json",
+    "note": "IDs retained; no transfer of disputed prices or workshop observations"
+  },
+  {
+    "historical_id": "gauntlet",
+    "preferred_profile_id": "gauntlet-hellfire",
+    "status": "same_name_candidate",
+    "source": "https://gta6gang.com/data/vehicles.json",
+    "note": "IDs retained; no transfer of disputed prices or workshop observations"
+  },
+  {
+    "historical_id": "coquette",
+    "preferred_profile_id": "coquette-d10",
+    "status": "same_name_candidate",
+    "source": "https://gta6gang.com/data/vehicles.json",
+    "note": "IDs retained; no transfer of disputed prices or workshop observations"
+  },
+  {
+    "historical_id": "granger",
+    "preferred_profile_id": "granger-3600lx",
+    "status": "same_name_candidate",
+    "source": "https://gta6gang.com/data/vehicles.json",
+    "note": "IDs retained; no transfer of disputed prices or workshop observations"
+  },
+  {
+    "historical_id": "crest-kayak",
+    "preferred_profile_id": "kayak",
+    "status": "same_name_candidate",
+    "source": "https://gta6gang.com/data/vehicles.json",
+    "note": "IDs retained; no transfer of disputed prices or workshop observations"
+  },
+  {
+    "historical_id": "buggy67",
+    "preferred_profile_id": "dominator-buggy-1967",
+    "status": "same_name_candidate",
+    "source": "https://gta6gang.com/data/vehicles.json",
+    "note": "IDs retained; no transfer of disputed prices or workshop observations"
+  },
+  {
+    "historical_id": "cheetah-1995",
+    "preferred_profile_id": "cheetah95",
+    "status": "same_name_candidate",
+    "source": "https://gta6gang.com/data/vehicles.json",
+    "note": "IDs retained; no transfer of disputed prices or workshop observations"
+  }
+]

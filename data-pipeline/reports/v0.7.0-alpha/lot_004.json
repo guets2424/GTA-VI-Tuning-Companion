@@ -1,0 +1,272 @@
+{
+  "lot": 4,
+  "profiles": 60,
+  "actions": {
+    "unresolved": 7,
+    "existing": 8,
+    "new_base": 2
+  },
+  "missing_stock_fields": 90,
+  "missing_images": 60,
+  "missing_register_prices": 26,
+  "missing_sell_values": 26,
+  "review": [
+    {
+      "source_name": "Vice City Monorail",
+      "source": "https://www.leonidakit.com/en/vehicules/monorail-de-vice-city.html",
+      "previous_match": "unmatched",
+      "action": "unresolved",
+      "vehicle_id": null,
+      "reason": "no exact corroborating row",
+      "cross_reference": null
+    },
+    {
+      "source_name": "Maibatsu Caddy",
+      "source": "https://www.leonidakit.com/en/vehicules/nagasaki-caddy.html",
+      "previous_match": "unmatched",
+      "action": "unresolved",
+      "vehicle_id": null,
+      "reason": "legacy identity ambiguous or brand/variant conflict",
+      "cross_reference": {
+        "id": "maibatsu-caddy",
+        "name": "Maibatsu Caddy",
+        "model": "Caddy",
+        "make": "Maibatsu",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/maibatsu-caddy.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/service/utility-vehicles/maibatsu-caddy/"
+      }
+    },
+    {
+      "source_name": "Dingus Como",
+      "source": "https://www.leonidakit.com/en/vehicules/nagasaki-dinghy.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "dinghy",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "dingus-como",
+        "name": "Dingus Como",
+        "model": "Como",
+        "make": "Dingus",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/vehicles.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/watercraft/dingus-como/"
+      }
+    },
+    {
+      "source_name": "Calder Marquis",
+      "source": "https://www.leonidakit.com/en/vehicules/nagasaki-marquis.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "marquis",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "calder-marquis",
+        "name": "Calder Marquis",
+        "model": "Marquis",
+        "make": "Calder",
+        "year": "",
+        "page": "https://gta6gang.com/guides/gta6-best-boats.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/watercraft/calder-marquis/"
+      }
+    },
+    {
+      "source_name": "Mer-Can Outlaw",
+      "source": "https://www.leonidakit.com/en/vehicules/nagasaki-outlaw.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "outlaw",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "mer-can-outlaw",
+        "name": "Mer-Can Outlaw",
+        "model": "Outlaw",
+        "make": "Mer-Can",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/mer-can-outlaw.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/off-road-vehicles/mer-can-outlaw/"
+      }
+    },
+    {
+      "source_name": "Nagasaki Tao",
+      "source": "https://www.leonidakit.com/en/vehicules/nagasaki-tao.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "tao",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "nagasaki-tao",
+        "name": "Nagasaki Tao",
+        "model": "Tao",
+        "make": "Nagasaki",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/vehicles.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/watercraft/nagasaki-tao/"
+      }
+    },
+    {
+      "source_name": "Granforma Zorrusso",
+      "source": "https://www.leonidakit.com/en/vehicules/pegassi-zorrusso.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "zorrusso",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "granforma-zorrusso",
+        "name": "Granforma Zorrusso",
+        "model": "Zorrusso",
+        "make": "Granforma",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/zorrusso.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/supercars/granforma-zorrusso/"
+      }
+    },
+    {
+      "source_name": "'88 Pfister Comet",
+      "source": "https://www.leonidakit.com/en/vehicules/pfister-comet-retro-custom.html",
+      "previous_match": "unmatched",
+      "action": "new_base",
+      "vehicle_id": "comet-1988",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "88-pfister-comet",
+        "name": "'88 Pfister Comet",
+        "model": "Comet",
+        "make": "Pfister",
+        "year": "1988",
+        "page": "https://gta6gang.com/wiki/pfister-comet-88.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sports-cars/88-pfister-comet/"
+      }
+    },
+    {
+      "source_name": "Principe Alvino V1",
+      "source": "https://www.leonidakit.com/en/vehicules/principe-alvino-v1.html",
+      "previous_match": "ambiguous",
+      "action": "existing",
+      "vehicle_id": "alvino-v1",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "principe-alvino-v1",
+        "name": "Principe Alvino V1",
+        "model": "Alvino V1",
+        "make": "Principe",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/principe-alvino-v1.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/principe-alvino-v1/"
+      }
+    },
+    {
+      "source_name": "Principe Esskey",
+      "source": "https://www.leonidakit.com/en/vehicules/principe-esskey.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "esskey",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "principe-esskey",
+        "name": "Principe Esskey",
+        "model": "Esskey",
+        "make": "Principe",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/principe-esskey.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/principe-esskey/"
+      }
+    },
+    {
+      "source_name": "'70 Vapid Riata",
+      "source": "https://www.leonidakit.com/en/vehicules/riata.html",
+      "previous_match": "multiple_profiles",
+      "action": "unresolved",
+      "vehicle_id": null,
+      "reason": "no exact corroborating row",
+      "cross_reference": null
+    },
+    {
+      "source_name": "Del Perro Scorcher",
+      "source": "https://www.leonidakit.com/en/vehicules/scorcher.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "scorcher",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "del-perro-scorcher",
+        "name": "Del Perro Scorcher",
+        "model": "Scorcher",
+        "make": "Del Perro",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/bicycles.html#four",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/del-perro-scorcher/"
+      }
+    },
+    {
+      "source_name": "Seashark Hydroblast",
+      "source": "https://www.leonidakit.com/en/vehicules/seashark-hydroblast.html",
+      "previous_match": "unmatched",
+      "action": "new_base",
+      "vehicle_id": "seashark-hydroblast",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "seashark-hydroblast",
+        "name": "Seashark Hydroblast",
+        "model": "Hydroblast",
+        "make": "Seashark",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/seashark.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/watercraft/seashark-hydroblast/"
+      }
+    },
+    {
+      "source_name": "Truffade Thrax: where to find it",
+      "source": "https://www.leonidakit.com/en/vehicules/truffade-thrax.html",
+      "previous_match": "unmatched",
+      "action": "unresolved",
+      "vehicle_id": null,
+      "reason": "no exact corroborating row",
+      "cross_reference": null
+    },
+    {
+      "source_name": "Übermacht FCR 1000",
+      "source": "https://www.leonidakit.com/en/vehicules/ubermacht-fcr-1000.html",
+      "previous_match": "unmatched",
+      "action": "unresolved",
+      "vehicle_id": null,
+      "reason": "no exact corroborating row",
+      "cross_reference": null
+    },
+    {
+      "source_name": "'97 Interstate Benson",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-benson.html",
+      "previous_match": "unmatched",
+      "action": "unresolved",
+      "vehicle_id": null,
+      "reason": "legacy identity ambiguous or brand/variant conflict",
+      "cross_reference": {
+        "id": "97-interstate-benson",
+        "name": "'97 Interstate Benson",
+        "model": "Benson",
+        "make": "Interstate",
+        "year": "1997",
+        "page": "https://gta6gang.com/wiki/trucks.html#list",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/service/trucks/97-interstate-benson/"
+      }
+    },
+    {
+      "source_name": "'84 Declasse Bobcat XL",
+      "source": "https://www.leonidakit.com/en/vehicules/vapid-bobcat-xl.html",
+      "previous_match": "unmatched",
+      "action": "unresolved",
+      "vehicle_id": null,
+      "reason": "legacy identity ambiguous or brand/variant conflict",
+      "cross_reference": {
+        "id": "84-declasse-bobcat-xl",
+        "name": "'84 Declasse Bobcat XL",
+        "model": "Bobcat XL",
+        "make": "Declasse",
+        "year": "1984",
+        "page": "https://gta6gang.com/wiki/declasse-bobcat-xl-84.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/84-declasse-bobcat-xl/"
+      }
+    }
+  ]
+}

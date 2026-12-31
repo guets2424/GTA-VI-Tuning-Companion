@@ -1,0 +1,425 @@
+{
+  "lot": 3,
+  "profiles": 60,
+  "actions": {
+    "existing": 17,
+    "unresolved": 4,
+    "new_base": 3,
+    "provisional": 1
+  },
+  "missing_stock_fields": 90,
+  "missing_images": 60,
+  "missing_register_prices": 38,
+  "missing_sell_values": 35,
+  "review": [
+    {
+      "source_name": "'95 Grotti Cheetah",
+      "source": "https://www.leonidakit.com/en/vehicules/grotti-cheetah-classic.html",
+      "previous_match": "ambiguous",
+      "action": "existing",
+      "vehicle_id": "cheetah95",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "95-grotti-cheetah",
+        "name": "'95 Grotti Cheetah",
+        "model": "Cheetah",
+        "make": "Grotti",
+        "year": "1995",
+        "page": "https://gta6gang.com/wiki/cheetah-classic.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/supercars/95-grotti-cheetah/"
+      }
+    },
+    {
+      "source_name": "Piccia Furia",
+      "source": "https://www.leonidakit.com/en/vehicules/grotti-furia.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "furia",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "piccia-furia",
+        "name": "Piccia Furia",
+        "model": "Furia",
+        "make": "Piccia",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/furia.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/supercars/piccia-furia/"
+      }
+    },
+    {
+      "source_name": "Hauners APC",
+      "source": "https://www.leonidakit.com/en/vehicules/hauners-apc.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "apc",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "hauners-apc",
+        "name": "Hauners APC",
+        "model": "APC",
+        "make": "Hauners",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/vehicles.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/service/military-vehicles/hauners-apc/"
+      }
+    },
+    {
+      "source_name": "Hauners Cargobob",
+      "source": "https://www.leonidakit.com/en/vehicules/hauners-cargobob.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "cargobob",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "hauners-cargobob",
+        "name": "Hauners Cargobob",
+        "model": "Cargobob",
+        "make": "Hauners",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/vehicles.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/service/military-vehicles/hauners-cargobob/"
+      }
+    },
+    {
+      "source_name": "Hauners P-996 LAZER",
+      "source": "https://www.leonidakit.com/en/vehicules/hauners-p-996-lazer.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "p-996-lazer",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "hauners-p-996-lazer",
+        "name": "Hauners P-996 Lazer",
+        "model": "P-996 Lazer",
+        "make": "Hauners",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/lazer.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/service/military-vehicles/hauners-p-996-lazer/"
+      }
+    },
+    {
+      "source_name": "Cartright Biff",
+      "source": "https://www.leonidakit.com/en/vehicules/hvy-biff.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "biff",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "cartright-biff",
+        "name": "Cartright Biff",
+        "model": "Biff",
+        "make": "Cartright",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/trucks.html#list",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/service/trucks/cartright-biff/"
+      }
+    },
+    {
+      "source_name": "HVY Wastelander",
+      "source": "https://www.leonidakit.com/en/vehicules/hvy-wastelander.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "wastelander",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "hvy-wastelander",
+        "name": "HVY Wastelander",
+        "model": "Wastelander",
+        "make": "HVY",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/hvy-wastelander.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/off-road-vehicles/hvy-wastelander/"
+      }
+    },
+    {
+      "source_name": "'77 Imponte Phoenix",
+      "source": "https://www.leonidakit.com/en/vehicules/imponte-phoenix.html",
+      "previous_match": "year_unconfirmed",
+      "action": "existing",
+      "vehicle_id": "phoenix",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "77-imponte-phoenix",
+        "name": "'77 Imponte Phoenix",
+        "model": "Phoenix",
+        "make": "Imponte",
+        "year": "1977",
+        "page": "https://gta6gang.com/wiki/phoenix.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/77-imponte-phoenix/"
+      }
+    },
+    {
+      "source_name": "'82 Imponte Ruiner",
+      "source": "https://www.leonidakit.com/en/vehicules/imponte-ruiner.html",
+      "previous_match": "year_unconfirmed",
+      "action": "existing",
+      "vehicle_id": "ruiner",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "82-imponte-ruiner",
+        "name": "'82 Imponte Ruiner",
+        "model": "Ruiner",
+        "make": "Imponte",
+        "year": "1982",
+        "page": "https://gta6gang.com/wiki/ruiner.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/82-imponte-ruiner/"
+      }
+    },
+    {
+      "source_name": "Interstate Ambulance",
+      "source": "https://www.leonidakit.com/en/vehicules/interstate-ambulance.html",
+      "previous_match": "unmatched",
+      "action": "unresolved",
+      "vehicle_id": null,
+      "reason": "no exact corroborating row",
+      "cross_reference": null
+    },
+    {
+      "source_name": "'64 Invetero Coquette",
+      "source": "https://www.leonidakit.com/en/vehicules/invetero-coquette-1964.html",
+      "previous_match": "multiple_profiles",
+      "action": "existing",
+      "vehicle_id": "coquette-1964",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "64-invetero-coquette",
+        "name": "'64 Invetero Coquette",
+        "model": "Coquette",
+        "make": "Invetero",
+        "year": "1964",
+        "page": "https://gta6gang.com/wiki/coquette.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/64-invetero-coquette/"
+      }
+    },
+    {
+      "source_name": "Invetero Coquette D10",
+      "source": "https://www.leonidakit.com/en/vehicules/invetero-coquette-d10.html",
+      "previous_match": "ambiguous",
+      "action": "existing",
+      "vehicle_id": "coquette-d10",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "invetero-coquette-d10",
+        "name": "Invetero Coquette D10",
+        "model": "Coquette D10",
+        "make": "Invetero",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/invetero-coquette-d10.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sports-cars/invetero-coquette-d10/"
+      }
+    },
+    {
+      "source_name": "Invetero Coquette",
+      "source": "https://www.leonidakit.com/en/vehicules/invetero-coquette.html",
+      "previous_match": "multiple_profiles",
+      "action": "new_base",
+      "vehicle_id": "coquette-standard",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "invetero-coquette",
+        "name": "Invetero Coquette",
+        "model": "Coquette",
+        "make": "Invetero",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/coquette.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sports-cars/invetero-coquette/"
+      }
+    },
+    {
+      "source_name": "'99 Jack Sheepe Fieldmaster",
+      "source": "https://www.leonidakit.com/en/vehicules/jack-sheepe-fieldmaster-1999.html",
+      "previous_match": "unmatched",
+      "action": "new_base",
+      "vehicle_id": "fieldmaster-1999",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "99-jack-sheepe-fieldmaster",
+        "name": "'99 Jack Sheepe Fieldmaster",
+        "model": "Fieldmaster",
+        "make": "Jack Sheepe",
+        "year": "1999",
+        "page": "https://gta6gang.com/wiki/vehicles.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/service/industrial-vehicles/99-jack-sheepe-fieldmaster/"
+      }
+    },
+    {
+      "source_name": "'82 Canis Crawler",
+      "source": "https://www.leonidakit.com/en/vehicules/jeep-scrambler-cj8.html",
+      "previous_match": "unmatched",
+      "action": "new_base",
+      "vehicle_id": "crawler-1982",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "82-canis-crawler",
+        "name": "'82 Canis Crawler",
+        "model": "Crawler",
+        "make": "Canis",
+        "year": "1982",
+        "page": "https://gta6gang.com/wiki/canis-crawler-82.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/82-canis-crawler/"
+      }
+    },
+    {
+      "source_name": "Cartright Hauler",
+      "source": "https://www.leonidakit.com/en/vehicules/jobuilt-hauler.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "hauler",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "cartright-hauler",
+        "name": "Cartright Hauler",
+        "model": "Hauler",
+        "make": "Cartright",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/trucks.html#list",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/service/trucks/cartright-hauler/"
+      }
+    },
+    {
+      "source_name": "Lapwing Mammatus",
+      "source": "https://www.leonidakit.com/en/vehicules/jobuilt-mammatus.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "mammatus",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "lapwing-mammatus",
+        "name": "Lapwing Mammatus",
+        "model": "Mammatus",
+        "make": "Lapwing",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/mammatus.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/aircraft/lapwing-mammatus/"
+      }
+    },
+    {
+      "source_name": "'98 Karin Feroci",
+      "source": "https://www.leonidakit.com/en/vehicules/lampadati-feroci.html",
+      "previous_match": "unmatched",
+      "action": "unresolved",
+      "vehicle_id": null,
+      "reason": "legacy identity ambiguous or brand/variant conflict",
+      "cross_reference": {
+        "id": "98-karin-feroci",
+        "name": "'98 Karin Feroci",
+        "model": "Feroci",
+        "make": "Karin",
+        "year": "1998",
+        "page": "https://gta6gang.com/wiki/karin-feroci-98.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/98-karin-feroci/"
+      }
+    },
+    {
+      "source_name": "Lapwing 300-H",
+      "source": "https://www.leonidakit.com/en/vehicules/lapwing-300-h.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "300-h",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "lapwing-300-h",
+        "name": "Lapwing 300-H",
+        "model": "300-H",
+        "make": "Lapwing",
+        "year": "",
+        "page": "https://gta6gang.com/guides/gta6-planes-helicopters.html#special",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/aircraft/lapwing-300-h/"
+      }
+    },
+    {
+      "source_name": "Lapwing Mallard",
+      "source": "https://www.leonidakit.com/en/vehicules/lapwing-mallard.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "mallard",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "lapwing-mallard",
+        "name": "Lapwing Mallard",
+        "model": "Mallard",
+        "make": "Lapwing",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/lapwing-mallard.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/aircraft/lapwing-mallard/"
+      }
+    },
+    {
+      "source_name": "LCC Avarus",
+      "source": "https://www.leonidakit.com/en/vehicules/lcc-avarus.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "avarus",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "lcc-avarus",
+        "name": "LCC Avarus",
+        "model": "Avarus",
+        "make": "LCC",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/lcc-avarus.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/lcc-avarus/"
+      }
+    },
+    {
+      "source_name": "Lure Predator L20S",
+      "source": "https://www.leonidakit.com/en/vehicules/lure-predator-l20s.html",
+      "previous_match": "unmatched",
+      "action": "unresolved",
+      "vehicle_id": null,
+      "reason": "no exact corroborating row",
+      "cross_reference": null
+    },
+    {
+      "source_name": "'82 Maibatsu Caddy",
+      "source": "https://www.leonidakit.com/en/vehicules/maibatsu-caddy-1982.html",
+      "previous_match": "unmatched",
+      "action": "unresolved",
+      "vehicle_id": null,
+      "reason": "legacy identity ambiguous or brand/variant conflict",
+      "cross_reference": {
+        "id": "82-maibatsu-caddy",
+        "name": "'82 Maibatsu Caddy",
+        "model": "Caddy",
+        "make": "Maibatsu",
+        "year": "1982",
+        "page": "https://gta6gang.com/wiki/maibatsu-caddy.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/service/utility-vehicles/82-maibatsu-caddy/"
+      }
+    },
+    {
+      "source_name": "'97 Maibatsu Penumbra FF",
+      "source": "https://www.leonidakit.com/en/vehicules/maibatsu-penumbra-ff.html",
+      "previous_match": "year_unconfirmed",
+      "action": "existing",
+      "vehicle_id": "penumbra-ff",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "97-maibatsu-penumbra-ff",
+        "name": "'97 Maibatsu Penumbra FF",
+        "model": "Penumbra FF",
+        "make": "Maibatsu",
+        "year": "1997",
+        "page": "https://gta6gang.com/wiki/penumbra-ff.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/97-maibatsu-penumbra-ff/"
+      }
+    },
+    {
+      "source_name": "'92 Mammoth Patriot",
+      "source": "https://www.leonidakit.com/en/vehicules/mammoth-patriot-mil-spec.html",
+      "previous_match": "year_unconfirmed",
+      "action": "provisional",
+      "vehicle_id": "patriot-mil-spec",
+      "reason": "legacy identity ambiguous or brand/variant conflict",
+      "cross_reference": {
+        "id": "92-mammoth-patriot",
+        "name": "'92 Mammoth Patriot",
+        "model": "Patriot",
+        "make": "Mammoth",
+        "year": "1992",
+        "page": "https://gta6gang.com/guides/gta6-military-base-fighter-jet-tank.html#army",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/service/military-vehicles/92-mammoth-patriot/"
+      }
+    }
+  ]
+}

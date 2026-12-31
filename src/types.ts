@@ -69,3 +69,12 @@ export interface MarketReference {
 }
 export interface SavedBuild { id: ID; name: string; vehicleId: ID; draft: TuningDraft; observations: TuningObservation[]; completed: ID[]; createdAt: string }
 export interface SavedGarage { schemaVersion: 1; builds: SavedBuild[] }
+
+export interface MenuReference {
+ id: ID; name: string; section: string; slot: string; minimum_observed_price: number|null;
+ maximum_price: null; vehicle_id: null; shop_id: null; effects: null; game_version: null;
+ image_url: null; price_kind: 'indicative_minimum'|'unknown'; confidence: 'community'; needs_review: true; source: string;
+}
+export interface IdentityAlias {
+ historical_id: ID; preferred_profile_id: ID; status: 'same_name_candidate'; source: string; note: string;
+}

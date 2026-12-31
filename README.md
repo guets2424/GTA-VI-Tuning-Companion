@@ -1,6 +1,6 @@
-# GTA VI Tuning Companion — v0.6.0-alpha
+# GTA VI Tuning Companion — v0.7.0-alpha
 
-PWA indépendante mobile-first, React/Vite/TypeScript/Tailwind, sans backend. Catalogue 570 véhicules, 14 ateliers, configurateur libre/guidé et index technique consultable hors ligne. Version alpha non déployée.
+PWA indépendante mobile-first, React/Vite/TypeScript/Tailwind, sans backend. Catalogue 593 fiches véhicules, 14 ateliers, configurateur libre/guidé et index technique consultable hors ligne. Version alpha non déployée.
 
 ## Démarrage (Windows PowerShell, macOS ou Linux)
 
@@ -24,9 +24,11 @@ Ouvrir http://localhost:4173. Attendre la prise de contrôle du service worker a
 - Catalogue de véhicules : filtres, modèle/variante, prix d'enregistrement et stats documentées. Les inconnues sont nulles.
 - Atelier : choix libre ou guidé, budget, coûts et gains si connus. Le moteur refuse les effets incompatibles avec la version ou le contexte de mesure.
 - Relevé personnel : renseigner la version du jeu, sélectionner un véhicule et saisir une pièce réellement observée, atelier, prix, delta(s) et note. Laisser vide ce qui manque. Enregistrement dans LocalStorage, pas de transmission ni promotion en données vérifiées.
-- Prix de référence : 220 relevés communautaires Leonidakit (214 prix), dont 100 utilisables en devis unique. Aucun gain cumulé sans contexte et version. Lien d’attribution visible dans le configurateur et les ateliers.
+- Prix de référence : 220 relevés communautaires Leonidakit (214 prix), dont 115 utilisables en devis unique. Aucun gain cumulé sans contexte et version. Lien d’attribution visible dans le configurateur et les ateliers.
 - Index technique : identifiants recherchables, pas des offres commerciales. La PWA précache les données techniques et les cinq lots de fiches détaillées.
-- Fiches détaillées : 281 profils Leonidakit, dont 171 rapprochements exacts et 16 provisoires ; options, fourchettes de prix et gains estimés séparés. En mode guidé, classement par objectif, couverture des statistiques et budget indicatif, sans cumul de gains ni compatibilité inventée.
+- Fiches détaillées : 281 profils Leonidakit, dont 254 rapprochements non provisoires, 2 provisoires et 25 non associés ; options, fourchettes de prix et gains estimés séparés. En mode guidé, classement par objectif, couverture des statistiques et budget indicatif, sans cumul de gains ni compatibilité inventée.
+- Recoupement technique : 245 modèles rapprochés avec Kerosene (build 1.0.2.1), 1 939 liens de noms dans les préréglages sur 133 modèles. Pas de preuve de vente ou de compatibilité universelle.
+- Tarifs indicatifs : 54 options (53 minima de prix), hors devis et calcul de build. Comparaison guidée de 50 %, 75 % et 100 % du budget, limitée aux mesures compatibles.
 - Garage : builds nommés, duplication, comparaison, réouverture et achats cochables par atelier. Sauvegarde JSON et CSV de relevés personnels ; import fusion sans écraser un identifiant en conflit. Brouillon par véhicule conservé dans l'atelier.
 
 ## Tests
@@ -42,5 +44,5 @@ Smoke test facultatif : installer Python Playwright (`python -m pip install play
 
 ## Données et limites
 
-Les sources, règles et licences sont documentées dans [DATA_LICENSES](docs/DATA_LICENSES.md), [rapport v0.6.0](data-pipeline/reports/v0.6.0-alpha/REPORT.md), [rapport étape 5](data-pipeline/reports/v0.5.0-alpha/REPORT.md), [rapport étape 3.2](data-pipeline/reports/v0.4.0-alpha/REPORT.md), [suivi](docs/SUIVI_PROJET.md) et [pipeline](data-pipeline/README.md).
+Les sources, règles et licences sont documentées dans [DATA_LICENSES](docs/DATA_LICENSES.md), [rapport v0.7.0](data-pipeline/reports/v0.7.0-alpha/REPORT.md), [rapport v0.6.0](data-pipeline/reports/v0.6.0-alpha/REPORT.md), [rapport étape 5](data-pipeline/reports/v0.5.0-alpha/REPORT.md), [rapport étape 3.2](data-pipeline/reports/v0.4.0-alpha/REPORT.md), [suivi](docs/SUIVI_PROJET.md) et [pipeline](data-pipeline/README.md).
 Les offres commerciales et effets vérifiés restent vides : aucune donnée de démonstration de tuning en production. L'optimisation est limitée aux chaînes documentées, et les pondérations sont des choix de conception. Aucune image du jeu n'est distribuée. Pas de compte, synchronisation cloud ou publication.

@@ -70,3 +70,13 @@ Branche de travail : data/vehicles-catalog. Pas de publication ni fusion dans ma
 - Mode guidé : recommandations indicatives par groupe de statistiques réellement renseignées, niveau de preuve et coût ; les estimations ne sont pas cumulées et les rapprochements provisoires sont exclus de ce classement. L'optimiseur strict reste réservé aux chaînes de mesures contextualisées.
 - Reste : corroborer les 94 fiches, notamment les identités Gauntlet, Bison 900, Crawler et Tulip non résolues dans l'import précédent ; obtenir prix/compatibilités/effets exacts par version et des images avec permission. Les offres et effets vérifiés restent vides.
 - Rapport et fichiers de contrôle : [v0.6.0-alpha](../data-pipeline/reports/v0.6.0-alpha/REPORT.md).
+
+## Avancement v0.7.0-alpha — 01/01/2027
+Branche data/vehicles-catalog ; pas de publication, ni fusion dans main.
+- Catalogue : 593 fiches (311 base, 282 Standout), dont 8 ID historiques signalés comme doublons potentiels. 195 avec au moins une stat, 185 avec 5 ; 126 spécialistes ; 243 prix d'enregistrement et 114 reventes non nuls. Les 36 contradictions nouvelles restent documentées, notamment les prix de revente.
+- Sur 281 fiches, 254 liens non provisoires, 2 provisoires, 25 non rapprochées. Les 23 nouveaux modèles sont recoupés par noms exacts Leonidakit/GTA6Gang, confiance partial, images null. Aucun ancien ID ni lien parent Standout modifié.
+- 26 des 29 références de pièces sans véhicule rapprochées, 3 sans modèle renseigné ; 115 relevés utilisables comme devis unitaires, jamais comme gains vérifiés. 54 références de menu, minima indicatifs seulement.
+- Kerosene : 245 modèles techniques rapprochés, 1 939 noms déjà connus liés à un hash dans un préréglage d'un modèle (133 véhicules). Présence technique != disponibilité à l'achat ; version 1.0.2.1 de la source, données commerciales nulles.
+- Comparaison de budgets 50/75/100 % pour chaînes mesurées documentées. Les estimations restent séparées, une option de filtrage budgétaire les rend plus lisibles.
+- Reste : 25 fiches non rapprochées, 2 provisoires, 8 doublons à arbitrer ; obtenir des mesures par version, des prix/ateliers/conditions exacts, de véritables preuves de compatibilité et des images autorisées. Les offres et effets vérifiés restent vides.
+- [Rapport détaillé](../data-pipeline/reports/v0.7.0-alpha/REPORT.md).

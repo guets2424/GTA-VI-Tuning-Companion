@@ -31,6 +31,17 @@ with sync_playwright() as p:
     page.get_by_label('Afficher séparément les estimations de Leonidakit').check()
     expect(page.get_by_text('Estimations de source',exact=False).first).to_be_visible()
     print('PASS model profile and separate estimated guide')
+    page.get_by_text('Recoupement technique Kerosene',exact=False).click()
+    expect(page.get_by_text('Présence dans un préréglage',exact=False)).to_be_visible()
+    page.get_by_text('Tarifs indicatifs généraux',exact=False).click()
+    page.get_by_label('Rechercher un tarif indicatif').fill('Engine Upgrade Stage 1')
+    expect(page.get_by_role('article').filter(has_text='Engine Upgrade Stage 1').filter(has_text='atelier inconnu')).to_be_visible()
+    page.get_by_label('Budget total (facultatif)').fill('10000')
+    page.get_by_role('button',name='Comparer les budgets',exact=True).click()
+    expect(page.get_by_role('heading',name='Comparer plusieurs budgets')).to_be_visible()
+    assert page.locator('h4').filter(has_text='Budget').count()==3
+    print('PASS technical reconciliation, indicative menu prices and three budget scenarios')
+
 
     page.get_by_role('button',name='Véhicules',exact=True).click()
     expect(page.get_by_role('searchbox')).to_be_visible()
@@ -106,7 +117,7 @@ with sync_playwright() as p:
     page.get_by_text('Index des références techniques',exact=True).click()
     page.get_by_label('Rechercher une référence technique').fill('slotid_vmod')
     assert page.get_by_text('1395 résultats',exact=False).is_visible()
-    assert page.evaluate("fetch('./data/profiles/lot_003.json').then(r=>r.ok)")
+    assert page.evaluate("fetch('./data/profiles/lot_003.json').then(r=>r.json()).then(rows=>rows.some(r=>r.technical_evidence?.game_build==='1.0.2.1'))")
     print('PASS installed service worker, offline reload, navigation, settings, drafts and technical index + profile data')
     context.set_offline(False)
     page.set_viewport_size({'width':320,'height':568})

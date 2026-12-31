@@ -66,3 +66,11 @@ Avec Python et lxml, préparer un dossier de réponses HTML autorisées (index l
 python data-pipeline/scripts/import_vehicle_profiles.py /chemin/cache-source /chemin/vehicles-baseline.json
 ```
 Le script produit les cinq lots sous public/data/profiles, le manifeste, les rapports et le catalogue enrichi ; ne pas relancer sur un catalogue déjà enrichi. Toujours vérifier diff et conflits avant commit. Les prix non documentés sont null, les estimations sont isolées ; les fichiers HTML ne sont pas versionnés.
+
+## Rapprochements et préréglages techniques v0.7.0-alpha
+Préparer une copie **non modifiée de v0.6.0-alpha** : vehicles.json, market_references.json et profiles/ (index et cinq lots), ainsi que GTA6Gang vehicles.json (CC BY 4.0) et la page atelier-3d.html Leonidakit. En deuxième passe, disposer du cache HTML de profils autorisés et des trois fichiers MIT du dépôt Kerosene au commit indiqué dans crosscheck_technical_presets.py (noms locaux pinned-vehicles.txt, pinned-vehicle_parts.txt, pinned-vehicle_model_parts.txt).
+```bash
+python data-pipeline/scripts/reconcile_profiles.py /chemin/baseline-v06 /chemin/gang.json /chemin/workshop.html
+python data-pipeline/scripts/crosscheck_technical_presets.py /chemin/cache-profils /chemin/kerosene
+```
+Le premier script demande une revue éditoriale explicite de chaque rapprochement ; les décisions sont listées dans le code, puis contrôlées contre l'identité complète de l'export source. Les valeurs conflictuelles de v0.6 restent bloquées. Le deuxième script ne copie aucun fichier source : uniquement correspondances de noms déjà collectés avec présence technique et chiffres dérivés. Les rapports par lots de 60 max sont sous reports/v0.7.0-alpha. Vérifier les changements avant commit.

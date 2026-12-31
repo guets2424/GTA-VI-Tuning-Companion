@@ -1,0 +1,897 @@
+[
+  {
+    "vehicle_id": "airboat-09",
+    "source": "https://www.leonidakit.com/en/vehicules/airboat-09.html",
+    "fields": []
+  },
+  {
+    "vehicle_id": "buccaneer",
+    "source": "https://www.leonidakit.com/en/vehicules/albany-buccaneer.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "emperor-1985",
+    "source": "https://www.leonidakit.com/en/vehicules/albany-emperor.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "register_price",
+      "sell_value",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "hermes",
+    "source": "https://www.leonidakit.com/en/vehicules/albany-hermes-1950.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "manana",
+    "source": "https://www.leonidakit.com/en/vehicules/albany-manana.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "futo",
+    "source": "https://www.leonidakit.com/en/vehicules/annis-futo.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "hellion",
+    "source": "https://www.leonidakit.com/en/vehicules/annis-hellion.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "injection-1973",
+    "source": "https://www.leonidakit.com/en/vehicules/bf-injection-1973.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "register_price",
+      "sell_value",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "bmx",
+    "source": "https://www.leonidakit.com/en/vehicules/bmx.html",
+    "fields": []
+  },
+  {
+    "vehicle_id": "bison-900-1995",
+    "source": "https://www.leonidakit.com/en/vehicules/bravado-bison-900-95.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "register_price",
+      "sell_value",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "gauntlet-hellfire",
+    "source": "https://www.leonidakit.com/en/vehicules/bravado-gauntlet-hellfire.html",
+    "fields": [
+      "handling",
+      "strength",
+      "sell_value:conflict",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "rebel",
+    "source": "https://www.leonidakit.com/en/vehicules/bravado-rebel.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "rumpo",
+    "source": "https://www.leonidakit.com/en/vehicules/bravado-rumpo.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict"
+    ]
+  },
+  {
+    "vehicle_id": "youga-1974",
+    "source": "https://www.leonidakit.com/en/vehicules/bravado-youga-classic.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "register_price",
+      "sell_value"
+    ]
+  },
+  {
+    "vehicle_id": "bus",
+    "source": "https://www.leonidakit.com/en/vehicules/brute-bus.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength"
+    ]
+  },
+  {
+    "vehicle_id": "ripley",
+    "source": "https://www.leonidakit.com/en/vehicules/brute-ripley.html",
+    "fields": []
+  },
+  {
+    "vehicle_id": "buzzard",
+    "source": "https://www.leonidakit.com/en/vehicules/buckingham-buzzard.html",
+    "fields": []
+  },
+  {
+    "vehicle_id": "maverick",
+    "source": "https://www.leonidakit.com/en/vehicules/buckingham-maverick.html",
+    "fields": []
+  },
+  {
+    "vehicle_id": "swift",
+    "source": "https://www.leonidakit.com/en/vehicules/buckingham-swift.html",
+    "fields": []
+  },
+  {
+    "vehicle_id": "grouse-1992",
+    "source": "https://www.leonidakit.com/en/vehicules/buick-skylark-6.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "register_price",
+      "sell_value"
+    ]
+  },
+  {
+    "vehicle_id": "stallion",
+    "source": "https://www.leonidakit.com/en/vehicules/classique-stallion-1968.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "kayak",
+    "source": "https://www.leonidakit.com/en/vehicules/crest-kayak.html",
+    "fields": []
+  },
+  {
+    "vehicle_id": "cruiser",
+    "source": "https://www.leonidakit.com/en/vehicules/cruiser.html",
+    "fields": []
+  },
+  {
+    "vehicle_id": "granger-3600lx",
+    "source": "https://www.leonidakit.com/en/vehicules/declasse-granger-3600lx.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "granger-standard",
+    "source": "https://www.leonidakit.com/en/vehicules/declasse-granger.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "register_price",
+      "sell_value",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "impaler-1980",
+    "source": "https://www.leonidakit.com/en/vehicules/declasse-impaler-lx.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "register_price",
+      "sell_value",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "impaler-sz-1995",
+    "source": "https://www.leonidakit.com/en/vehicules/declasse-impaler-sz.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "register_price",
+      "sell_value",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "parkland-1971",
+    "source": "https://www.leonidakit.com/en/vehicules/declasse-parkland-1971.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "register_price",
+      "sell_value",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "rancher-1986",
+    "source": "https://www.leonidakit.com/en/vehicules/declasse-rancher.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "register_price",
+      "sell_value",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "tulip-m-100",
+    "source": "https://www.leonidakit.com/en/vehicules/declasse-tulip-m100.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "tulip-1972",
+    "source": "https://www.leonidakit.com/en/vehicules/declasse-tulip.html",
+    "fields": [
+      "acceleration",
+      "offroad",
+      "strength",
+      "register_price",
+      "sell_value",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "walton-1981",
+    "source": "https://www.leonidakit.com/en/vehicules/declasse-walton-l35-stock.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "register_price",
+      "sell_value",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "enduro-1972",
+    "source": "https://www.leonidakit.com/en/vehicules/dinka-enduro.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "register_price",
+      "sell_value",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "jubilee",
+    "source": "https://www.leonidakit.com/en/vehicules/enus-jubilee.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "windsor-drop",
+    "source": "https://www.leonidakit.com/en/vehicules/enus-windsor.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "baller",
+    "source": "https://www.leonidakit.com/en/vehicules/gallivanter-baller.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "register_price",
+      "sell_value",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "cheetah95",
+    "source": "https://www.leonidakit.com/en/vehicules/grotti-cheetah-classic.html",
+    "fields": [
+      "sell_value:conflict"
+    ]
+  },
+  {
+    "vehicle_id": "furia",
+    "source": "https://www.leonidakit.com/en/vehicules/grotti-furia.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "apc",
+    "source": "https://www.leonidakit.com/en/vehicules/hauners-apc.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength"
+    ]
+  },
+  {
+    "vehicle_id": "cargobob",
+    "source": "https://www.leonidakit.com/en/vehicules/hauners-cargobob.html",
+    "fields": []
+  },
+  {
+    "vehicle_id": "p-996-lazer",
+    "source": "https://www.leonidakit.com/en/vehicules/hauners-p-996-lazer.html",
+    "fields": []
+  },
+  {
+    "vehicle_id": "biff",
+    "source": "https://www.leonidakit.com/en/vehicules/hvy-biff.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength"
+    ]
+  },
+  {
+    "vehicle_id": "wastelander",
+    "source": "https://www.leonidakit.com/en/vehicules/hvy-wastelander.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength"
+    ]
+  },
+  {
+    "vehicle_id": "phoenix",
+    "source": "https://www.leonidakit.com/en/vehicules/imponte-phoenix.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "ruiner",
+    "source": "https://www.leonidakit.com/en/vehicules/imponte-ruiner.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "coquette-1964",
+    "source": "https://www.leonidakit.com/en/vehicules/invetero-coquette-1964.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "coquette-d10",
+    "source": "https://www.leonidakit.com/en/vehicules/invetero-coquette-d10.html",
+    "fields": [
+      "strength",
+      "sell_value:conflict"
+    ]
+  },
+  {
+    "vehicle_id": "coquette-standard",
+    "source": "https://www.leonidakit.com/en/vehicules/invetero-coquette.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "register_price",
+      "sell_value",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "fieldmaster-1999",
+    "source": "https://www.leonidakit.com/en/vehicules/jack-sheepe-fieldmaster-1999.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength"
+    ]
+  },
+  {
+    "vehicle_id": "crawler-1982",
+    "source": "https://www.leonidakit.com/en/vehicules/jeep-scrambler-cj8.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "register_price",
+      "sell_value",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "hauler",
+    "source": "https://www.leonidakit.com/en/vehicules/jobuilt-hauler.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength"
+    ]
+  },
+  {
+    "vehicle_id": "mammatus",
+    "source": "https://www.leonidakit.com/en/vehicules/jobuilt-mammatus.html",
+    "fields": []
+  },
+  {
+    "vehicle_id": "300-h",
+    "source": "https://www.leonidakit.com/en/vehicules/lapwing-300-h.html",
+    "fields": []
+  },
+  {
+    "vehicle_id": "mallard",
+    "source": "https://www.leonidakit.com/en/vehicules/lapwing-mallard.html",
+    "fields": []
+  },
+  {
+    "vehicle_id": "avarus",
+    "source": "https://www.leonidakit.com/en/vehicules/lcc-avarus.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "penumbra-ff",
+    "source": "https://www.leonidakit.com/en/vehicules/maibatsu-penumbra-ff.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "dinghy",
+    "source": "https://www.leonidakit.com/en/vehicules/nagasaki-dinghy.html",
+    "fields": []
+  },
+  {
+    "vehicle_id": "marquis",
+    "source": "https://www.leonidakit.com/en/vehicules/nagasaki-marquis.html",
+    "fields": []
+  },
+  {
+    "vehicle_id": "outlaw",
+    "source": "https://www.leonidakit.com/en/vehicules/nagasaki-outlaw.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "tao",
+    "source": "https://www.leonidakit.com/en/vehicules/nagasaki-tao.html",
+    "fields": []
+  },
+  {
+    "vehicle_id": "zorrusso",
+    "source": "https://www.leonidakit.com/en/vehicules/pegassi-zorrusso.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "comet-1988",
+    "source": "https://www.leonidakit.com/en/vehicules/pfister-comet-retro-custom.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "register_price",
+      "sell_value",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "alvino-v1",
+    "source": "https://www.leonidakit.com/en/vehicules/principe-alvino-v1.html",
+    "fields": [
+      "strength",
+      "sell_value:conflict"
+    ]
+  },
+  {
+    "vehicle_id": "esskey",
+    "source": "https://www.leonidakit.com/en/vehicules/principe-esskey.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict"
+    ]
+  },
+  {
+    "vehicle_id": "scorcher",
+    "source": "https://www.leonidakit.com/en/vehicules/scorcher.html",
+    "fields": []
+  },
+  {
+    "vehicle_id": "seashark-hydroblast",
+    "source": "https://www.leonidakit.com/en/vehicules/seashark-hydroblast.html",
+    "fields": []
+  },
+  {
+    "vehicle_id": "caracara-4x4",
+    "source": "https://www.leonidakit.com/en/vehicules/vapid-caracara-4x4.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "contender",
+    "source": "https://www.leonidakit.com/en/vehicules/vapid-contender.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "dominator-1965",
+    "source": "https://www.leonidakit.com/en/vehicules/vapid-dominator-67.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "dominator-buggy-1967",
+    "source": "https://www.leonidakit.com/en/vehicules/vapid-dominator-buggy.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "dominator",
+    "source": "https://www.leonidakit.com/en/vehicules/vapid-dominator.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "gauntlet-custom-1969",
+    "source": "https://www.leonidakit.com/en/vehicules/vapid-gauntlet-classic-custom.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "register_price",
+      "sell_value",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "hustler",
+    "source": "https://www.leonidakit.com/en/vehicules/vapid-hustler-1932.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "marshall",
+    "source": "https://www.leonidakit.com/en/vehicules/vapid-marshall.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict"
+    ]
+  },
+  {
+    "vehicle_id": "reclaimer-1970",
+    "source": "https://www.leonidakit.com/en/vehicules/vapid-reclaimer-1970.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "reclaimer",
+    "source": "https://www.leonidakit.com/en/vehicules/vapid-reclaimer.html",
+    "fields": [
+      "strength",
+      "sell_value:conflict"
+    ]
+  },
+  {
+    "vehicle_id": "riata",
+    "source": "https://www.leonidakit.com/en/vehicules/vapid-riata.html",
+    "fields": [
+      "strength",
+      "sell_value:conflict"
+    ]
+  },
+  {
+    "vehicle_id": "slamvan",
+    "source": "https://www.leonidakit.com/en/vehicules/vapid-slamvan.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict"
+    ]
+  },
+  {
+    "vehicle_id": "stanier-1998",
+    "source": "https://www.leonidakit.com/en/vehicules/vapid-stanier-moderne.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "register_price",
+      "sell_value"
+    ]
+  },
+  {
+    "vehicle_id": "mamba-gt",
+    "source": "https://www.leonidakit.com/en/vehicules/voiture-course-36.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "duster",
+    "source": "https://www.leonidakit.com/en/vehicules/western-company-duster.html",
+    "fields": []
+  },
+  {
+    "vehicle_id": "nightblade",
+    "source": "https://www.leonidakit.com/en/vehicules/western-nightblade.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict",
+      "specialist_shop_id"
+    ]
+  },
+  {
+    "vehicle_id": "sovereign-107",
+    "source": "https://www.leonidakit.com/en/vehicules/western-sovereign.html",
+    "fields": [
+      "speed",
+      "acceleration",
+      "handling",
+      "offroad",
+      "strength",
+      "sell_value:conflict",
+      "specialist_shop_id"
+    ]
+  }
+]

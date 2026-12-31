@@ -1,0 +1,254 @@
+[
+  {
+    "vehicle_id": "buccaneer",
+    "field": "sell_value",
+    "previous": 2805,
+    "source_value": 2550,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "hermes",
+    "field": "sell_value",
+    "previous": 6435,
+    "source_value": 5850,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "manana",
+    "field": "sell_value",
+    "previous": 1430,
+    "source_value": 1300,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "futo",
+    "field": "sell_value",
+    "previous": 1650,
+    "source_value": 1300,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "hellion",
+    "field": "sell_value",
+    "previous": 1320,
+    "source_value": 1200,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "gauntlet-hellfire",
+    "field": "sell_value",
+    "previous": 10120,
+    "source_value": 9200,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "rebel",
+    "field": "sell_value",
+    "previous": 2035,
+    "source_value": 1850,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "rumpo",
+    "field": "sell_value",
+    "previous": 770,
+    "source_value": 700,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "stallion",
+    "field": "sell_value",
+    "previous": 3190,
+    "source_value": 2900,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "granger-3600lx",
+    "field": "sell_value",
+    "previous": 2420,
+    "source_value": 2200,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "tulip-m-100",
+    "field": "sell_value",
+    "previous": 2420,
+    "source_value": 2200,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "windsor-drop",
+    "field": "sell_value",
+    "previous": 7100,
+    "source_value": 15100,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "cheetah95",
+    "field": "sell_value",
+    "previous": 16775,
+    "source_value": 15250,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "furia",
+    "field": "sell_value",
+    "previous": 23045,
+    "source_value": 20950,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "phoenix",
+    "field": "sell_value",
+    "previous": 3575,
+    "source_value": 3250,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "ruiner",
+    "field": "sell_value",
+    "previous": 1925,
+    "source_value": 1750,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "coquette-1964",
+    "field": "sell_value",
+    "previous": 12320,
+    "source_value": 11200,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "coquette-d10",
+    "field": "sell_value",
+    "previous": 9350,
+    "source_value": 8500,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "avarus",
+    "field": "sell_value",
+    "previous": 2090,
+    "source_value": 1900,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "penumbra-ff",
+    "field": "sell_value",
+    "previous": 915,
+    "source_value": 1850,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "outlaw",
+    "field": "sell_value",
+    "previous": 1155,
+    "source_value": 2200,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "zorrusso",
+    "field": "sell_value",
+    "previous": 11000,
+    "source_value": 21250,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "alvino-v1",
+    "field": "sell_value",
+    "previous": 2695,
+    "source_value": 2450,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "esskey",
+    "field": "sell_value",
+    "previous": 1265,
+    "source_value": 1150,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "caracara-4x4",
+    "field": "sell_value",
+    "previous": 2950,
+    "source_value": 5000,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "contender",
+    "field": "sell_value",
+    "previous": 12320,
+    "source_value": 11200,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "dominator-1965",
+    "field": "sell_value",
+    "previous": 2035,
+    "source_value": 1850,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "hustler",
+    "field": "sell_value",
+    "previous": 6545,
+    "source_value": 5950,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "marshall",
+    "field": "sell_value",
+    "previous": 7150,
+    "source_value": 15150,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "reclaimer-1970",
+    "field": "sell_value",
+    "previous": 2255,
+    "source_value": 2050,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "reclaimer",
+    "field": "sell_value",
+    "previous": 1925,
+    "source_value": 2950,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "riata",
+    "field": "sell_value",
+    "previous": 1800,
+    "source_value": 3050,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "slamvan",
+    "field": "sell_value",
+    "previous": 5225,
+    "source_value": 4750,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "mamba-gt",
+    "field": "sell_value",
+    "previous": 13365,
+    "source_value": 12150,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "nightblade",
+    "field": "sell_value",
+    "previous": 7150,
+    "source_value": 2500,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  },
+  {
+    "vehicle_id": "sovereign-107",
+    "field": "sell_value",
+    "previous": 1815,
+    "source_value": 1650,
+    "source": "https://www.leonidakit.com/en/vehicules.html"
+  }
+]

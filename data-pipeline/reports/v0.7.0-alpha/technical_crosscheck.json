@@ -1,0 +1,1530 @@
+{
+  "source": "https://github.com/ACDevkit/Kerosene/blob/fef54a72d5512cf4863bdad02caeb993939c16a6/data/vehicle_model_parts.txt",
+  "licence": "https://github.com/ACDevkit/Kerosene/blob/fef54a72d5512cf4863bdad02caeb993939c16a6/LICENSE",
+  "game_build": "1.0.2.1",
+  "source_sha256": {
+    "vehicles.txt": "73c3a90d3b168d8a47b72a13b82777cae7ca14cc0e5ab26ec784a962ed984711",
+    "vehicle_parts.txt": "530eb454895abda05fe56bc579064bdc4683e7c17fe2660bf495fe92729e5574",
+    "vehicle_model_parts.txt": "755fd95efe6d97f6240ad0b6eca0e694fe6dd0cc577cf5af9b3f25140d31c5b0"
+  },
+  "matched_models": 245,
+  "models_with_named_links": 133,
+  "named_links": 1939,
+  "lots": [
+    {
+      "lot": 1,
+      "profiles": 60,
+      "matched_models": 52,
+      "models_with_named_links": 28,
+      "named_links": 452,
+      "details": [
+        {
+          "vehicle_id": "buccaneer",
+          "model_code": "buccaneer",
+          "model_title": "Buccaneer (1965)",
+          "links": 19
+        },
+        {
+          "vehicle_id": "cavalcade-xl",
+          "model_code": "cavalcade3",
+          "model_title": "Cavalcade XL",
+          "links": 11
+        },
+        {
+          "vehicle_id": "emperor-1985",
+          "model_code": "emperor",
+          "model_title": "Emperor (1985)",
+          "links": 18
+        },
+        {
+          "vehicle_id": "hermes",
+          "model_code": "hermes",
+          "model_title": "Hermes (1950)",
+          "links": 21
+        },
+        {
+          "vehicle_id": "manana",
+          "model_code": "manana",
+          "model_title": "Manana (1977)",
+          "links": 18
+        },
+        {
+          "vehicle_id": "primo",
+          "model_code": "primo",
+          "model_title": "Primo",
+          "links": 9
+        },
+        {
+          "vehicle_id": "v-str",
+          "model_code": "vstr",
+          "model_title": "V-STR",
+          "links": 15
+        },
+        {
+          "vehicle_id": "elegy-1990",
+          "model_code": "elegy",
+          "model_title": "Elegy (1990)",
+          "links": 19
+        },
+        {
+          "vehicle_id": "futo",
+          "model_code": "futo",
+          "model_title": "Futo (1985)",
+          "links": 13
+        },
+        {
+          "vehicle_id": "growler",
+          "model_code": "growler",
+          "model_title": "Growler",
+          "links": 23
+        },
+        {
+          "vehicle_id": "hellion",
+          "model_code": "hellion",
+          "model_title": "Hellion (1995)",
+          "links": 17
+        },
+        {
+          "vehicle_id": "animus",
+          "model_code": "animus",
+          "model_title": "Animus",
+          "links": 12
+        },
+        {
+          "vehicle_id": "dubsta",
+          "model_code": "dubsta",
+          "model_title": "Dubsta",
+          "links": 12
+        },
+        {
+          "vehicle_id": "schafter-s",
+          "model_code": "schafters",
+          "model_title": "Schafter S",
+          "links": 13
+        },
+        {
+          "vehicle_id": "schafter-v12",
+          "model_code": "schafter3",
+          "model_title": "Schafter V12",
+          "links": 13
+        },
+        {
+          "vehicle_id": "schutzen",
+          "model_code": "schutzen",
+          "model_title": "Schutzen",
+          "links": 0
+        },
+        {
+          "vehicle_id": "xls",
+          "model_code": "xls",
+          "model_title": "XLS",
+          "links": 9
+        },
+        {
+          "vehicle_id": "bandito-77",
+          "model_code": "bandito",
+          "model_title": "Bandito (1977)",
+          "links": 0
+        },
+        {
+          "vehicle_id": "injection-1973",
+          "model_code": "bfinjection4",
+          "model_title": "Injection (1973)",
+          "links": 0
+        },
+        {
+          "vehicle_id": "bmx",
+          "model_code": "bmx",
+          "model_title": "BMX",
+          "links": 0
+        },
+        {
+          "vehicle_id": "015a",
+          "model_code": "jet2",
+          "model_title": "015A",
+          "links": 0
+        },
+        {
+          "vehicle_id": "aphid",
+          "model_code": "aphid",
+          "model_title": "Aphid",
+          "links": 4
+        },
+        {
+          "vehicle_id": "banshee",
+          "model_code": "banshee",
+          "model_title": "Banshee",
+          "links": 17
+        },
+        {
+          "vehicle_id": "bison-1800",
+          "model_code": "bison1800",
+          "model_title": "Bison 1800",
+          "links": 24
+        },
+        {
+          "vehicle_id": "bison-900-1995",
+          "model_code": "bison900",
+          "model_title": "Bison 900 (1995)",
+          "links": 25
+        },
+        {
+          "vehicle_id": "bison",
+          "model_code": "bison",
+          "model_title": "Bison",
+          "links": 23
+        },
+        {
+          "vehicle_id": "buffalo-2019",
+          "model_code": "buffalo6",
+          "model_title": "Buffalo (2019)",
+          "links": 16
+        },
+        {
+          "vehicle_id": "buffalo-2007",
+          "model_code": "buffalo",
+          "model_title": "Buffalo (2007)",
+          "links": 17
+        },
+        {
+          "vehicle_id": "dorado",
+          "model_code": "dorado",
+          "model_title": "Dorado",
+          "links": 16
+        },
+        {
+          "vehicle_id": "gauntlet-hellfire",
+          "model_code": "gauntlet4",
+          "model_title": "Gauntlet Hellfire",
+          "links": 28
+        },
+        {
+          "vehicle_id": "rebel",
+          "model_code": "rebel",
+          "model_title": "Rebel (1984)",
+          "links": 24
+        },
+        {
+          "vehicle_id": "rumpo",
+          "model_code": "rumpo",
+          "model_title": "Rumpo",
+          "links": 0
+        },
+        {
+          "vehicle_id": "youga-1974",
+          "model_code": "youga2",
+          "model_title": "Youga (1974)",
+          "links": 0
+        },
+        {
+          "vehicle_id": "youga-xl-1979",
+          "model_code": "yougaxl",
+          "model_title": "Youga XL (1979)",
+          "links": 1
+        },
+        {
+          "vehicle_id": "boxville",
+          "model_code": "boxville",
+          "model_title": "Boxville",
+          "links": 0
+        },
+        {
+          "vehicle_id": "bus",
+          "model_code": "bus2",
+          "model_title": "Bus",
+          "links": 0
+        },
+        {
+          "vehicle_id": "police-riot",
+          "model_code": "riot",
+          "model_title": "Police Riot",
+          "links": 0
+        },
+        {
+          "vehicle_id": "rental-bus",
+          "model_code": "rentalbus",
+          "model_title": "Rental Bus",
+          "links": 0
+        },
+        {
+          "vehicle_id": "ripley",
+          "model_code": "ripley",
+          "model_title": "Ripley",
+          "links": 0
+        },
+        {
+          "vehicle_id": "taco-van",
+          "model_code": "taco",
+          "model_title": "Taco Van",
+          "links": 0
+        },
+        {
+          "vehicle_id": "buzzard",
+          "model_code": "buzzard",
+          "model_title": "Buzzard",
+          "links": 0
+        },
+        {
+          "vehicle_id": "maverick",
+          "model_code": "maverick",
+          "model_title": "Maverick",
+          "links": 0
+        },
+        {
+          "vehicle_id": "shamal",
+          "model_code": "shamal",
+          "model_title": "Shamal",
+          "links": 0
+        },
+        {
+          "vehicle_id": "supervolito",
+          "model_code": "supervolito",
+          "model_title": "SuperVolito",
+          "links": 0
+        },
+        {
+          "vehicle_id": "swift",
+          "model_code": "swift",
+          "model_title": "Swift",
+          "links": 0
+        },
+        {
+          "vehicle_id": "valkyrie",
+          "model_code": "valkyrie",
+          "model_title": "Valkyrie",
+          "links": 0
+        },
+        {
+          "vehicle_id": "volatus",
+          "model_code": "volatus",
+          "model_title": "Volatus",
+          "links": 0
+        },
+        {
+          "vehicle_id": "lasso-1990",
+          "model_code": "lasso",
+          "model_title": "Lasso (1990)",
+          "links": 0
+        },
+        {
+          "vehicle_id": "grouse-1992",
+          "model_code": "grouse",
+          "model_title": "Grouse (1992)",
+          "links": 0
+        },
+        {
+          "vehicle_id": "devanity-1959",
+          "model_code": "devanity",
+          "model_title": "Devanity (1959)",
+          "links": 15
+        },
+        {
+          "vehicle_id": "dibnah",
+          "model_code": "dibnah",
+          "model_title": "Dibnah",
+          "links": 0
+        },
+        {
+          "vehicle_id": "shasa",
+          "model_code": "shasa",
+          "model_title": "Shasa",
+          "links": 0
+        }
+      ]
+    },
+    {
+      "lot": 2,
+      "profiles": 60,
+      "matched_models": 57,
+      "models_with_named_links": 34,
+      "named_links": 571,
+      "details": [
+        {
+          "vehicle_id": "torlan",
+          "model_code": "torlan",
+          "model_title": "Torlan",
+          "links": 0
+        },
+        {
+          "vehicle_id": "yakuruna",
+          "model_code": "yakuruna",
+          "model_title": "Yakuruna",
+          "links": 0
+        },
+        {
+          "vehicle_id": "kamacho",
+          "model_code": "kamacho",
+          "model_title": "Kamacho",
+          "links": 18
+        },
+        {
+          "vehicle_id": "mesa",
+          "model_code": "mesa",
+          "model_title": "Mesa",
+          "links": 14
+        },
+        {
+          "vehicle_id": "vectre",
+          "model_code": "vectre",
+          "model_title": "Vectre",
+          "links": 12
+        },
+        {
+          "vehicle_id": "impaler-2020",
+          "model_code": "meritlx",
+          "model_title": "Impaler (2020)",
+          "links": 0
+        },
+        {
+          "vehicle_id": "d7700",
+          "model_code": "tiptruck",
+          "model_title": "D7700",
+          "links": 0
+        },
+        {
+          "vehicle_id": "akane",
+          "model_code": "akane",
+          "model_title": "Akane",
+          "links": 9
+        },
+        {
+          "vehicle_id": "bogan",
+          "model_code": "bogan",
+          "model_title": "Bogan",
+          "links": 13
+        },
+        {
+          "vehicle_id": "sojourn",
+          "model_code": "minivan",
+          "model_title": "Sojourn",
+          "links": 0
+        },
+        {
+          "vehicle_id": "clarion",
+          "model_code": "clarion",
+          "model_title": "Clarion",
+          "links": 0
+        },
+        {
+          "vehicle_id": "stallion",
+          "model_code": "stallion",
+          "model_title": "Stallion (1968)",
+          "links": 26
+        },
+        {
+          "vehicle_id": "raiden",
+          "model_code": "raiden",
+          "model_title": "Raiden",
+          "links": 0
+        },
+        {
+          "vehicle_id": "kayak",
+          "model_code": "kayak",
+          "model_title": "Kayak",
+          "links": 0
+        },
+        {
+          "vehicle_id": "cruiser",
+          "model_code": "cruiser",
+          "model_title": "Cruiser",
+          "links": 0
+        },
+        {
+          "vehicle_id": "dashound",
+          "model_code": "coach",
+          "model_title": "Dashound",
+          "links": 0
+        },
+        {
+          "vehicle_id": "crake",
+          "model_code": "crake",
+          "model_title": "Crake",
+          "links": 0
+        },
+        {
+          "vehicle_id": "bobcat-500-1955",
+          "model_code": "declasse500",
+          "model_title": "Bobcat 500 (1955)",
+          "links": 25
+        },
+        {
+          "vehicle_id": "burrito-1998",
+          "model_code": "burrito",
+          "model_title": "Burrito (1998)",
+          "links": 0
+        },
+        {
+          "vehicle_id": "granger-3600lx",
+          "model_code": "granger3600lx",
+          "model_title": "Granger 3600LX",
+          "links": 10
+        },
+        {
+          "vehicle_id": "granger-standard",
+          "model_code": "granger",
+          "model_title": "Granger",
+          "links": 16
+        },
+        {
+          "vehicle_id": "impaler-1980",
+          "model_code": "impaler6",
+          "model_title": "Impaler (1980)",
+          "links": 0
+        },
+        {
+          "vehicle_id": "impaler-sz-1995",
+          "model_code": "impaler5",
+          "model_title": "Impaler SZ (1995)",
+          "links": 19
+        },
+        {
+          "vehicle_id": "parkland-1971",
+          "model_code": "parkland",
+          "model_title": "Parkland (1971)",
+          "links": 18
+        },
+        {
+          "vehicle_id": "rancher-1986",
+          "model_code": "rancher",
+          "model_title": "Rancher (1986)",
+          "links": 26
+        },
+        {
+          "vehicle_id": "tulip-m-100",
+          "model_code": "tulip2",
+          "model_title": "Tulip M-100 (1978)",
+          "links": 24
+        },
+        {
+          "vehicle_id": "tulip-1972",
+          "model_code": "tulip",
+          "model_title": "Tulip (1972)",
+          "links": 36
+        },
+        {
+          "vehicle_id": "vamos-1974",
+          "model_code": "vamos",
+          "model_title": "Vamos (1974)",
+          "links": 24
+        },
+        {
+          "vehicle_id": "vigero-zx-convertible",
+          "model_code": "vigero3",
+          "model_title": "Vigero ZX Convertible",
+          "links": 29
+        },
+        {
+          "vehicle_id": "walton-1981",
+          "model_code": "walton",
+          "model_title": "Walton (1981)",
+          "links": 25
+        },
+        {
+          "vehicle_id": "yosemite-1500",
+          "model_code": "yosemite1500",
+          "model_title": "Yosemite 1500",
+          "links": 25
+        },
+        {
+          "vehicle_id": "yosemite-1967",
+          "model_code": "yosemite",
+          "model_title": "Yosemite (1967)",
+          "links": 26
+        },
+        {
+          "vehicle_id": "erode",
+          "model_code": "erode",
+          "model_title": "Erode",
+          "links": 0
+        },
+        {
+          "vehicle_id": "nepa",
+          "model_code": "nepa",
+          "model_title": "Nepa",
+          "links": 0
+        },
+        {
+          "vehicle_id": "blista-1985",
+          "model_code": "blista2",
+          "model_title": "Blista (1985)",
+          "links": 12
+        },
+        {
+          "vehicle_id": "double-t",
+          "model_code": "double",
+          "model_title": "Double-T",
+          "links": 3
+        },
+        {
+          "vehicle_id": "enduro-1972",
+          "model_code": "enduro",
+          "model_title": "Enduro (1972)",
+          "links": 5
+        },
+        {
+          "vehicle_id": "sugoi",
+          "model_code": "sugoi",
+          "model_title": "Sugoi",
+          "links": 15
+        },
+        {
+          "vehicle_id": "verus",
+          "model_code": "verus",
+          "model_title": "Verus",
+          "links": 0
+        },
+        {
+          "vehicle_id": "gresley-xt",
+          "model_code": "gresleyxt",
+          "model_title": "Gresley XT",
+          "links": 0
+        },
+        {
+          "vehicle_id": "dump",
+          "model_code": "dump",
+          "model_title": "Dump",
+          "links": 0
+        },
+        {
+          "vehicle_id": "landstalker-xl",
+          "model_code": "landstalker2",
+          "model_title": "Landstalker XL",
+          "links": 10
+        },
+        {
+          "vehicle_id": "fan-e",
+          "model_code": "eboost",
+          "model_title": "FAN-E",
+          "links": 0
+        },
+        {
+          "vehicle_id": "aerobike",
+          "model_code": "tribike",
+          "model_title": "Aerobike",
+          "links": 0
+        },
+        {
+          "vehicle_id": "jubilee",
+          "model_code": "jubilee",
+          "model_title": "Jubilee",
+          "links": 10
+        },
+        {
+          "vehicle_id": "paragon-r-2",
+          "model_code": "paragon",
+          "model_title": "Paragon",
+          "links": 15
+        },
+        {
+          "vehicle_id": "windsor-drop",
+          "model_code": "windsor2",
+          "model_title": "Windsor Drop",
+          "links": 12
+        },
+        {
+          "vehicle_id": "fr36",
+          "model_code": "fr36",
+          "model_title": "FR36",
+          "links": 13
+        },
+        {
+          "vehicle_id": "montagne-xl",
+          "model_code": "montagnexl",
+          "model_title": "Montagne XL",
+          "links": 14
+        },
+        {
+          "vehicle_id": "montagne-pickup",
+          "model_code": "montagnepu",
+          "model_title": "Montagne Pickup",
+          "links": 24
+        },
+        {
+          "vehicle_id": "guardian-tx2",
+          "model_code": "guardiantx2",
+          "model_title": "Guardian TX2",
+          "links": 0
+        },
+        {
+          "vehicle_id": "lowline",
+          "model_code": "lowline",
+          "model_title": "Lowline",
+          "links": 12
+        },
+        {
+          "vehicle_id": "shifter",
+          "model_code": "shifter",
+          "model_title": "Shifter",
+          "links": 0
+        },
+        {
+          "vehicle_id": "freight-train",
+          "model_code": "freight",
+          "model_title": "Freight Train",
+          "links": 0
+        },
+        {
+          "vehicle_id": "baller-st-d",
+          "model_code": "baller8",
+          "model_title": "Baller ST-D",
+          "links": 11
+        },
+        {
+          "vehicle_id": "baller",
+          "model_code": "baller2",
+          "model_title": "Baller",
+          "links": 10
+        },
+        {
+          "vehicle_id": "carbonizzare",
+          "model_code": "carbonizzare",
+          "model_title": "Carbonizzare",
+          "links": 10
+        }
+      ]
+    },
+    {
+      "lot": 3,
+      "profiles": 60,
+      "matched_models": 53,
+      "models_with_named_links": 20,
+      "named_links": 231,
+      "details": [
+        {
+          "vehicle_id": "cheetah95",
+          "model_code": "cheetah2",
+          "model_title": "Cheetah (1995)",
+          "links": 10
+        },
+        {
+          "vehicle_id": "furia",
+          "model_code": "furia",
+          "model_title": "Furia",
+          "links": 11
+        },
+        {
+          "vehicle_id": "itali-rsx",
+          "model_code": "italirsx",
+          "model_title": "Itali RSX",
+          "links": 11
+        },
+        {
+          "vehicle_id": "apc",
+          "model_code": "apc",
+          "model_title": "APC",
+          "links": 0
+        },
+        {
+          "vehicle_id": "brigade",
+          "model_code": "brigade",
+          "model_title": "Brigade",
+          "links": 0
+        },
+        {
+          "vehicle_id": "cargobob",
+          "model_code": "cargobob",
+          "model_title": "Cargobob",
+          "links": 0
+        },
+        {
+          "vehicle_id": "p-996-lazer",
+          "model_code": "lazer",
+          "model_title": "P-996 LAZER",
+          "links": 0
+        },
+        {
+          "vehicle_id": "rhino-tank",
+          "model_code": "rhino",
+          "model_title": "Rhino Tank",
+          "links": 0
+        },
+        {
+          "vehicle_id": "ridgway",
+          "model_code": "ridgway",
+          "model_title": "Ridgway",
+          "links": 0
+        },
+        {
+          "vehicle_id": "chavos-xs",
+          "model_code": "chavosxs",
+          "model_title": "Chavos XS",
+          "links": 9
+        },
+        {
+          "vehicle_id": "flatdeck",
+          "model_code": "flatdeck",
+          "model_title": "Flatdeck",
+          "links": 0
+        },
+        {
+          "vehicle_id": "pontoon",
+          "model_code": "pontoon",
+          "model_title": "Pontoon",
+          "links": 0
+        },
+        {
+          "vehicle_id": "sea-enchantress",
+          "model_code": "seaenchantress",
+          "model_title": "Sea Enchantress",
+          "links": 0
+        },
+        {
+          "vehicle_id": "airtug",
+          "model_code": "airtug",
+          "model_title": "Airtug",
+          "links": 0
+        },
+        {
+          "vehicle_id": "biff",
+          "model_code": "biff",
+          "model_title": "Biff",
+          "links": 0
+        },
+        {
+          "vehicle_id": "bulldozer",
+          "model_code": "bulldozer",
+          "model_title": "Bulldozer",
+          "links": 0
+        },
+        {
+          "vehicle_id": "lifta",
+          "model_code": "forklift",
+          "model_title": "Lifta",
+          "links": 0
+        },
+        {
+          "vehicle_id": "wastelander",
+          "model_code": "wastelander",
+          "model_title": "Wastelander",
+          "links": 0
+        },
+        {
+          "vehicle_id": "phoenix",
+          "model_code": "phoenix",
+          "model_title": "Phoenix (1977)",
+          "links": 26
+        },
+        {
+          "vehicle_id": "ruiner",
+          "model_code": "ruiner",
+          "model_title": "Ruiner (1982)",
+          "links": 20
+        },
+        {
+          "vehicle_id": "coquette-1964",
+          "model_code": "coquette2",
+          "model_title": "Coquette (1964)",
+          "links": 27
+        },
+        {
+          "vehicle_id": "coquette-d10",
+          "model_code": "coquette4",
+          "model_title": "Coquette D10",
+          "links": 9
+        },
+        {
+          "vehicle_id": "coquette-standard",
+          "model_code": "coquette",
+          "model_title": "Coquette",
+          "links": 13
+        },
+        {
+          "vehicle_id": "iota",
+          "model_code": "iota",
+          "model_title": "Iota",
+          "links": 0
+        },
+        {
+          "vehicle_id": "fieldmaster-1999",
+          "model_code": "tractor2",
+          "model_title": "Fieldmaster (1999)",
+          "links": 0
+        },
+        {
+          "vehicle_id": "b3000-excavator",
+          "model_code": "digger",
+          "model_title": "B3000 Excavator",
+          "links": 0
+        },
+        {
+          "vehicle_id": "crawler-1982",
+          "model_code": "crawler",
+          "model_title": "Crawler (1982)",
+          "links": 5
+        },
+        {
+          "vehicle_id": "020",
+          "model_code": "jet",
+          "model_title": "020",
+          "links": 0
+        },
+        {
+          "vehicle_id": "hauler",
+          "model_code": "hauler",
+          "model_title": "Hauler",
+          "links": 0
+        },
+        {
+          "vehicle_id": "mammatus",
+          "model_code": "mammatus",
+          "model_title": "Mammatus",
+          "links": 0
+        },
+        {
+          "vehicle_id": "mb2-10",
+          "model_code": "mb210",
+          "model_title": "MB2-10",
+          "links": 0
+        },
+        {
+          "vehicle_id": "phantom-custom-1981",
+          "model_code": "phantom3",
+          "model_title": "Phantom Custom (1981)",
+          "links": 0
+        },
+        {
+          "vehicle_id": "rubble",
+          "model_code": "rubble",
+          "model_title": "Rubble",
+          "links": 0
+        },
+        {
+          "vehicle_id": "asterope-gz",
+          "model_code": "asterope2",
+          "model_title": "Asterope GZ",
+          "links": 8
+        },
+        {
+          "vehicle_id": "intruder",
+          "model_code": "intruder",
+          "model_title": "Intruder",
+          "links": 14
+        },
+        {
+          "vehicle_id": "sultan",
+          "model_code": "sultan",
+          "model_title": "Sultan",
+          "links": 16
+        },
+        {
+          "vehicle_id": "vivanite",
+          "model_code": "vivanite",
+          "model_title": "Vivanite",
+          "links": 0
+        },
+        {
+          "vehicle_id": "kit-car",
+          "model_code": "wymankitcar",
+          "model_title": "Kit Car",
+          "links": 0
+        },
+        {
+          "vehicle_id": "vitello",
+          "model_code": "vitello",
+          "model_title": "Vitello",
+          "links": 12
+        },
+        {
+          "vehicle_id": "300-h",
+          "model_code": "duster2",
+          "model_title": "300-H",
+          "links": 0
+        },
+        {
+          "vehicle_id": "mallard",
+          "model_code": "mallard",
+          "model_title": "Mallard",
+          "links": 0
+        },
+        {
+          "vehicle_id": "avarus",
+          "model_code": "avarus",
+          "model_title": "Avarus",
+          "links": 5
+        },
+        {
+          "vehicle_id": "arcturus-1993",
+          "model_code": "arcturus",
+          "model_title": "Arcturus (1993)",
+          "links": 0
+        },
+        {
+          "vehicle_id": "lombike",
+          "model_code": "lombike",
+          "model_title": "Lombike",
+          "links": 0
+        },
+        {
+          "vehicle_id": "manchez",
+          "model_code": "manchez",
+          "model_title": "Manchez",
+          "links": 5
+        },
+        {
+          "vehicle_id": "mule",
+          "model_code": "mule",
+          "model_title": "Mule",
+          "links": 0
+        },
+        {
+          "vehicle_id": "penumbra-ff",
+          "model_code": "penumbraff",
+          "model_title": "Penumbra FF (1997)",
+          "links": 13
+        },
+        {
+          "vehicle_id": "penumbra",
+          "model_code": "penumbra",
+          "model_title": "Penumbra",
+          "links": 12
+        },
+        {
+          "vehicle_id": "sanchez",
+          "model_code": "sanchez",
+          "model_title": "Sanchez",
+          "links": 4
+        },
+        {
+          "vehicle_id": "dodo",
+          "model_code": "dodo",
+          "model_title": "Dodo",
+          "links": 0
+        },
+        {
+          "vehicle_id": "streamer216-2",
+          "model_code": "216cstreamer",
+          "model_title": "Streamer 216-C",
+          "links": 0
+        },
+        {
+          "vehicle_id": "blast",
+          "model_code": "blast",
+          "model_title": "Blast",
+          "links": 1
+        },
+        {
+          "vehicle_id": "spritz",
+          "model_code": "spritz",
+          "model_title": "Spritz",
+          "links": 0
+        }
+      ]
+    },
+    {
+      "lot": 4,
+      "profiles": 60,
+      "matched_models": 49,
+      "models_with_named_links": 29,
+      "named_links": 272,
+      "details": [
+        {
+          "vehicle_id": "moocher-1983",
+          "model_code": "moocher",
+          "model_title": "Moocher (1983)",
+          "links": 0
+        },
+        {
+          "vehicle_id": "cr5013",
+          "model_code": "crane",
+          "model_title": "CR5013",
+          "links": 0
+        },
+        {
+          "vehicle_id": "packer",
+          "model_code": "packer",
+          "model_title": "Packer",
+          "links": 0
+        },
+        {
+          "vehicle_id": "pumper",
+          "model_code": "firetruk2",
+          "model_title": "Pumper",
+          "links": 0
+        },
+        {
+          "vehicle_id": "blazer-2",
+          "model_code": "blazer4",
+          "model_title": "Street Blazer",
+          "links": 6
+        },
+        {
+          "vehicle_id": "carbon-rs",
+          "model_code": "carbonrs",
+          "model_title": "Carbon RS",
+          "links": 3
+        },
+        {
+          "vehicle_id": "dinghy",
+          "model_code": "dinghy",
+          "model_title": "Como",
+          "links": 0
+        },
+        {
+          "vehicle_id": "marquis",
+          "model_code": "marquis",
+          "model_title": "Marquis",
+          "links": 0
+        },
+        {
+          "vehicle_id": "outlaw",
+          "model_code": "outlaw",
+          "model_title": "Outlaw",
+          "links": 1
+        },
+        {
+          "vehicle_id": "sfb-1000",
+          "model_code": "sfb1000",
+          "model_title": "SFB 1000",
+          "links": 16
+        },
+        {
+          "vehicle_id": "tao",
+          "model_code": "tao",
+          "model_title": "Tao",
+          "links": 0
+        },
+        {
+          "vehicle_id": "8f-drafter",
+          "model_code": "drafter",
+          "model_title": "8F Drafter",
+          "links": 13
+        },
+        {
+          "vehicle_id": "tailgater-s",
+          "model_code": "tailgater2",
+          "model_title": "Tailgater S",
+          "links": 16
+        },
+        {
+          "vehicle_id": "jugular",
+          "model_code": "jugular",
+          "model_title": "Jugular",
+          "links": 15
+        },
+        {
+          "vehicle_id": "infernus-1996",
+          "model_code": "infernus2",
+          "model_title": "Infernus (1996)",
+          "links": 12
+        },
+        {
+          "vehicle_id": "tempesta",
+          "model_code": "tempesta",
+          "model_title": "Tempesta",
+          "links": 14
+        },
+        {
+          "vehicle_id": "toros",
+          "model_code": "toros",
+          "model_title": "Toros",
+          "links": 10
+        },
+        {
+          "vehicle_id": "zorrusso",
+          "model_code": "zorrusso",
+          "model_title": "Zorrusso",
+          "links": 8
+        },
+        {
+          "vehicle_id": "astron",
+          "model_code": "astron",
+          "model_title": "Astron",
+          "links": 9
+        },
+        {
+          "vehicle_id": "comet-1988",
+          "model_code": "cometretro",
+          "model_title": "Comet (1988)",
+          "links": 11
+        },
+        {
+          "vehicle_id": "comet-s2",
+          "model_code": "comet7",
+          "model_title": "Comet S2",
+          "links": 15
+        },
+        {
+          "vehicle_id": "neon",
+          "model_code": "neon",
+          "model_title": "Neon",
+          "links": 9
+        },
+        {
+          "vehicle_id": "boomazoom",
+          "model_code": "mobilityscooter",
+          "model_title": "Boomazoom",
+          "links": 0
+        },
+        {
+          "vehicle_id": "alvino-v1",
+          "model_code": "alvinov1",
+          "model_title": "Alvino V1",
+          "links": 3
+        },
+        {
+          "vehicle_id": "esskey",
+          "model_code": "esskey",
+          "model_title": "Esskey",
+          "links": 3
+        },
+        {
+          "vehicle_id": "lectro",
+          "model_code": "lectro",
+          "model_title": "Lectro",
+          "links": 3
+        },
+        {
+          "vehicle_id": "emerus",
+          "model_code": "emerus",
+          "model_title": "Emerus",
+          "links": 5
+        },
+        {
+          "vehicle_id": "bison-3800",
+          "model_code": "bison3800",
+          "model_title": "Bison 3800",
+          "links": 22
+        },
+        {
+          "vehicle_id": "garda",
+          "model_code": "coastguard",
+          "model_title": "Garda",
+          "links": 0
+        },
+        {
+          "vehicle_id": "cretacean",
+          "model_code": "cretacean",
+          "model_title": "Cretacean",
+          "links": 0
+        },
+        {
+          "vehicle_id": "fortune",
+          "model_code": "fortune",
+          "model_title": "Fortune",
+          "links": 0
+        },
+        {
+          "vehicle_id": "rhode",
+          "model_code": "rhode",
+          "model_title": "Rhode",
+          "links": 0
+        },
+        {
+          "vehicle_id": "pmp-700",
+          "model_code": "pmp700",
+          "model_title": "PMP 700",
+          "links": 5
+        },
+        {
+          "vehicle_id": "scorcher",
+          "model_code": "scorcher",
+          "model_title": "Scorcher",
+          "links": 0
+        },
+        {
+          "vehicle_id": "azure",
+          "model_code": "azure",
+          "model_title": "Azure",
+          "links": 0
+        },
+        {
+          "vehicle_id": "squalo",
+          "model_code": "squalo",
+          "model_title": "Squalo",
+          "links": 0
+        },
+        {
+          "vehicle_id": "sungrazer-1961",
+          "model_code": "sungrazer",
+          "model_title": "Sungrazer (1961)",
+          "links": 17
+        },
+        {
+          "vehicle_id": "transgressor-1967",
+          "model_code": "transgressor",
+          "model_title": "Transgressor (1967)",
+          "links": 0
+        },
+        {
+          "vehicle_id": "sedna",
+          "model_code": "sedna",
+          "model_title": "Sedna",
+          "links": 0
+        },
+        {
+          "vehicle_id": "furrow-tc2350",
+          "model_code": "furrowtc2350",
+          "model_title": "Furrow TC 2350",
+          "links": 0
+        },
+        {
+          "vehicle_id": "swamp-blaster",
+          "model_code": "swamp",
+          "model_title": "Swamp Blaster",
+          "links": 0
+        },
+        {
+          "vehicle_id": "ragno",
+          "model_code": "ragno",
+          "model_title": "Ragno",
+          "links": 3
+        },
+        {
+          "vehicle_id": "th42-telehandler",
+          "model_code": "telehandler",
+          "model_title": "TH42 Telehandler",
+          "links": 0
+        },
+        {
+          "vehicle_id": "allander",
+          "model_code": "allander",
+          "model_title": "Allander",
+          "links": 10
+        },
+        {
+          "vehicle_id": "cypher",
+          "model_code": "cypher",
+          "model_title": "Cypher",
+          "links": 15
+        },
+        {
+          "vehicle_id": "rebla-gts",
+          "model_code": "reblagts",
+          "model_title": "Rebla GTS",
+          "links": 5
+        },
+        {
+          "vehicle_id": "sentinel-1985",
+          "model_code": "sentinelclassic2",
+          "model_title": "Sentinel (1985)",
+          "links": 12
+        },
+        {
+          "vehicle_id": "apoc",
+          "model_code": "zion2",
+          "model_title": "APOC",
+          "links": 10
+        },
+        {
+          "vehicle_id": "aleutian",
+          "model_code": "aleutian",
+          "model_title": "Aleutian",
+          "links": 1
+        }
+      ]
+    },
+    {
+      "lot": 5,
+      "profiles": 41,
+      "matched_models": 34,
+      "models_with_named_links": 22,
+      "named_links": 413,
+      "details": [
+        {
+          "vehicle_id": "caracara-4x4",
+          "model_code": "caracara4x4",
+          "model_title": "Caracara 4x4",
+          "links": 21
+        },
+        {
+          "vehicle_id": "contender",
+          "model_code": "contender",
+          "model_title": "Contender",
+          "links": 21
+        },
+        {
+          "vehicle_id": "dominator-1965",
+          "model_code": "dominatorclassic",
+          "model_title": "Dominator (1965)",
+          "links": 0
+        },
+        {
+          "vehicle_id": "dominator-asp",
+          "model_code": "dominator7",
+          "model_title": "Dominator ASP",
+          "links": 21
+        },
+        {
+          "vehicle_id": "dominator-buggy-1967",
+          "model_code": "dominatorbuggy",
+          "model_title": "Dominator Buggy (1967)",
+          "links": 33
+        },
+        {
+          "vehicle_id": "dominator-gt",
+          "model_code": "dominator9",
+          "model_title": "Dominator GT",
+          "links": 20
+        },
+        {
+          "vehicle_id": "dominator",
+          "model_code": "dominator",
+          "model_title": "Dominator",
+          "links": 19
+        },
+        {
+          "vehicle_id": "ganado-1970",
+          "model_code": "ganado",
+          "model_title": "Ganado (1970)",
+          "links": 42
+        },
+        {
+          "vehicle_id": "gauntlet-custom-1969",
+          "model_code": "gauntlet5",
+          "model_title": "Gauntlet Custom (1969)",
+          "links": 0
+        },
+        {
+          "vehicle_id": "golfer-1932",
+          "model_code": "golfcarthotrod",
+          "model_title": "Golfer (1932)",
+          "links": 0
+        },
+        {
+          "vehicle_id": "hustler",
+          "model_code": "hustler",
+          "model_title": "Hustler (1932)",
+          "links": 21
+        },
+        {
+          "vehicle_id": "marshall",
+          "model_code": "marshall",
+          "model_title": "Marshall",
+          "links": 0
+        },
+        {
+          "vehicle_id": "montagne",
+          "model_code": "montagne",
+          "model_title": "Montagne",
+          "links": 10
+        },
+        {
+          "vehicle_id": "reclaimer-1970",
+          "model_code": "reclaimerclassic",
+          "model_title": "Reclaimer (1970)",
+          "links": 25
+        },
+        {
+          "vehicle_id": "reclaimer",
+          "model_code": "reclaimer",
+          "model_title": "Reclaimer",
+          "links": 25
+        },
+        {
+          "vehicle_id": "riata",
+          "model_code": "riata",
+          "model_title": "Riata",
+          "links": 22
+        },
+        {
+          "vehicle_id": "sandking-xl",
+          "model_code": "sandking_4dr",
+          "model_title": "Sandking XL",
+          "links": 22
+        },
+        {
+          "vehicle_id": "sandking-xt",
+          "model_code": "sandkingxt",
+          "model_title": "Sandking XT",
+          "links": 22
+        },
+        {
+          "vehicle_id": "shuttle",
+          "model_code": "shuttle",
+          "model_title": "Shuttle",
+          "links": 0
+        },
+        {
+          "vehicle_id": "slamvan",
+          "model_code": "slamvan",
+          "model_title": "Slamvan (1956)",
+          "links": 25
+        },
+        {
+          "vehicle_id": "speedo",
+          "model_code": "speedo",
+          "model_title": "Speedo",
+          "links": 0
+        },
+        {
+          "vehicle_id": "stanier-g2",
+          "model_code": "stanierg2",
+          "model_title": "Stanier G2",
+          "links": 19
+        },
+        {
+          "vehicle_id": "stanier-1998",
+          "model_code": "stanier",
+          "model_title": "Stanier (1998)",
+          "links": 0
+        },
+        {
+          "vehicle_id": "stanier",
+          "model_code": "stanier55",
+          "model_title": "Stanier (1955)",
+          "links": 15
+        },
+        {
+          "vehicle_id": "mamba-gt",
+          "model_code": "mambagt",
+          "model_title": "Mamba GT (1964)",
+          "links": 0
+        },
+        {
+          "vehicle_id": "greta",
+          "model_code": "greta",
+          "model_title": "Greta",
+          "links": 16
+        },
+        {
+          "vehicle_id": "seacab",
+          "model_code": "seacab",
+          "model_title": "Seacab",
+          "links": 0
+        },
+        {
+          "vehicle_id": "duster",
+          "model_code": "duster",
+          "model_title": "Duster",
+          "links": 0
+        },
+        {
+          "vehicle_id": "nightblade",
+          "model_code": "nightblade2",
+          "model_title": "Nightblade",
+          "links": 2
+        },
+        {
+          "vehicle_id": "sea-sparrow",
+          "model_code": "seasparrow",
+          "model_title": "Sea Sparrow",
+          "links": 0
+        },
+        {
+          "vehicle_id": "sovereign-107",
+          "model_code": "sovereign107",
+          "model_title": "Sovereign 107",
+          "links": 2
+        },
+        {
+          "vehicle_id": "zombie-chopper-2",
+          "model_code": "zombieb",
+          "model_title": "Zombie Bobber",
+          "links": 6
+        },
+        {
+          "vehicle_id": "trotter-1995",
+          "model_code": "trotter",
+          "model_title": "Trotter (1995)",
+          "links": 0
+        },
+        {
+          "vehicle_id": "nimbe",
+          "model_code": "nimbe",
+          "model_title": "Nimbe",
+          "links": 4
+        }
+      ]
+    }
+  ]
+}

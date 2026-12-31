@@ -1,0 +1,416 @@
+{
+  "lot": 1,
+  "profiles": 60,
+  "actions": {
+    "existing": 14,
+    "unresolved": 5,
+    "new_base": 6
+  },
+  "missing_stock_fields": 90,
+  "missing_images": 60,
+  "missing_register_prices": 25,
+  "missing_sell_values": 24,
+  "review": [
+    {
+      "source_name": "Airgator Airboat 09",
+      "source": "https://www.leonidakit.com/en/vehicules/airboat-09.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "airboat-09",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "airgator-airboat-09",
+        "name": "Airgator Airboat 09",
+        "model": "Airboat 09",
+        "make": "Airgator",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/airboat.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/watercraft/airgator-airboat-09/"
+      }
+    },
+    {
+      "source_name": "Whiffler Airport Bus",
+      "source": "https://www.leonidakit.com/en/vehicules/airport-bus.html",
+      "previous_match": "unmatched",
+      "action": "unresolved",
+      "vehicle_id": null,
+      "reason": "no exact corroborating row",
+      "cross_reference": null
+    },
+    {
+      "source_name": "'65 Albany Buccaneer",
+      "source": "https://www.leonidakit.com/en/vehicules/albany-buccaneer.html",
+      "previous_match": "year_unconfirmed",
+      "action": "existing",
+      "vehicle_id": "buccaneer",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "65-albany-buccaneer",
+        "name": "'65 Albany Buccaneer",
+        "model": "Buccaneer",
+        "make": "Albany",
+        "year": "1965",
+        "page": "https://gta6gang.com/wiki/buccaneer-custom.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/65-albany-buccaneer/"
+      }
+    },
+    {
+      "source_name": "'85 Albany Emperor",
+      "source": "https://www.leonidakit.com/en/vehicules/albany-emperor.html",
+      "previous_match": "unmatched",
+      "action": "new_base",
+      "vehicle_id": "emperor-1985",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "85-albany-emperor",
+        "name": "'85 Albany Emperor",
+        "model": "Emperor",
+        "make": "Albany",
+        "year": "1985",
+        "page": "https://gta6gang.com/wiki/emperor.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/85-albany-emperor/"
+      }
+    },
+    {
+      "source_name": "'50 Albany Hermes",
+      "source": "https://www.leonidakit.com/en/vehicules/albany-hermes-1950.html",
+      "previous_match": "year_unconfirmed",
+      "action": "existing",
+      "vehicle_id": "hermes",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "50-albany-hermes",
+        "name": "'50 Albany Hermes",
+        "model": "Hermes",
+        "make": "Albany",
+        "year": "1950",
+        "page": "https://gta6gang.com/wiki/albany-hermes-50.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/50-albany-hermes/"
+      }
+    },
+    {
+      "source_name": "'77 Albany Manana",
+      "source": "https://www.leonidakit.com/en/vehicules/albany-manana.html",
+      "previous_match": "year_unconfirmed",
+      "action": "existing",
+      "vehicle_id": "manana",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "77-albany-manana",
+        "name": "'77 Albany Manana",
+        "model": "Manana",
+        "make": "Albany",
+        "year": "1977",
+        "page": "https://gta6gang.com/wiki/manana.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/77-albany-manana/"
+      }
+    },
+    {
+      "source_name": "Amloco (GE Genesis)",
+      "source": "https://www.leonidakit.com/en/vehicules/amloco-ge-genesis.html",
+      "previous_match": "unmatched",
+      "action": "unresolved",
+      "vehicle_id": null,
+      "reason": "no exact corroborating row",
+      "cross_reference": null
+    },
+    {
+      "source_name": "'85 Karin Futo",
+      "source": "https://www.leonidakit.com/en/vehicules/annis-futo.html",
+      "previous_match": "year_unconfirmed",
+      "action": "existing",
+      "vehicle_id": "futo",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "85-karin-futo",
+        "name": "'85 Karin Futo",
+        "model": "Futo",
+        "make": "Karin",
+        "year": "1985",
+        "page": "https://gta6gang.com/wiki/karin-futo-85.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/85-karin-futo/"
+      }
+    },
+    {
+      "source_name": "'95 Annis Hellion",
+      "source": "https://www.leonidakit.com/en/vehicules/annis-hellion.html",
+      "previous_match": "year_unconfirmed",
+      "action": "existing",
+      "vehicle_id": "hellion",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "95-annis-hellion",
+        "name": "'95 Annis Hellion",
+        "model": "Hellion",
+        "make": "Annis",
+        "year": "1995",
+        "page": "https://gta6gang.com/wiki/hellion.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/suvs/95-annis-hellion/"
+      }
+    },
+    {
+      "source_name": "'73 BF Injection",
+      "source": "https://www.leonidakit.com/en/vehicules/bf-injection-1973.html",
+      "previous_match": "unmatched",
+      "action": "new_base",
+      "vehicle_id": "injection-1973",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "73-bf-injection",
+        "name": "'73 BF Injection",
+        "model": "Injection",
+        "make": "BF",
+        "year": "1973",
+        "page": "https://gta6gang.com/wiki/bf-injection-73.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/off-road-vehicles/73-bf-injection/"
+      }
+    },
+    {
+      "source_name": "Tuff BMX",
+      "source": "https://www.leonidakit.com/en/vehicules/bmx.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "bmx",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "tuff-bmx",
+        "name": "Tuff BMX",
+        "model": "BMX",
+        "make": "Tuff",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/bicycles.html#four",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/bikes/tuff-bmx/"
+      }
+    },
+    {
+      "source_name": "'95 Bravado Bison 900",
+      "source": "https://www.leonidakit.com/en/vehicules/bravado-bison-900-95.html",
+      "previous_match": "unmatched",
+      "action": "new_base",
+      "vehicle_id": "bison-900-1995",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "95-bravado-bison-900",
+        "name": "'95 Bravado Bison 900",
+        "model": "Bison 900",
+        "make": "Bravado",
+        "year": "1995",
+        "page": "https://gta6gang.com/wiki/bravado-bison-900-95.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/95-bravado-bison-900/"
+      }
+    },
+    {
+      "source_name": "Bravado Gauntlet Hellfire",
+      "source": "https://www.leonidakit.com/en/vehicules/bravado-gauntlet-hellfire.html",
+      "previous_match": "ambiguous",
+      "action": "existing",
+      "vehicle_id": "gauntlet-hellfire",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "bravado-gauntlet-hellfire",
+        "name": "Bravado Gauntlet Hellfire",
+        "model": "Gauntlet Hellfire",
+        "make": "Bravado",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/gauntlet-hellfire.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/muscle-cars/bravado-gauntlet-hellfire/"
+      }
+    },
+    {
+      "source_name": "'84 Karin Rebel",
+      "source": "https://www.leonidakit.com/en/vehicules/bravado-rebel.html",
+      "previous_match": "year_unconfirmed",
+      "action": "existing",
+      "vehicle_id": "rebel",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "84-karin-rebel",
+        "name": "'84 Karin Rebel",
+        "model": "Rebel",
+        "make": "Karin",
+        "year": "1984",
+        "page": "https://gta6gang.com/wiki/karin-rebel-84.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/pickups/84-karin-rebel/"
+      }
+    },
+    {
+      "source_name": "Vapid Rumpo",
+      "source": "https://www.leonidakit.com/en/vehicules/bravado-rumpo.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "rumpo",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "vapid-rumpo",
+        "name": "Vapid Rumpo",
+        "model": "Rumpo",
+        "make": "Vapid",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/vans.html#list",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/vans/vapid-rumpo/"
+      }
+    },
+    {
+      "source_name": "'74 Bravado Youga",
+      "source": "https://www.leonidakit.com/en/vehicules/bravado-youga-classic.html",
+      "previous_match": "unmatched",
+      "action": "new_base",
+      "vehicle_id": "youga-1974",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "74-bravado-youga",
+        "name": "'74 Bravado Youga",
+        "model": "Youga",
+        "make": "Bravado",
+        "year": "1974",
+        "page": "https://gta6gang.com/wiki/youga-classic.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/vans/74-bravado-youga/"
+      }
+    },
+    {
+      "source_name": "Declasse Ambulance",
+      "source": "https://www.leonidakit.com/en/vehicules/brute-ambulance.html",
+      "previous_match": "unmatched",
+      "action": "unresolved",
+      "vehicle_id": null,
+      "reason": "legacy identity ambiguous or brand/variant conflict",
+      "cross_reference": {
+        "id": "declasse-ambulance",
+        "name": "Declasse Ambulance",
+        "model": "Ambulance",
+        "make": "Declasse",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/ambulance.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/service/emergency-vehicles/declasse-ambulance/"
+      }
+    },
+    {
+      "source_name": "Whiffler Bus",
+      "source": "https://www.leonidakit.com/en/vehicules/brute-bus.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "bus",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "whiffler-bus",
+        "name": "Whiffler Bus",
+        "model": "Bus",
+        "make": "Whiffler",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/trucks.html#list",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/service/transport-vehicles/whiffler-bus/"
+      }
+    },
+    {
+      "source_name": "Brute Ripley",
+      "source": "https://www.leonidakit.com/en/vehicules/brute-ripley.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "ripley",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "brute-ripley",
+        "name": "Brute Ripley",
+        "model": "Ripley",
+        "make": "Brute",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/vehicles.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/service/utility-vehicles/brute-ripley/"
+      }
+    },
+    {
+      "source_name": "'99 Interstate Stockade",
+      "source": "https://www.leonidakit.com/en/vehicules/brute-stockade.html",
+      "previous_match": "unmatched",
+      "action": "unresolved",
+      "vehicle_id": null,
+      "reason": "legacy identity ambiguous or brand/variant conflict",
+      "cross_reference": {
+        "id": "99-interstate-stockade",
+        "name": "'99 Interstate Stockade",
+        "model": "Stockade",
+        "make": "Interstate",
+        "year": "1999",
+        "page": "https://gta6gang.com/guides/gta6-armored-truck-robbery.html#truck",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/service/emergency-vehicles/99-interstate-stockade/"
+      }
+    },
+    {
+      "source_name": "Bottcher Buzzard",
+      "source": "https://www.leonidakit.com/en/vehicules/buckingham-buzzard.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "buzzard",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "bottcher-buzzard",
+        "name": "Bottcher Buzzard",
+        "model": "Buzzard",
+        "make": "Bottcher",
+        "year": "",
+        "page": "https://gta6gang.com/guides/gta6-military-base-fighter-jet-tank.html#army",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/service/military-vehicles/bottcher-buzzard/"
+      }
+    },
+    {
+      "source_name": "Buckingham Maverick",
+      "source": "https://www.leonidakit.com/en/vehicules/buckingham-maverick.html",
+      "previous_match": "unmatched",
+      "action": "new_base",
+      "vehicle_id": "maverick",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "buckingham-maverick",
+        "name": "Buckingham Maverick",
+        "model": "Maverick",
+        "make": "Buckingham",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/maverick.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/aircraft/buckingham-maverick/"
+      }
+    },
+    {
+      "source_name": "Lapwing Nimbus",
+      "source": "https://www.leonidakit.com/en/vehicules/buckingham-nimbus.html",
+      "previous_match": "unmatched",
+      "action": "unresolved",
+      "vehicle_id": null,
+      "reason": "no exact corroborating row",
+      "cross_reference": null
+    },
+    {
+      "source_name": "Buckingham Swift",
+      "source": "https://www.leonidakit.com/en/vehicules/buckingham-swift.html",
+      "previous_match": "unmatched",
+      "action": "existing",
+      "vehicle_id": "swift",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "buckingham-swift",
+        "name": "Buckingham Swift",
+        "model": "Swift",
+        "make": "Buckingham",
+        "year": "",
+        "page": "https://gta6gang.com/wiki/vehicles.html",
+        "source_url": "https://www.gtabase.com/gta-6/vehicles/"
+      }
+    },
+    {
+      "source_name": "'92 Willard Grouse",
+      "source": "https://www.leonidakit.com/en/vehicules/buick-skylark-6.html",
+      "previous_match": "unmatched",
+      "action": "new_base",
+      "vehicle_id": "grouse-1992",
+      "reason": "exact full source name corroborated; editorial decision with year/variant review",
+      "cross_reference": {
+        "id": "92-willard-grouse",
+        "name": "'92 Willard Grouse",
+        "model": "Grouse",
+        "make": "Willard",
+        "year": "1992",
+        "page": "https://gta6gang.com/wiki/willard-grouse-92.html",
+        "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/sedans/92-willard-grouse/"
+      }
+    }
+  ]
+}
