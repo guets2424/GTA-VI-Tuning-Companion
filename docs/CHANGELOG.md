@@ -28,3 +28,8 @@
 - Configurateur libre, prix partiels et budget, état par véhicule, comparaisons conditionnelles, relevés personnels et regroupement par atelier.
 - Mode guidé sur chaînes de mesures compatibles avec la version et la configuration installée, recherche bornée, sans promesse de meilleur build en jeu.
 - Pas de nouveaux prix/effets commerciaux ou images à droits établis. Garage de builds nommés étape 5 non réalisé. Aucun déploiement.
+
+## 0.5.0-alpha — 2026-12-31
+- 220 relevés Leonidakit avec permission de reprise des chiffres et attribution : 214 prix, 92 deltas partiels, 191 liens de modèle, 148 liens atelier, 100 références sélectionnables comme devis unique (pas de combinaison).
+- Mon Garage : builds nommés, duplication, renommage, réouverture, comparaison, feuille de route et cases d'achat persistantes. Sauvegarde JSON, import fusion sans écrasement, CSV des relevés personnels.
+- Découpage des routes et des deux grands jeux de données ; service worker précache l'ensemble. Aucun déploiement.

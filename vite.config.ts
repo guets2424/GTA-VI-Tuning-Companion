@@ -26,5 +26,5 @@ export default defineConfig({
     },
   })],
   server: { host: '0.0.0.0', port: 5173 },
-  build: { target: 'es2022', sourcemap: false },
+  build: { target: 'es2022', sourcemap: false, rolldownOptions: {output: {codeSplitting: {groups: [{name:'vehicles-data',test:/src\/data\/vehicles\.json$/},{name:'market-data',test:/src\/data\/market_references\.json$/}]}}} },
 });

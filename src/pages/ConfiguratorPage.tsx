@@ -5,12 +5,13 @@ import PriceTag from '../components/ui/PriceTag';
 import TechnicalSearch from '../components/ui/TechnicalSearch';
 import {STAT_KEYS} from '../constants';
 import {STAT_LABELS} from '../utils/catalogue';
-import {availableObservations,calculateBuild,CATEGORIES,defaultDraft,optimize,unknownStats, catalogueObservations} from '../utils/tuning';
+import {availableObservations,calculateBuild,CATEGORIES,defaultDraft,optimize,unknownStats} from '../utils/tuning';
 import type {Vehicle,TuningState,TuningDraft,TuningObservation,PartCategory,BuildObjective} from '../types';
 const field='min-h-11 w-full rounded-xl border border-app-border bg-app-surface px-3 py-2';
 const panel='rounded-2xl border border-app-border bg-app-surface p-4';
 const action='min-h-11 rounded-xl border border-app-border px-3 py-2 font-semibold';
-const published=catalogueObservations(datasets.parts.items,datasets.offers.items,datasets.effects.items);
+import {publishedObservations as published} from '../utils/market';
+import MarketReferences from '../components/ui/MarketReferences';
 const shopName=(id:string)=>datasets.shops.items.find(s=>s.id===id)?.name??'Atelier inconnu';
 
 function ObservationForm({vehicle,draft,selected,onAdd}:{vehicle:Vehicle;draft:TuningDraft;selected:TuningObservation[];onAdd:(o:TuningObservation)=>void}){
@@ -43,8 +44,9 @@ function ObservationForm({vehicle,draft,selected,onAdd}:{vehicle:Vehicle;draft:T
  </form>
 }
 
-export default function ConfiguratorPage({selected:vehicle,onBrowse,state,onChange,error}:{selected:Vehicle|undefined;onBrowse:()=>void;state:TuningState;onChange:(fn:(s:TuningState)=>TuningState)=>void;error:string|null}){
+export default function ConfiguratorPage({selected:vehicle,onBrowse,state,onChange,error,onSave}:{selected:Vehicle|undefined;onBrowse:()=>void;state:TuningState;onChange:(fn:(s:TuningState)=>TuningState)=>void;error:string|null;onSave:(name:string,vehicleId:string,draft:TuningDraft,observations:TuningObservation[])=>void}){
  const [message,setMessage]=useState('');
+ const [buildName,setBuildName]=useState('');
  if(!vehicle)return <section className="space-y-4"><h2 className="text-2xl font-bold">Atelier</h2><div className={panel}><p>Sélectionnez un véhicule dans le catalogue.</p><button className={action+' mt-3 bg-accent text-app-bg'} onClick={onBrowse}>Choisir un véhicule</button></div></section>;
  const draft=state.drafts[vehicle.id]??defaultDraft();
  const update=(patch:Partial<TuningDraft>)=>{setMessage('');onChange(s=>({...s,drafts:{...s.drafts,[vehicle.id]:{...(s.drafts[vehicle.id]??defaultDraft()),...patch}}}));};
@@ -57,9 +59,11 @@ export default function ConfiguratorPage({selected:vehicle,onBrowse,state,onChan
  const total=stale?null:result.total;
  const preset=datasets.presets.items.find(p=>p.objective===draft.objective)!;
  const personal=selected.some(o=>o.source==='personal');
+ const community=selected.some(o=>o.source==='community');
  function toggle(o:TuningObservation){
   if(draft.selected.includes(o.id))update({selected:draft.selected.filter(id=>id!==o.id)});
-  else update({selected:[...selected.filter(x=>x.category!==o.category&&x.partId!==o.partId).map(x=>x.id),o.id]});
+  else if(o.source==='community'||o.category==='kit')update({selected:[o.id]});
+  else update({selected:[...selected.filter(x=>x.source!=='community'&&x.category!=='kit'&&x.category!==o.category&&x.partId!==o.partId).map(x=>x.id),o.id]});
  }
  return <section className="space-y-4">
   <h2 className="text-2xl font-bold">Atelier</h2>
@@ -68,6 +72,7 @@ export default function ConfiguratorPage({selected:vehicle,onBrowse,state,onChan
    <div className="flex items-start justify-between gap-2"><h3 className="min-w-0 break-words font-bold">{vehicle.name}</h3><button className="shrink-0 rounded-lg border border-app-border px-2 py-2 text-xs" onClick={onBrowse}>Changer</button></div>
    <div className="mt-2 grid grid-cols-2 gap-x-3 gap-y-1">{STAT_KEYS.map(k=><StatBar key={k} label={STAT_LABELS[k]} base={vehicle.base_stats[k]} modified={selected.length||stale?(stale?null:result.modified[k]):undefined}/>)}</div>
    <div className="mt-3 grid grid-cols-3 gap-1 text-xs"><div>Enregistrement<br className=""/><PriceTag value={result.purchase}/></div><div>Prépa<br className=""/><PriceTag value={subtotal}/></div><div>Total<br className=""/><PriceTag value={total}/></div></div>
+   {community&&<p className="mt-2 text-xs text-accent">Prix communautaire observé, non garanti. Un seul relevé à la fois.</p>}
    {personal&&<p className="mt-2 text-xs text-accent">Calcul à partir de relevés personnels, non vérifiés.</p>}
    {(stale||!result.chainValid)&&<p className="mt-2 text-xs text-app-muted">Gains inconnus : configuration ou version de mesure non compatible.</p>}
   </div>
@@ -79,13 +84,19 @@ export default function ConfiguratorPage({selected:vehicle,onBrowse,state,onChan
    {draft.budget!==null&&<p className="text-sm">{total===null?'Budget non vérifiable':total>draft.budget?'Budget dépassé : '+(total-draft.budget)+' GTA$':'Budget restant : '+(draft.budget-total)+' GTA$'}</p>}
   </div>
   {draft.mode==='guided'&&<div className={panel+' space-y-3'}><label className="block">Objectif<select className={field} value={draft.objective} onChange={e=>update({objective:e.target.value as BuildObjective})}>{datasets.presets.items.map(p=><option value={p.objective} key={p.id}>{p.name}</option>)}</select></label><p className="text-sm text-app-muted">{preset.description} Les pondérations sont des choix de conception, pas une mesure officielle de l’aptitude au drift ou à la course.</p><button className={action+' bg-accent text-app-bg'} onClick={()=>{const r=optimize(vehicle,all,preset,draft);if(r.selected.length)update({selected:r.selected});setMessage(r.reason);}}>Chercher une combinaison documentée</button>{message&&<p role="status" className="text-sm">{message}</p>}</div>}
-  <div className={panel+' space-y-3'}><h3 className="font-bold">Pièces compatibles documentées</h3><p className="text-sm text-app-muted">{offers.filter(o=>o.source==='verified').length} offres vérifiées · {offers.filter(o=>o.source==='personal').length} relevés personnels pour cette version.</p>
+  <div className={panel+' space-y-3'}><h3 className="font-bold">Pièces compatibles documentées</h3><p className="text-sm text-app-muted">{offers.filter(o=>o.source==='verified').length} offres vérifiées · {offers.filter(o=>o.source==='community').length} prix communautaires · {offers.filter(o=>o.source==='personal').length} relevés personnels pour cette version.</p>
    {!offers.length&&<p className="text-sm">Aucune offre exploitable pour ce modèle et cette version. Les références techniques ne suffisent pas à établir une compatibilité.</p>}
-   {Object.entries(CATEGORIES).map(([category,label])=>{const group=offers.filter(o=>o.category===category);return group.length>0&&<div key={category}><h4 className="mb-1 text-sm font-bold">{label}</h4>{group.map(o=><div key={o.id} className="mb-2 rounded-xl border border-app-border p-3"><button className="flex w-full items-start justify-between gap-2 text-left" aria-pressed={draft.selected.includes(o.id)} onClick={()=>toggle(o)}><span className="min-w-0 break-words"><span className="font-semibold">{o.name}</span><span className="block text-sm text-app-muted">{shopName(o.shopId)} · {o.source==='personal'?'Personnel':'Vérifié'}</span><span className="block text-xs text-app-muted">{o.context===null?'Contexte inconnu':o.context.length?'Après '+o.context.length+' pièce(s)':'Origine'}</span></span><span className="shrink-0 text-right"><PriceTag value={o.price}/><span className="block text-sm">{draft.selected.includes(o.id)?'✓ Retirer':'Ajouter'}</span></span></button><details className="mt-2 text-xs text-app-muted"><summary>Preuve et gains</summary><p className="break-words">{o.note}</p><p>{STAT_KEYS.map(k=>STAT_LABELS[k]+': '+(o.deltas[k]??'inconnu')).join(' · ')}</p></details>{o.source==='personal'&&<button className="mt-2 min-h-10 text-sm text-negative" onClick={()=>{onChange(s=>({...s,observations:s.observations.filter(x=>x.id!==o.id),drafts:{...s.drafts,[vehicle.id]:{...draft,selected:draft.selected.filter(id=>id!==o.id)}}}));}}>Supprimer le relevé</button>}</div>)}</div>})}
+   {Object.entries(CATEGORIES).map(([category,label])=>{const group=offers.filter(o=>o.category===category);return group.length>0&&<div key={category}><h4 className="mb-1 text-sm font-bold">{label}</h4>{group.map(o=><div key={o.id} className="mb-2 rounded-xl border border-app-border p-3"><button className="flex w-full items-start justify-between gap-2 text-left" aria-pressed={draft.selected.includes(o.id)} onClick={()=>toggle(o)}><span className="min-w-0 break-words"><span className="font-semibold">{o.name}</span><span className="block text-sm text-app-muted">{shopName(o.shopId)} · {o.source==='personal'?'Personnel':o.source==='community'?'Communautaire':'Vérifié'}</span><span className="block text-xs text-app-muted">{o.context===null?'Contexte inconnu':o.context.length?'Après '+o.context.length+' pièce(s)':'Origine'}</span></span><span className="shrink-0 text-right"><PriceTag value={o.price}/><span className="block text-sm">{draft.selected.includes(o.id)?'✓ Retirer':'Ajouter'}</span></span></button><details className="mt-2 text-xs text-app-muted"><summary>Preuve et gains</summary><p className="break-words">{o.note}</p><p>{STAT_KEYS.map(k=>STAT_LABELS[k]+': '+(o.deltas[k]??'inconnu')).join(' · ')}</p></details>{o.source==='personal'&&<button className="mt-2 min-h-10 text-sm text-negative" onClick={()=>{onChange(s=>({...s,observations:s.observations.filter(x=>x.id!==o.id),drafts:{...s.drafts,[vehicle.id]:{...draft,selected:draft.selected.filter(id=>id!==o.id)}}}));}}>Supprimer le relevé</button>}</div>)}</div>})}
    {selected.length>0&&<button className={action} onClick={()=>update({selected:[]})}>Réinitialiser la préparation</button>}
   </div>
   {selected.length>0&&<div className={panel}><h3 className="mb-2 font-bold">Ateliers à visiter</h3>{[...new Set(selected.map(o=>o.shopId))].map(id=><div key={id} className="border-t border-app-border py-2"><p className="font-semibold">{shopName(id)}</p>{selected.filter(o=>o.shopId===id).map(o=><p key={o.id} className="flex justify-between gap-2 text-sm"><span>{o.name}</span><PriceTag value={o.price}/></p>)}</div>)}<p className="text-xs text-app-muted">Regroupement par atelier, pas un itinéraire ni un ordre de montage garanti.</p></div>}
   <details className={panel}><summary className="cursor-pointer font-bold">Ajouter un relevé personnel</summary><div className="mt-3"><ObservationForm key={vehicle.id+draft.version} vehicle={vehicle} draft={draft} selected={selected} onAdd={o=>onChange(s=>({...s,observations:[...s.observations,o]}))}/></div></details>
+  <MarketReferences vehicleId={vehicle.id} onQuote={o=>{update({mode:'free',version:'',selected:[o.id]});}}/>
+  <form className={panel+' space-y-2'} onSubmit={e=>{e.preventDefault();if(!stale&&buildName.trim()){try{onSave(buildName.trim(),vehicle.id,draft,selected);setBuildName('');setMessage('Build sauvegardé dans Mon Garage.');}catch(e){setMessage('Sauvegarde refusée : '+(e instanceof Error?e.message:'build invalide'));}}}}>
+   <label className="block text-sm">Nom du build<input className={field} value={buildName} maxLength={100} required onChange={e=>setBuildName(e.target.value)} placeholder="Ma préparation"/></label>
+   <button className={action+' bg-accent text-app-bg'} type="submit" disabled={stale||result.invalid}>Sauvegarder dans Mon Garage</button>
+   {(message==='Build sauvegardé dans Mon Garage.'||message.startsWith('Sauvegarde refusée'))&&<p role="status">{message}</p>}
+  </form>
   <TechnicalSearch/>
  </section>;
 }

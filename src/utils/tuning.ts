@@ -1,6 +1,6 @@
 import {STAT_KEYS} from '../constants';
 import type {BuildPreset, PartCategory, TuningDraft, TuningObservation, TuningState, Vehicle, StatKey, Part, ShopOffer, PerformanceEffect} from '../types';
-export const CATEGORIES: Record<PartCategory,string> = {engine:'Moteur',turbo:'Turbo',transmission:'Transmission',brakes:'Freins',suspension:'Suspension',tires:'Pneus',differential:'Différentiel',armor:'Blindage',weight_reduction:'Allègement',aerodynamics:'Aérodynamique',exhaust:'Échappement',cosmetic:'Esthétique'};
+export const CATEGORIES: Record<PartCategory,string> = {kit:'Kit complet',boost:'Boost',intake:'Admission',engine:'Moteur',turbo:'Turbo',transmission:'Transmission',brakes:'Freins',suspension:'Suspension',tires:'Pneus',differential:'Différentiel',armor:'Blindage',weight_reduction:'Allègement',aerodynamics:'Aérodynamique',exhaust:'Échappement',cosmetic:'Esthétique'};
 export const EMPTY_TUNING: TuningState = {schemaVersion:1,observations:[],drafts:{}};
 export const defaultDraft = (): TuningDraft => ({selected:[],mode:'free',objective:'race',owned:false,budget:null,version:''});
 export const unknownStats = ():Record<StatKey,number|null> => ({speed:null,acceleration:null,handling:null,offroad:null,strength:null});
@@ -14,7 +14,7 @@ export function isObservation(x:unknown):x is TuningObservation {
  return ['id','partId','vehicleId','shopId','name','note'].every(k=>typeof x[k]==='string'&&Boolean(x[k])) &&
   typeof x.category==='string'&&Object.hasOwn(CATEGORIES,x.category)&&money(x.price)&&
   (x.context===null||stringArray(x.context))&&textOrNull(x.gameVersion)&&textOrNull(x.date)&&
-  (x.source==='personal'||x.source==='verified')&&STAT_KEYS.every(k=>d[k]===null||(typeof d[k]==='number'&&Number.isFinite(d[k])&&Math.abs(d[k])<=10));
+  (x.source==='personal'||x.source==='verified'||x.source==='community')&&STAT_KEYS.every(k=>d[k]===null||(typeof d[k]==='number'&&Number.isFinite(d[k])&&Math.abs(d[k])<=10));
 }
 export function isTuningState(x:unknown):x is TuningState {
  if(!record(x)||x.schemaVersion!==1||!Array.isArray(x.observations)||!record(x.drafts))return false;
@@ -38,14 +38,15 @@ export function availableObservations(all:TuningObservation[],vehicleId:string,v
 export function calculateBuild(vehicle:Vehicle,selected:TuningObservation[],owned:boolean,version:string){
  const mismatched=selected.some(o=>o.vehicleId!==vehicle.id||o.gameVersion!==(version.trim()||null));
  const duplicate=new Set(selected.map(o=>o.category)).size!==selected.length||new Set(selected.map(o=>o.partId)).size!==selected.length;
- const invalid=mismatched||duplicate;
+ const incompatible=selected.length>1&&selected.some(o=>o.source==='community'||o.category==='kit');
+ const invalid=mismatched||duplicate||incompatible;
  const preparation=invalid||selected.some(o=>o.price===null)?null:selected.reduce((n,o)=>n+(o.price??0),0);
  const purchase=owned?0:vehicle.register_price;
  const total=preparation===null||purchase===null?null:preparation+purchase;
  let modified={...vehicle.base_stats};const installed:string[]=[];
  let chainValid=!invalid;
  for(const o of selected){
-  if(o.context===null||!sameSet(o.context,installed)||!o.gameVersion){chainValid=false;break;}
+  if(o.source==='community'||o.context===null||!sameSet(o.context,installed)||!o.gameVersion){chainValid=false;break;}
   for(const k of STAT_KEYS){
    const b=modified[k],d=o.deltas[k],n=b===null||d===null?null:b+d;
    modified[k]=n===null||n< -1e-8||n>10+1e-8?null:Math.round(Math.max(0,Math.min(10,n))*1000)/1000;

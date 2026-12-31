@@ -5,7 +5,7 @@ export type StatModifiers = Partial<VehicleStats>;
 export type VehicleClass = 'super' | 'sports' | 'sports_classic' | 'muscle' | 'coupe' | 'sedan' | 'compact' | 'suv' | 'offroad' | 'motorcycle' | 'van' | 'utility' | 'commercial' | 'industrial' | 'emergency' | 'special';
 export type Drivetrain = 'FWD' | 'RWD' | 'AWD' | '4WD' | 'OTHER';
 export type ShopSpecialty = string;
-export type PartCategory = 'engine' | 'turbo' | 'transmission' | 'brakes' | 'suspension' | 'tires' | 'differential' | 'armor' | 'weight_reduction' | 'aerodynamics' | 'exhaust' | 'cosmetic';
+export type PartCategory = 'kit' | 'boost' | 'intake' | 'engine' | 'turbo' | 'transmission' | 'brakes' | 'suspension' | 'tires' | 'differential' | 'armor' | 'weight_reduction' | 'aerodynamics' | 'exhaust' | 'cosmetic';
 export type BuildObjective = 'race' | 'drift' | 'offroad' | 'drag' | 'armored';
 export type BuildMode = 'free' | 'guided';
 export type DataStatus = 'verified' | 'estimated' | 'unverified' | 'demo';
@@ -55,7 +55,17 @@ export interface PerformanceEffect { id: ID; part_id: ID; vehicle_id: ID; instal
 export interface TuningObservation {
  id: ID; partId: ID; vehicleId: ID; shopId: ID; name: string; category: PartCategory;
  price: number|null; deltas: Record<StatKey,number|null>; context: ID[]|null;
- gameVersion: string|null; date: string|null; note: string; source: 'verified'|'personal';
+ gameVersion: string|null; date: string|null; note: string; source: 'verified'|'personal'|'community';
 }
 export interface TuningDraft { selected: ID[]; mode: BuildMode; objective: BuildObjective; owned: boolean; budget: number|null; version: string }
 export interface TuningState { schemaVersion: 1; observations: TuningObservation[]; drafts: Record<ID,TuningDraft> }
+
+export interface MarketReference {
+ id: ID; name: string; category: PartCategory|null; section: string; vehicle_name: string|null;
+ vehicle_id: ID|null; vehicle_match: string; shop_name: string|null; shop_id: ID|null;
+ observed_price: number|null; base_price: number|null; deltas: Record<StatKey,number|null>;
+ exclusive: true|null; game_version: null; installed_part_ids: null; date_observed: null;
+ confidence: 'community'; needs_review: true; image_url: null; source: string;
+}
+export interface SavedBuild { id: ID; name: string; vehicleId: ID; draft: TuningDraft; observations: TuningObservation[]; completed: ID[]; createdAt: string }
+export interface SavedGarage { schemaVersion: 1; builds: SavedBuild[] }

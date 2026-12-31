@@ -1,0 +1,21 @@
+import {describe,it,expect} from 'vitest';
+import {datasets} from '../src/data';
+import {defaultDraft,unknownStats,calculateBuild,optimize} from '../src/utils/tuning';
+import {marketObservations} from '../src/utils/market';
+import {newBuild,isSavedGarage,roadmap,restoreBuild,makeBackup,parseBackup,mergeBackup,exportObservationsCsv,importObservationsCsv,EMPTY_SAVED_GARAGE,mergeUnique} from '../src/utils/garage';
+import type {TuningObservation,TuningState} from '../src/types';
+const v=datasets.vehicles[0],s=datasets.shops.items[0];
+const o:TuningObservation={id:'local:test',partId:'local-part:test',vehicleId:v.id,shopId:s.id,name:'Test, "note"',category:'engine',price:120,deltas:unknownStats(),context:[],gameVersion:'test',date:'2026-12-31',note:'=test\nligne',source:'personal'};
+const o2:TuningObservation={...o,id:'local:test2',partId:'local-part:test2',category:'brakes',price:null};
+const state:TuningState={schemaVersion:1,observations:[o,o2],drafts:{}};
+const draft={...defaultDraft(),version:'test',selected:[o.id,o2.id]};
+const build=newBuild('Test',v.id,draft,[o,o2],'build-1','2026-12-31');
+describe('Garage v0.5',()=>{
+ it('stores snapshots and restores intact drafts',()=>{expect(isSavedGarage({schemaVersion:1,builds:[build]})).toBe(true);expect(restoreBuild({...state,observations:[]},build).observations).toEqual([o,o2]);expect(restoreBuild(state,build).drafts[v.id]).toEqual(draft);});
+ it('groups shop, retains unknown prices and tracks checkout',()=>{const r=roadmap({...build,completed:[o.id]});expect(r).toHaveLength(1);expect(r[0].subtotal).toBeNull();expect(r[0].done).toBe(false);expect(roadmap({...build,completed:[o.id,o2.id]})[0].done).toBe(true);});
+ it('rejects invalid snapshots and fake community records',()=>{expect(isSavedGarage({schemaVersion:1,builds:[{...build,completed:['bad']}]})).toBe(false);expect(isSavedGarage({schemaVersion:1,builds:[{...build,observations:[{...o,source:'verified'},o2]}]})).toBe(false);});
+ it('roundtrips backup without overwrites',()=>{const backup=parseBackup(JSON.stringify(makeBackup({schemaVersion:1,builds:[build]},state)));const merged=mergeBackup(EMPTY_SAVED_GARAGE,{...state,observations:[]},backup);expect(merged.garage.builds).toEqual([build]);expect(merged.state.observations).toEqual([o,o2]);expect(()=>mergeUnique([o],[{...o,price:42}])).toThrow();expect(() => parseBackup('{"schemaVersion":1}')).toThrow();});
+ it('CSV roundtrips quotes, newlines and nulls without spreadsheet formula execution',()=>{const csv=exportObservationsCsv([o,o2]);expect(importObservationsCsv(csv)).toEqual([o,o2]);expect(()=>importObservationsCsv('fake,header\n1,2')).toThrow();expect(()=>importObservationsCsv(csv+'bad')).toThrow();});
+ it('has exact sourced market counts and no commercial claims from technical data',()=>{expect(datasets.market.items).toHaveLength(220);expect(datasets.market.items.filter(r=>r.observed_price!==null)).toHaveLength(214);expect(datasets.market.items.filter(r=>Object.values(r.deltas).some(x=>x!==null))).toHaveLength(92);expect(marketObservations).toHaveLength(100);expect(datasets.market.items.every(r=>r.needs_review&&r.game_version===null&&r.installed_part_ids===null&&r.image_url===null)).toBe(true);});
+ it('community quotes calculate only the recorded price, not gains or combinations',()=>{const quote=marketObservations[0],vehicle=datasets.vehicles.find(v=>v.id===quote.vehicleId)!;const result=calculateBuild(vehicle,[quote],true,'');expect(result.total).toBe(quote.price);expect(result.modified).toEqual(unknownStats());expect(calculateBuild(vehicle,[quote,{...quote,id:'second',category:'armor'}],true,'').invalid).toBe(true);expect(optimize(vehicle,[quote],datasets.presets.items[0],{...defaultDraft(),version:'test'}).selected).toEqual([]);});
+});

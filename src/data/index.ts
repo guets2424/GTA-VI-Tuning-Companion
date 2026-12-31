@@ -4,8 +4,9 @@ import parts from './parts.json';
 import presets from './build_presets.json';
 import offers from './offers.json';
 import effects from './performance_effects.json';
+import market from './market_references.json';
 import technical from './technical_parts.json';
-import type { Dataset, Vehicle, ModShop, Part, BuildPreset, ShopOffer, PerformanceEffect, TechnicalPart } from '../types';
+import type { Dataset, Vehicle, ModShop, Part, BuildPreset, ShopOffer, PerformanceEffect, TechnicalPart, MarketReference } from '../types';
 // JSON literals use inferred string types; runtime validation is covered by dataset integrity tests.
 export const datasets = {
  vehicles: vehicles as Vehicle[],
@@ -14,5 +15,6 @@ export const datasets = {
  presets: presets as Dataset<BuildPreset>,
  offers: offers as Dataset<ShopOffer>,
  effects: effects as Dataset<PerformanceEffect>,
+ market: market as Dataset<MarketReference>,
  technical: technical as Dataset<TechnicalPart>,
 };

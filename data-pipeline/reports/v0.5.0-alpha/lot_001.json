@@ -1,0 +1,16 @@
+{
+  "rows": 220,
+  "distinct": 220,
+  "prices": 214,
+  "vehicle_links": 191,
+  "shop_links": 148,
+  "effects": 92,
+  "selectable": 100,
+  "vehicles": 29,
+  "unmatched_vehicles": [
+    "Bravado Gauntlet Hellfire",
+    "Bravado ’95 Bison 900",
+    "Canis ’82 Crawler",
+    "Declasse ’72 Tulip"
+  ]
+}
