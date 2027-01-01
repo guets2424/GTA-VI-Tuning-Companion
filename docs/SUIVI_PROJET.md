@@ -94,3 +94,9 @@ Branche data/vehicles-catalog ; pas de publication, ni fusion dans main.
 - Moteur : contexte dans l'ordre exact, exclusions prudentes des boosts et kits Standout de l'automatisation, recommandations partielles non cumulables, feuille de route avec ordre enregistré et avertissements.
 - Aucune nouvelle offre complète vérifiée ou image. Prix/compatibilités manquants restent inconnus. Ni fusion main ni déploiement.
 - Tests : TypeScript/Vite, ESLint, 44/44 Vitest, 14/14 Python ; smoke Chromium 158 (393 px, contrôles 320/1280 px, édition persistante, matrice, garage/import/export, service worker et rechargement hors connexion, sans erreur JavaScript). 49 ressources précachées (~2,1 MiB). Safari/iPhone réel non testé. Chromium système incomplet, remplacement local par binaire headless (hors dépendances du projet).
+
+## Préparation v0.10.0-alpha — 2 janvier 2027
+- [Audit YouTube FR/EN](../data-pipeline/reports/v0.10.0-alpha/AUDIT_YOUTUBE.md) : 24 références distinctes, dont deux transcriptions consultées (SNIR et Killmoon), des chapitres vérifiés dans les descriptions et deux pistes de directs/replays. Aucun menu visuel contrôlé (lecteurs bloqués au chargement), aucun prix de pièce importé.
+- Parcours Comet S2 Capri Classic → One-Eyed Willie's → Euroform recoupé au niveau chapitres/narration ; assertions Sultan mises en attente. Quatre tarifs d'enregistrement DCA concordants et divergence Emerus 59900/29900 signalée ; aucune substitution.
+- Droits : aucune licence individuelle confirmée, pas de téléchargement/reproduction de vidéos, captures ou transcriptions. Pipeline futur : observation datée et contextualisée, distinction prix/effets/preview, contrôle droits et revue humaine, lots de 60 véhicules max.
+- Documentation uniquement ; le code, la version applicative v0.9.0-alpha et les données de production restent inchangés. Aucun déploiement, aucune fusion main. Inventaire contrôlé : 24 identifiants distincts et format de liens valides.
