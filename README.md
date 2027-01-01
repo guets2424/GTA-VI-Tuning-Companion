@@ -1,4 +1,4 @@
-# GTA VI Tuning Companion — v0.8.0-alpha
+# GTA VI Tuning Companion — v0.9.0-alpha
 
 PWA indépendante mobile-first, React/Vite/TypeScript/Tailwind, sans backend. Catalogue 594 fiches véhicules, 14 ateliers, configurateur libre/guidé et index technique consultable hors ligne. Version alpha non déployée.
 
@@ -49,3 +49,6 @@ Les offres commerciales et effets vérifiés restent vides : aucune donnée de d
 
 ### v0.8 : comparatif et essais documentés
 Dans Véhicules → Comparatif / META, jusqu'à trois modèles et trois jeux de mesures indépendants (catalogue croisé, Leonida Racing origine, Leonida Racing entièrement préparé). Les scores sont pondérés par objectif, sans imputation des statistiques inconnues. Dans Atelier → Essais en jeu, consulter les mesures, prix, gains partiels, contextes et comparaisons kit/pièces. Aucun prix ou gain de cette étude n'est automatiquement injecté dans un build.
+
+### v0.9 : compatibilités et édition
+L'édition est réglable dans Ateliers et Configurateur, et mémorisée sur l'appareil. La matrice permet de filtrer les observations par véhicule, atelier, type et exclusivité signalée. Les 17 pistes d'atelier ne sont pas des offres garanties. Les mesures de kit de roues (valeurs absolues), les avertissements concernant l'ordre de montage et la préservation des pièces rares restent distincts des calculs. Voir [audit du guide](data-pipeline/reports/v0.9.0-alpha/AUDIT_GUIDE.md).

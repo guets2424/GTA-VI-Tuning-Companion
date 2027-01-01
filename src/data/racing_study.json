@@ -2048,7 +2048,7 @@
       "id": "lr-study-082",
       "vehicle_id": "sultan",
       "name": "Drift Setup",
-      "category": "tires",
+      "category": "suspension",
       "context": "Disponibilité observée dans le contexte de l’essai",
       "price": null,
       "deltas": {
@@ -2075,7 +2075,7 @@
       "id": "lr-study-083",
       "vehicle_id": "blista-1985",
       "name": "Drift Setup",
-      "category": "tires",
+      "category": "suspension",
       "context": "Disponibilité observée dans le contexte de l’essai",
       "price": null,
       "deltas": {
@@ -2100,7 +2100,7 @@
       "id": "lr-study-084",
       "vehicle_id": "penumbra",
       "name": "Drift Setup",
-      "category": "tires",
+      "category": "suspension",
       "context": "Disponibilité observée dans le contexte de l’essai",
       "price": null,
       "deltas": {

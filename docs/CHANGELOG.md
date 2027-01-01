@@ -54,3 +54,10 @@
 - 84 observations de tuning, 4 comparaisons kit/pièces, 11 mesures entièrement préparées ; données communautaires séparées des offres sélectionnables.
 - Comparateur de 3 modèles, classement indicatif par objectif et source de mesure, exclusion des doublons potentiels.
 - Aucun déploiement, aucune image réutilisée, aucun changement des clés de sauvegarde.
+
+## 0.9.0-alpha — 2027-01-01
+- Audit du guide ohmegamega ; pas de redistribution de son contenu organisé, corroboration par sources indépendantes.
+- Matrice de 304 observations, filtre édition, atelier, type d'équipement, exclusivités déclarées, 17 pistes sur 14 ateliers.
+- 12 mesures de kit de roues ; risque de perte de pièce sur la variante cachée Deep Pockets ; ordre de contexte strict.
+- Deux ateliers Ultimate confirmés, Vice Vinyl controversé ; aucun accès certain déduit d'une absence de mention.
+- Boost et kit Standout exclus de l'optimisation automatique ; anciennes sauvegardes préservées.

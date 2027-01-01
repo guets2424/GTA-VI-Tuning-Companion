@@ -31,7 +31,7 @@ export function catalogueObservations(parts:Part[],offers:ShopOffer[],effects:Pe
   return variants.map(e=>({id:o.id+(e?':'+e.id:''),partId:p.id,vehicleId:o.vehicle_id,shopId:o.shop_id,name:p.name,category:p.category,price:o.observed_price??o.base_price,deltas:e?.deltas??unknownStats(),context:e?.installed_part_ids??null,gameVersion:o.game_version,date:o.date_observed,note:[...new Set([...o.sources,...(e?.sources??[])])].join(' · '),source:'verified' as const}));
  }).filter(isObservation);
 }
-const sameSet=(a:string[],b:string[])=>a.length===b.length&&a.every(k=>b.includes(k));
+const sameSet=(a:string[],b:string[])=>a.length===b.length&&a.every((k,i)=>k===b[i]);
 export function availableObservations(all:TuningObservation[],vehicleId:string,version:string){
  return all.filter(o=>o.vehicleId===vehicleId&&o.gameVersion=== (version.trim()||null));
 }
@@ -62,7 +62,7 @@ export function optimize(vehicle:Vehicle,observations:TuningObservation[],preset
  const relevant=STAT_KEYS.filter(k=>preset.statWeights[k]>0);
  if(!draft.version.trim())return {selected:[],limited:false,reason:'Renseignez la version du jeu pour comparer des relevés homogènes.'};
  if(relevant.some(k=>vehicle.base_stats[k]===null))return {selected:[],limited:false,reason:'Statistiques de base insuffisantes pour cet objectif.'};
- const candidates=availableObservations(observations,vehicle.id,draft.version).filter(o=>o.context!==null&&o.price!==null&&!preset.excludedCategories.includes(o.category));
+ const candidates=availableObservations(observations,vehicle.id,draft.version).filter(o=>o.context!==null&&o.price!==null&&!preset.excludedCategories.includes(o.category)&&!(vehicle.is_standout&&o.category==='kit')&&o.category!=='boost');
  const baseScore=relevant.reduce((s,k)=>s+(vehicle.base_stats[k]??0)*preset.statWeights[k],0);
  let best:TuningObservation[]=[];let bestScore=baseScore;let bestPrice=Infinity;let examined=0;let limited=false;
  function visit(path:TuningObservation[]){

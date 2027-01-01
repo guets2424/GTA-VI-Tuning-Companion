@@ -1,0 +1,356 @@
+{
+  "checked_at": "2027-01-01",
+  "guide_url": "https://docs.google.com/document/d/e/2PACX-1vSIP7JiGa7PwxJDDvchYQ4zatIcM-Q2z6uP0IXVDn9Vb73L6fmEUOkcz0VCqlL_KvSpenp5w9-fkVzt/pub",
+  "source_shop": "https://leonidaracing.com/guide/mod-shops/",
+  "source_study": "https://leonidaracing.com/labs/tuning-study/",
+  "source_variant": "https://leonidaracing.com/labs/deep-pockets-coquette/",
+  "source_edition": "https://www.rockstargames.com/VI/add-ons",
+  "motorcycle_only": [
+    "two-wheel-fury-motorsports",
+    "dirt-merchants",
+    "ledford-motorcycle-workshop"
+  ],
+  "ultimate_confirmed": [
+    "rideout-customs",
+    "one-eyed-willies-auto-shop"
+  ],
+  "edition_disputed": [
+    "vice-vinyl"
+  ],
+  "wheel_measurements": [
+    {
+      "vehicle_id": "carbonizzare",
+      "kit": "Track Racing Setup",
+      "offroad_after": 1.8,
+      "context": "Avec aileron et échappement déjà installés.",
+      "tire_fitted": "Rimbalzo (course)",
+      "game_version": null,
+      "shop_id": null,
+      "price": null,
+      "needs_review": true
+    },
+    {
+      "vehicle_id": "thrax",
+      "kit": "Track Racing Setup",
+      "offroad_after": 2.0,
+      "context": "Origine",
+      "tire_fitted": "Rimbalzo (course)",
+      "game_version": null,
+      "shop_id": null,
+      "price": null,
+      "needs_review": true
+    },
+    {
+      "vehicle_id": "emerus",
+      "kit": "Track Racing Setup",
+      "offroad_after": 1.8,
+      "context": "Origine",
+      "tire_fitted": null,
+      "game_version": null,
+      "shop_id": null,
+      "price": null,
+      "needs_review": true
+    },
+    {
+      "vehicle_id": "blista-1985",
+      "kit": "Dropped Stance",
+      "offroad_after": 2.8,
+      "context": "Origine",
+      "tire_fitted": null,
+      "game_version": null,
+      "shop_id": null,
+      "price": null,
+      "needs_review": true
+    },
+    {
+      "vehicle_id": "thrax",
+      "kit": "Dropped Stance",
+      "offroad_after": 2.9,
+      "context": "Origine",
+      "tire_fitted": null,
+      "game_version": null,
+      "shop_id": null,
+      "price": null,
+      "needs_review": true
+    },
+    {
+      "vehicle_id": "emerus",
+      "kit": "Dropped Stance",
+      "offroad_after": 2.8,
+      "context": "Origine",
+      "tire_fitted": null,
+      "game_version": null,
+      "shop_id": null,
+      "price": null,
+      "needs_review": true
+    },
+    {
+      "vehicle_id": "blista-1985",
+      "kit": "Street Racing Setup",
+      "offroad_after": 2.8,
+      "context": "Origine",
+      "tire_fitted": null,
+      "game_version": null,
+      "shop_id": null,
+      "price": null,
+      "needs_review": true
+    },
+    {
+      "vehicle_id": "thrax",
+      "kit": "Street Racing Setup",
+      "offroad_after": 2.9,
+      "context": "Origine",
+      "tire_fitted": null,
+      "game_version": null,
+      "shop_id": null,
+      "price": null,
+      "needs_review": true
+    },
+    {
+      "vehicle_id": "emerus",
+      "kit": "Street Racing Setup",
+      "offroad_after": 2.8,
+      "context": "Origine",
+      "tire_fitted": null,
+      "game_version": null,
+      "shop_id": null,
+      "price": null,
+      "needs_review": true
+    },
+    {
+      "vehicle_id": "blista-1985",
+      "kit": "Cambered Stance",
+      "offroad_after": 3.1,
+      "context": "Origine",
+      "tire_fitted": null,
+      "game_version": null,
+      "shop_id": null,
+      "price": null,
+      "needs_review": true
+    },
+    {
+      "vehicle_id": "thrax",
+      "kit": "Cambered Stance",
+      "offroad_after": 3.4,
+      "context": "Origine",
+      "tire_fitted": null,
+      "game_version": null,
+      "shop_id": null,
+      "price": null,
+      "needs_review": true
+    },
+    {
+      "vehicle_id": "emerus",
+      "kit": "Cambered Stance",
+      "offroad_after": 3.1,
+      "context": "Origine",
+      "tire_fitted": null,
+      "game_version": null,
+      "shop_id": null,
+      "price": null,
+      "needs_review": true
+    }
+  ],
+  "hidden_variant": {
+    "base_vehicle_id": "coquette-d10",
+    "label": "Deep Pockets",
+    "test_date": "2026-12-19",
+    "shop_id": "euroform-automotive",
+    "part_name": null,
+    "price": null,
+    "road_as_found": 748,
+    "road_regular_stock": 707,
+    "road_individual_parts": 815,
+    "road_elite_preview": 811,
+    "game_version": null
+  },
+  "shop_leads": [
+    {
+      "shop_id": "vice-auto-customs",
+      "name": "Drift Setup",
+      "kind": "suspension",
+      "exclusive_claim": true,
+      "source": "study",
+      "vehicle_id": null,
+      "price": null,
+      "game_version": null,
+      "needs_review": true
+    },
+    {
+      "shop_id": "coastal-auto-care",
+      "name": "Raised Suspension Kit",
+      "kind": "suspension",
+      "exclusive_claim": true,
+      "source": "shop",
+      "vehicle_id": null,
+      "price": null,
+      "game_version": null,
+      "needs_review": true
+    },
+    {
+      "shop_id": "coastal-auto-care",
+      "name": "Lowered Suspension Kit",
+      "kind": "suspension",
+      "exclusive_claim": true,
+      "source": "shop",
+      "vehicle_id": null,
+      "price": null,
+      "game_version": null,
+      "needs_review": true
+    },
+    {
+      "shop_id": "euroform-automotive",
+      "name": "Track Racing Setup",
+      "kind": "suspension",
+      "exclusive_claim": null,
+      "source": "shop",
+      "vehicle_id": null,
+      "price": null,
+      "game_version": null,
+      "needs_review": true
+    },
+    {
+      "shop_id": "wasteland-off-road",
+      "name": "All-Terrain Lift Kit",
+      "kind": "suspension",
+      "exclusive_claim": null,
+      "source": "shop",
+      "vehicle_id": null,
+      "price": null,
+      "game_version": null,
+      "needs_review": true
+    },
+    {
+      "shop_id": "wasteland-off-road",
+      "name": "Extreme Off-Road Lift Kit",
+      "kind": "suspension",
+      "exclusive_claim": null,
+      "source": "shop",
+      "vehicle_id": null,
+      "price": null,
+      "game_version": null,
+      "needs_review": true
+    },
+    {
+      "shop_id": "one-eyed-willies-auto-shop",
+      "name": "Bash bars",
+      "kind": "armor",
+      "exclusive_claim": true,
+      "source": "shop",
+      "vehicle_id": null,
+      "price": null,
+      "game_version": null,
+      "needs_review": true
+    },
+    {
+      "shop_id": "one-eyed-willies-auto-shop",
+      "name": "Willie's Creations",
+      "kind": "cosmetic",
+      "exclusive_claim": true,
+      "source": "shop",
+      "vehicle_id": null,
+      "price": null,
+      "game_version": null,
+      "needs_review": true
+    },
+    {
+      "shop_id": "vice-vinyl",
+      "name": "Vinyl wraps",
+      "kind": "cosmetic",
+      "exclusive_claim": null,
+      "source": "shop",
+      "vehicle_id": null,
+      "price": null,
+      "game_version": null,
+      "needs_review": true
+    },
+    {
+      "shop_id": "lowballers-customs",
+      "name": "Slammed Lowrider Setup",
+      "kind": "suspension",
+      "exclusive_claim": null,
+      "source": "shop",
+      "vehicle_id": null,
+      "price": null,
+      "game_version": null,
+      "needs_review": true
+    },
+    {
+      "shop_id": "dirt-merchants",
+      "name": "All-Terrain Setup",
+      "kind": "suspension",
+      "exclusive_claim": null,
+      "source": "shop",
+      "vehicle_id": null,
+      "price": null,
+      "game_version": null,
+      "needs_review": true
+    },
+    {
+      "shop_id": "rideout-customs",
+      "name": "Donk Build",
+      "kind": "kit",
+      "exclusive_claim": null,
+      "source": "shop",
+      "vehicle_id": null,
+      "price": null,
+      "game_version": null,
+      "needs_review": true
+    },
+    {
+      "shop_id": "capri-classic",
+      "name": "Classic Muscle Setup",
+      "kind": "suspension",
+      "exclusive_claim": null,
+      "source": "shop",
+      "vehicle_id": null,
+      "price": null,
+      "game_version": null,
+      "needs_review": true
+    },
+    {
+      "shop_id": "stockyard-speedshop",
+      "name": "Classic Muscle Setup",
+      "kind": "suspension",
+      "exclusive_claim": null,
+      "source": "shop",
+      "vehicle_id": null,
+      "price": null,
+      "game_version": null,
+      "needs_review": true
+    },
+    {
+      "shop_id": "two-wheel-fury-motorsports",
+      "name": "Sport",
+      "kind": "tires",
+      "exclusive_claim": null,
+      "source": "shop",
+      "vehicle_id": null,
+      "price": null,
+      "game_version": null,
+      "needs_review": true
+    },
+    {
+      "shop_id": "ledford-motorcycle-workshop",
+      "name": "Vintage",
+      "kind": "tires",
+      "exclusive_claim": null,
+      "source": "shop",
+      "vehicle_id": null,
+      "price": null,
+      "game_version": null,
+      "needs_review": true
+    },
+    {
+      "shop_id": "whisler-motorsport",
+      "name": "Track Racing Setup",
+      "kind": "suspension",
+      "exclusive_claim": null,
+      "source": "shop",
+      "vehicle_id": null,
+      "price": null,
+      "game_version": null,
+      "needs_review": true
+    }
+  ]
+}

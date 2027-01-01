@@ -147,7 +147,7 @@ for label,sc,turbo in rows(table[4]):
   speed,acc,road=nums(vals);add(car_id(label),name,'turbo','Engine Stage 4 + Track Racing Setup + spoiler + échappement' if '*' in label else 'Origine',delta=dict(speed=speed,acceleration=acc),road=road,available=True)
 for c in ['Blista','Coquette','Emerus']:add(car[c],'Transmission Level 3','transmission','Moteur d’origine',delta=dict(speed=-0.1),available=True)
 add(car['Blista'],'Transmission Level 3','transmission','Engine Stage 4 + turbo',delta=dict(speed=2.1),available=True)
-for c in ['Sultan','Blista','Penumbra']:add(car[c],'Drift Setup','tires','Disponibilité observée dans le contexte de l’essai',shop='vice-auto-customs',available=c=='Sultan')
+for c in ['Sultan','Blista','Penumbra']:add(car[c],'Drift Setup','suspension','Disponibilité observée dans le contexte de l’essai',shop='vice-auto-customs',available=c=='Sultan')
 meta=dict(attribution='Data by Leonida Racing',license=LICENCE,license_url='https://creativecommons.org/licenses/by/4.0/',terms_url='https://leonidaracing.com/terms/',checked_at=DATE)
 dump(DATA/'racing_measurements.json',{**meta,'items':measures})
 dump(DATA/'racing_study.json',{**meta,'source':STUDY,'platform':'PS5 Pro','mode':'Story','tested_versions':['01.003.000','01.003.001'],'period':'2026-12-08 / 2026-12-10','items':observ,'kit_comparisons':kits})

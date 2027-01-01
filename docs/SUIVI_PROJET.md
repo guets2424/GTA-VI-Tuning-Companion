@@ -86,3 +86,11 @@ Branche data/vehicles-catalog ; pas de publication, ni fusion dans main.
 - Interface : onglet Véhicules, comparatif META indicatif par objectif et source ; atelier, essais Leonida Racing non sélectionnables. Les pondérations sont des choix de conception, pas des performances mesurées.
 - 14 ateliers conservés, 142 véhicules avec spécialiste. Aucune offre vérifiée complète supplémentaire, aucune image autorisée supplémentaire.
 - Pas de fusion main, pas de publication. Les clés locales de sauvegarde restent stables. Voir data-pipeline/reports/v0.8.0-alpha/REPORT.md pour les lots et limites.
+
+## v0.9.0-alpha — 1er janvier 2027
+- Audit intégral des sections du GTA VI Mod Shop Guide de ohmegamega, sources indépendantes et droits : [rapport](../data-pipeline/reports/v0.9.0-alpha/AUDIT_GUIDE.md). Guide public sans licence explicite de redistribution ; aucune reproduction de ses tableaux.
+- Catalogue principal inchangé : 594 fiches, 14 ateliers, 202 Standout reliés. Matrice 304 relevés existants, 17 pistes d'atelier, 12 mesures absolues de kits, deux montages de pneus confirmés en essai, cas Deep Pockets séparé.
+- Édition : filtre persistant indépendant du garage ; deux ateliers Ultimate confirmés, Vice Vinyl contradictoire, trois ateliers moto. Une restriction inconnue ne vaut pas accès vérifié.
+- Moteur : contexte dans l'ordre exact, exclusions prudentes des boosts et kits Standout de l'automatisation, recommandations partielles non cumulables, feuille de route avec ordre enregistré et avertissements.
+- Aucune nouvelle offre complète vérifiée ou image. Prix/compatibilités manquants restent inconnus. Ni fusion main ni déploiement.
+- Tests : TypeScript/Vite, ESLint, 44/44 Vitest, 14/14 Python ; smoke Chromium 158 (393 px, contrôles 320/1280 px, édition persistante, matrice, garage/import/export, service worker et rechargement hors connexion, sans erreur JavaScript). 49 ressources précachées (~2,1 MiB). Safari/iPhone réel non testé. Chromium système incomplet, remplacement local par binaire headless (hors dépendances du projet).

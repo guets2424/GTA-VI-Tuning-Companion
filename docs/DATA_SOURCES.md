@@ -10,3 +10,8 @@ Sources annoncées à recouper : GTA Base FR, MeowDB, OP.GG FR, Game8 et exports
 ## v0.8.0-alpha
 - Leonida Racing, catalogue et fiches individuelles : https://leonidaracing.com/cars/ ; mesures stock et entièrement préparé explicitement en jeu, date/version par fiche inconnues. Relations Standout issues de la correspondance explicite du catalogue. Licence : https://leonidaracing.com/terms/ (CC BY 4.0).
 - Leonida Racing, étude : https://leonidaracing.com/labs/tuning-study/ ; PS5 Pro, mode histoire, 8–10 décembre 2026 ; versions 01.003.000 / 01.003.001, version par ligne inconnue. Prix et effets séparés, contextes distincts, atelier inconnu sauf Drift Setup. Ne pas extrapoler aux autres modèles.
+
+## v0.9.0-alpha
+- [Audit du Google Doc ohmegamega](../data-pipeline/reports/v0.9.0-alpha/AUDIT_GUIDE.md) : source de consultation, droits de redistribution non démontrés.
+- Leonida Racing : étude 002, guide des ateliers, essai 004 ; sources par type dans src/data/tuning_context.json ; CC BY 4.0 pour les données couvertes, pas de texte ni image du guide.
+- Rockstar Add-ons : confirmation des deux ateliers Ultimate ; Vice Vinyl non résolu.
